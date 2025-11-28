@@ -1,0 +1,5727 @@
+Namespace(model='votenet', dataset='sunrgbd', checkpoint_path=None, log_dir='log_sunrgbd_10', dump_dir=None, num_point=20000, num_target=256, vote_factor=1, cluster_sampling='vote_fps', ap_iou_thresh=0.25, max_epoch=30, batch_size=4, learning_rate=0.001, weight_decay=0, bn_decay_step=20, bn_decay_rate=0.5, lr_decay_steps='80,120,160', lr_decay_rates='0.1,0.1,0.1', no_height=False, use_color=False, use_sunrgbd_v2=False, overwrite=False, dump_results=False, DUMP_DIR='/home/rohan-vinkare/Collage/BTP/votnet_model/votenet/log_sunrgbd_10')
+Namespace(model='votenet', dataset='sunrgbd', checkpoint_path=None, log_dir='log_sunrgbd_10', dump_dir=None, num_point=20000, num_target=256, vote_factor=1, cluster_sampling='vote_fps', ap_iou_thresh=0.25, max_epoch=30, batch_size=4, learning_rate=0.001, weight_decay=0, bn_decay_step=20, bn_decay_rate=0.5, lr_decay_steps='80,120,160', lr_decay_rates='0.1,0.1,0.1', no_height=False, use_color=False, use_sunrgbd_v2=False, overwrite=False, dump_results=False, DUMP_DIR='/home/rohan-vinkare/Collage/BTP/votnet_model/votenet/log_sunrgbd_10')
+**** EPOCH 000 ****
+Current learning rate: 0.001000
+Current BN decay momentum: 0.500000
+2025-10-30 13:53:18.939318
+Namespace(model='votenet', dataset='sunrgbd', checkpoint_path=None, log_dir='log_sunrgbd_10', dump_dir=None, num_point=20000, num_target=256, vote_factor=1, cluster_sampling='vote_fps', ap_iou_thresh=0.25, max_epoch=30, batch_size=4, learning_rate=0.001, weight_decay=0, bn_decay_step=20, bn_decay_rate=0.5, lr_decay_steps='80,120,160', lr_decay_rates='0.1,0.1,0.1', no_height=False, use_color=False, use_sunrgbd_v2=False, overwrite=False, dump_results=False, DUMP_DIR='/home/rohan-vinkare/Collage/BTP/votnet_model/votenet/log_sunrgbd_10')
+**** EPOCH 000 ****
+Current learning rate: 0.001000
+Current BN decay momentum: 0.500000
+2025-10-30 13:55:28.370101
+ ---- batch: 010 ----
+mean box_loss: 1.283051
+mean center_loss: 0.630084
+mean heading_cls_loss: 2.310646
+mean heading_reg_loss: 0.151378
+mean loss: 27.973042
+mean neg_ratio: 0.921973
+mean obj_acc: 0.728479
+mean objectness_loss: 0.124635
+mean pos_ratio: 0.012793
+mean sem_cls_loss: 2.118575
+mean size_cls_loss: 1.956511
+mean size_reg_loss: 0.074874
+mean vote_loss: 1.240078
+ ---- batch: 020 ----
+mean box_loss: 1.140024
+mean center_loss: 0.416064
+mean heading_cls_loss: 2.458351
+mean heading_reg_loss: 0.193369
+mean loss: 28.095420
+mean neg_ratio: 0.890723
+mean obj_acc: 0.975729
+mean objectness_loss: 0.073617
+mean pos_ratio: 0.016504
+mean sem_cls_loss: 2.035092
+mean size_cls_loss: 1.936345
+mean size_reg_loss: 0.091121
+mean vote_loss: 1.429201
+ ---- batch: 030 ----
+mean box_loss: 1.111901
+mean center_loss: 0.415440
+mean heading_cls_loss: 2.369395
+mean heading_reg_loss: 0.183703
+mean loss: 27.461302
+mean neg_ratio: 0.929199
+mean obj_acc: 0.988416
+mean objectness_loss: 0.046554
+mean pos_ratio: 0.010840
+mean sem_cls_loss: 2.083541
+mean size_cls_loss: 2.026140
+mean size_reg_loss: 0.073205
+mean vote_loss: 1.402598
+ ---- batch: 040 ----
+mean box_loss: 0.924623
+mean center_loss: 0.307865
+mean heading_cls_loss: 2.530131
+mean heading_reg_loss: 0.135746
+mean loss: 24.126514
+mean neg_ratio: 0.912207
+mean obj_acc: 0.984251
+mean objectness_loss: 0.047082
+mean pos_ratio: 0.014160
+mean sem_cls_loss: 1.827501
+mean size_cls_loss: 1.725473
+mean size_reg_loss: 0.055452
+mean vote_loss: 1.281737
+ ---- batch: 050 ----
+mean box_loss: 0.905910
+mean center_loss: 0.256527
+mean heading_cls_loss: 2.327817
+mean heading_reg_loss: 0.185136
+mean loss: 22.631905
+mean neg_ratio: 0.891602
+mean obj_acc: 0.978434
+mean objectness_loss: 0.052901
+mean pos_ratio: 0.019043
+mean sem_cls_loss: 1.633170
+mean size_cls_loss: 1.627624
+mean size_reg_loss: 0.068703
+mean vote_loss: 1.167513
+ ---- batch: 060 ----
+mean box_loss: 0.852670
+mean center_loss: 0.207305
+mean heading_cls_loss: 2.515710
+mean heading_reg_loss: 0.193030
+mean loss: 20.338611
+mean neg_ratio: 0.872266
+mean obj_acc: 0.971429
+mean objectness_loss: 0.064676
+mean pos_ratio: 0.025000
+mean sem_cls_loss: 1.424403
+mean size_cls_loss: 1.383466
+mean size_reg_loss: 0.062417
+mean vote_loss: 1.006413
+ ---- batch: 070 ----
+mean box_loss: 0.787238
+mean center_loss: 0.160728
+mean heading_cls_loss: 2.441168
+mean heading_reg_loss: 0.201364
+mean loss: 18.803076
+mean neg_ratio: 0.875684
+mean obj_acc: 0.971930
+mean objectness_loss: 0.065667
+mean pos_ratio: 0.024219
+mean sem_cls_loss: 1.301818
+mean size_cls_loss: 1.321348
+mean size_reg_loss: 0.048894
+mean vote_loss: 0.930055
+ ---- batch: 080 ----
+mean box_loss: 0.809598
+mean center_loss: 0.195731
+mean heading_cls_loss: 2.503876
+mean heading_reg_loss: 0.187511
+mean loss: 19.248700
+mean neg_ratio: 0.871582
+mean obj_acc: 0.968357
+mean objectness_loss: 0.066110
+mean pos_ratio: 0.027441
+mean sem_cls_loss: 1.248357
+mean size_cls_loss: 1.289561
+mean size_reg_loss: 0.047013
+mean vote_loss: 0.957381
+ ---- batch: 090 ----
+mean box_loss: 0.929975
+mean center_loss: 0.212525
+mean heading_cls_loss: 2.401057
+mean heading_reg_loss: 0.216131
+mean loss: 21.062057
+mean neg_ratio: 0.866895
+mean obj_acc: 0.972907
+mean objectness_loss: 0.061921
+mean pos_ratio: 0.023535
+mean sem_cls_loss: 1.985984
+mean size_cls_loss: 1.976517
+mean size_reg_loss: 0.063562
+mean vote_loss: 0.946671
+ ---- batch: 100 ----
+mean box_loss: 0.729661
+mean center_loss: 0.133739
+mean heading_cls_loss: 2.442956
+mean heading_reg_loss: 0.154091
+mean loss: 17.257259
+mean neg_ratio: 0.817285
+mean obj_acc: 0.951215
+mean objectness_loss: 0.089414
+mean pos_ratio: 0.040918
+mean sem_cls_loss: 1.476993
+mean size_cls_loss: 1.452171
+mean size_reg_loss: 0.052318
+mean vote_loss: 0.803659
+ ---- batch: 110 ----
+mean box_loss: 0.827687
+mean center_loss: 0.162433
+mean heading_cls_loss: 2.424089
+mean heading_reg_loss: 0.227141
+mean loss: 19.193949
+mean neg_ratio: 0.808789
+mean obj_acc: 0.945341
+mean objectness_loss: 0.103991
+mean pos_ratio: 0.043848
+mean sem_cls_loss: 1.508378
+mean size_cls_loss: 1.488884
+mean size_reg_loss: 0.046816
+mean vote_loss: 0.888875
+ ---- batch: 120 ----
+mean box_loss: 0.745188
+mean center_loss: 0.159428
+mean heading_cls_loss: 2.080388
+mean heading_reg_loss: 0.197831
+mean loss: 17.989387
+mean neg_ratio: 0.825879
+mean obj_acc: 0.949976
+mean objectness_loss: 0.090333
+mean pos_ratio: 0.040918
+mean sem_cls_loss: 1.478709
+mean size_cls_loss: 1.487326
+mean size_reg_loss: 0.031157
+mean vote_loss: 0.860714
+ ---- batch: 130 ----
+mean box_loss: 0.785552
+mean center_loss: 0.139382
+mean heading_cls_loss: 2.407160
+mean heading_reg_loss: 0.225646
+mean loss: 18.310189
+mean neg_ratio: 0.799316
+mean obj_acc: 0.942609
+mean objectness_loss: 0.093378
+mean pos_ratio: 0.046484
+mean sem_cls_loss: 1.450463
+mean size_cls_loss: 1.425297
+mean size_reg_loss: 0.037278
+mean vote_loss: 0.853731
+eval mean box_loss: 0.754219
+eval mean center_loss: 0.142170
+eval mean heading_cls_loss: 2.419829
+eval mean heading_reg_loss: 0.178019
+eval mean loss: 17.309299
+eval mean neg_ratio: 0.791949
+eval mean obj_acc: 0.935367
+eval mean objectness_loss: 0.098348
+eval mean pos_ratio: 0.051508
+eval mean sem_cls_loss: 1.526176
+eval mean size_cls_loss: 1.502011
+eval mean size_reg_loss: 0.041846
+eval mean vote_loss: 0.774919
+eval bed Average Precision: 0.000004
+eval table Average Precision: 0.009428
+eval sofa Average Precision: 0.000127
+eval chair Average Precision: 0.065569
+eval toilet Average Precision: 0.001889
+eval desk Average Precision: 0.005709
+eval dresser Average Precision: 0.000521
+eval night_stand Average Precision: 0.000522
+eval bookshelf Average Precision: 0.000110
+eval bathtub Average Precision: 0.000008
+eval mAP: 0.008388
+eval bed Recall: 0.031068
+eval table Recall: 0.461670
+eval sofa Recall: 0.186603
+eval chair Recall: 0.684605
+eval toilet Recall: 0.868966
+eval desk Recall: 0.530287
+eval dresser Recall: 0.600917
+eval night_stand Recall: 0.678431
+eval bookshelf Recall: 0.255319
+eval bathtub Recall: 0.183673
+eval AR: 0.448154
+**** EPOCH 001 ****
+Current learning rate: 0.001000
+Current BN decay momentum: 0.500000
+2025-10-30 14:05:19.707201
+ ---- batch: 010 ----
+mean box_loss: 0.788529
+mean center_loss: 0.155661
+mean heading_cls_loss: 2.378812
+mean heading_reg_loss: 0.197431
+mean loss: 18.277314
+mean neg_ratio: 0.832812
+mean obj_acc: 0.952075
+mean objectness_loss: 0.081162
+mean pos_ratio: 0.039648
+mean sem_cls_loss: 1.487923
+mean size_cls_loss: 1.438932
+mean size_reg_loss: 0.053663
+mean vote_loss: 0.849829
+ ---- batch: 020 ----
+mean box_loss: 0.709778
+mean center_loss: 0.120630
+mean heading_cls_loss: 2.320888
+mean heading_reg_loss: 0.166098
+mean loss: 16.290049
+mean neg_ratio: 0.825195
+mean obj_acc: 0.943930
+mean objectness_loss: 0.089705
+mean pos_ratio: 0.047461
+mean sem_cls_loss: 1.557865
+mean size_cls_loss: 1.518266
+mean size_reg_loss: 0.039135
+mean vote_loss: 0.718588
+ ---- batch: 030 ----
+mean box_loss: 0.742583
+mean center_loss: 0.129356
+mean heading_cls_loss: 2.376926
+mean heading_reg_loss: 0.184441
+mean loss: 16.176871
+mean neg_ratio: 0.852539
+mean obj_acc: 0.955188
+mean objectness_loss: 0.076842
+mean pos_ratio: 0.037207
+mean sem_cls_loss: 1.587678
+mean size_cls_loss: 1.558346
+mean size_reg_loss: 0.035259
+mean vote_loss: 0.677915
+ ---- batch: 040 ----
+mean box_loss: 0.757837
+mean center_loss: 0.113366
+mean heading_cls_loss: 2.262084
+mean heading_reg_loss: 0.228373
+mean loss: 16.998671
+mean neg_ratio: 0.844238
+mean obj_acc: 0.950119
+mean objectness_loss: 0.080437
+mean pos_ratio: 0.041504
+mean sem_cls_loss: 1.539949
+mean size_cls_loss: 1.534020
+mean size_reg_loss: 0.036488
+mean vote_loss: 0.747817
+ ---- batch: 050 ----
+mean box_loss: 0.776301
+mean center_loss: 0.110748
+mean heading_cls_loss: 2.359404
+mean heading_reg_loss: 0.258340
+mean loss: 16.609774
+mean neg_ratio: 0.758203
+mean obj_acc: 0.919901
+mean objectness_loss: 0.105408
+mean pos_ratio: 0.063086
+mean sem_cls_loss: 1.200511
+mean size_cls_loss: 1.195595
+mean size_reg_loss: 0.051713
+mean vote_loss: 0.711922
+ ---- batch: 060 ----
+mean box_loss: 0.750825
+mean center_loss: 0.125228
+mean heading_cls_loss: 2.433827
+mean heading_reg_loss: 0.185292
+mean loss: 16.629199
+mean neg_ratio: 0.785156
+mean obj_acc: 0.920237
+mean objectness_loss: 0.101434
+mean pos_ratio: 0.060059
+mean sem_cls_loss: 1.533076
+mean size_cls_loss: 1.534732
+mean size_reg_loss: 0.043449
+mean vote_loss: 0.708071
+ ---- batch: 070 ----
+mean box_loss: 0.618850
+mean center_loss: 0.129295
+mean heading_cls_loss: 2.377562
+mean heading_reg_loss: 0.110185
+mean loss: 13.964843
+mean neg_ratio: 0.807813
+mean obj_acc: 0.916925
+mean objectness_loss: 0.092734
+mean pos_ratio: 0.051562
+mean sem_cls_loss: 1.139081
+mean size_cls_loss: 1.148515
+mean size_reg_loss: 0.026762
+mean vote_loss: 0.617359
+ ---- batch: 080 ----
+mean box_loss: 0.748044
+mean center_loss: 0.119630
+mean heading_cls_loss: 2.448952
+mean heading_reg_loss: 0.165789
+mean loss: 17.846047
+mean neg_ratio: 0.790820
+mean obj_acc: 0.903996
+mean objectness_loss: 0.104862
+mean pos_ratio: 0.069434
+mean sem_cls_loss: 1.711332
+mean size_cls_loss: 1.719225
+mean size_reg_loss: 0.045807
+mean vote_loss: 0.812997
+ ---- batch: 090 ----
+mean box_loss: 0.675803
+mean center_loss: 0.117195
+mean heading_cls_loss: 2.386761
+mean heading_reg_loss: 0.157616
+mean loss: 15.598190
+mean neg_ratio: 0.772656
+mean obj_acc: 0.897506
+mean objectness_loss: 0.109172
+mean pos_ratio: 0.064160
+mean sem_cls_loss: 1.279148
+mean size_cls_loss: 1.266854
+mean size_reg_loss: 0.035631
+mean vote_loss: 0.701515
+ ---- batch: 100 ----
+mean box_loss: 0.691663
+mean center_loss: 0.111055
+mean heading_cls_loss: 2.352326
+mean heading_reg_loss: 0.174358
+mean loss: 16.721939
+mean neg_ratio: 0.837207
+mean obj_acc: 0.920830
+mean objectness_loss: 0.085940
+mean pos_ratio: 0.042578
+mean sem_cls_loss: 1.330413
+mean size_cls_loss: 1.328294
+mean size_reg_loss: 0.038188
+mean vote_loss: 0.804520
+ ---- batch: 110 ----
+mean box_loss: 0.761780
+mean center_loss: 0.100780
+mean heading_cls_loss: 2.380085
+mean heading_reg_loss: 0.218063
+mean loss: 16.788359
+mean neg_ratio: 0.789648
+mean obj_acc: 0.911037
+mean objectness_loss: 0.102067
+mean pos_ratio: 0.061523
+mean sem_cls_loss: 1.588636
+mean size_cls_loss: 1.604420
+mean size_reg_loss: 0.044487
+mean vote_loss: 0.707159
+ ---- batch: 120 ----
+mean box_loss: 0.713904
+mean center_loss: 0.111464
+mean heading_cls_loss: 2.400706
+mean heading_reg_loss: 0.160981
+mean loss: 16.615128
+mean neg_ratio: 0.778223
+mean obj_acc: 0.915757
+mean objectness_loss: 0.100601
+mean pos_ratio: 0.062891
+mean sem_cls_loss: 1.424466
+mean size_cls_loss: 1.416926
+mean size_reg_loss: 0.059696
+mean vote_loss: 0.754862
+ ---- batch: 130 ----
+mean box_loss: 0.656682
+mean center_loss: 0.124144
+mean heading_cls_loss: 2.399990
+mean heading_reg_loss: 0.166755
+mean loss: 15.020642
+mean neg_ratio: 0.851465
+mean obj_acc: 0.907684
+mean objectness_loss: 0.078131
+mean pos_ratio: 0.040039
+mean sem_cls_loss: 0.875103
+mean size_cls_loss: 0.858537
+mean size_reg_loss: 0.039931
+mean vote_loss: 0.718806
+**** EPOCH 002 ****
+Current learning rate: 0.001000
+Current BN decay momentum: 0.500000
+2025-10-30 14:05:55.391241
+ ---- batch: 010 ----
+mean box_loss: 0.673244
+mean center_loss: 0.127935
+mean heading_cls_loss: 2.316429
+mean heading_reg_loss: 0.135722
+mean loss: 15.666724
+mean neg_ratio: 0.807129
+mean obj_acc: 0.913198
+mean objectness_loss: 0.097185
+mean pos_ratio: 0.056250
+mean sem_cls_loss: 1.412276
+mean size_cls_loss: 1.393340
+mean size_reg_loss: 0.038610
+mean vote_loss: 0.703609
+ ---- batch: 020 ----
+mean box_loss: 0.722697
+mean center_loss: 0.141795
+mean heading_cls_loss: 2.316616
+mean heading_reg_loss: 0.188637
+mean loss: 15.854531
+mean neg_ratio: 0.822070
+mean obj_acc: 0.922967
+mean objectness_loss: 0.096463
+mean pos_ratio: 0.055957
+mean sem_cls_loss: 1.334690
+mean size_cls_loss: 1.311135
+mean size_reg_loss: 0.029490
+mean vote_loss: 0.681056
+ ---- batch: 030 ----
+mean box_loss: 0.700968
+mean center_loss: 0.123735
+mean heading_cls_loss: 2.427694
+mean heading_reg_loss: 0.178517
+mean loss: 16.284299
+mean neg_ratio: 0.866406
+mean obj_acc: 0.930791
+mean objectness_loss: 0.078897
+mean pos_ratio: 0.039746
+mean sem_cls_loss: 1.200724
+mean size_cls_loss: 1.209611
+mean size_reg_loss: 0.034986
+mean vote_loss: 0.767941
+ ---- batch: 040 ----
+mean box_loss: 0.745429
+mean center_loss: 0.109418
+mean heading_cls_loss: 2.452017
+mean heading_reg_loss: 0.182551
+mean loss: 16.623671
+mean neg_ratio: 0.808594
+mean obj_acc: 0.922927
+mean objectness_loss: 0.098323
+mean pos_ratio: 0.053906
+mean sem_cls_loss: 1.527171
+mean size_cls_loss: 1.500589
+mean size_reg_loss: 0.058199
+mean vote_loss: 0.715059
+ ---- batch: 050 ----
+mean box_loss: 0.771052
+mean center_loss: 0.108214
+mean heading_cls_loss: 2.301936
+mean heading_reg_loss: 0.217219
+mean loss: 17.884859
+mean neg_ratio: 0.804102
+mean obj_acc: 0.922895
+mean objectness_loss: 0.089760
+mean pos_ratio: 0.049805
+mean sem_cls_loss: 1.756489
+mean size_cls_loss: 1.755524
+mean size_reg_loss: 0.039872
+mean vote_loss: 0.796905
+ ---- batch: 060 ----
+mean box_loss: 0.731200
+mean center_loss: 0.111348
+mean heading_cls_loss: 2.475569
+mean heading_reg_loss: 0.218194
+mean loss: 14.907042
+mean neg_ratio: 0.796973
+mean obj_acc: 0.894323
+mean objectness_loss: 0.106715
+mean pos_ratio: 0.063086
+mean sem_cls_loss: 1.151837
+mean size_cls_loss: 1.189310
+mean size_reg_loss: 0.035170
+mean vote_loss: 0.590963
+ ---- batch: 070 ----
+mean box_loss: 0.716288
+mean center_loss: 0.112357
+mean heading_cls_loss: 2.469846
+mean heading_reg_loss: 0.168259
+mean loss: 17.000142
+mean neg_ratio: 0.780176
+mean obj_acc: 0.901084
+mean objectness_loss: 0.104881
+mean pos_ratio: 0.057813
+mean sem_cls_loss: 1.331177
+mean size_cls_loss: 1.339638
+mean size_reg_loss: 0.054723
+mean vote_loss: 0.798168
+ ---- batch: 080 ----
+mean box_loss: 0.743709
+mean center_loss: 0.095048
+mean heading_cls_loss: 2.408794
+mean heading_reg_loss: 0.187581
+mean loss: 17.425518
+mean neg_ratio: 0.814844
+mean obj_acc: 0.887665
+mean objectness_loss: 0.099260
+mean pos_ratio: 0.052539
+mean sem_cls_loss: 1.572506
+mean size_cls_loss: 1.559523
+mean size_reg_loss: 0.064248
+mean vote_loss: 0.791962
+ ---- batch: 090 ----
+mean box_loss: 0.639606
+mean center_loss: 0.084928
+mean heading_cls_loss: 2.319203
+mean heading_reg_loss: 0.157888
+mean loss: 14.287593
+mean neg_ratio: 0.799805
+mean obj_acc: 0.885465
+mean objectness_loss: 0.094041
+mean pos_ratio: 0.062793
+mean sem_cls_loss: 1.280657
+mean size_cls_loss: 1.282860
+mean size_reg_loss: 0.036585
+mean vote_loss: 0.614067
+ ---- batch: 100 ----
+mean box_loss: 0.669748
+mean center_loss: 0.086848
+mean heading_cls_loss: 2.375885
+mean heading_reg_loss: 0.178356
+mean loss: 14.821579
+mean neg_ratio: 0.781152
+mean obj_acc: 0.885431
+mean objectness_loss: 0.098297
+mean pos_ratio: 0.070605
+mean sem_cls_loss: 1.233329
+mean size_cls_loss: 1.252735
+mean size_reg_loss: 0.041681
+mean vote_loss: 0.639929
+ ---- batch: 110 ----
+mean box_loss: 0.661142
+mean center_loss: 0.096075
+mean heading_cls_loss: 2.500029
+mean heading_reg_loss: 0.170831
+mean loss: 15.370467
+mean neg_ratio: 0.785742
+mean obj_acc: 0.890667
+mean objectness_loss: 0.095994
+mean pos_ratio: 0.070020
+mean sem_cls_loss: 0.987274
+mean size_cls_loss: 0.999086
+mean size_reg_loss: 0.044325
+mean vote_loss: 0.729180
+ ---- batch: 120 ----
+mean box_loss: 0.625001
+mean center_loss: 0.086520
+mean heading_cls_loss: 2.258185
+mean heading_reg_loss: 0.143145
+mean loss: 14.532361
+mean neg_ratio: 0.720996
+mean obj_acc: 0.835008
+mean objectness_loss: 0.116889
+mean pos_ratio: 0.087793
+mean sem_cls_loss: 1.360884
+mean size_cls_loss: 1.347363
+mean size_reg_loss: 0.034782
+mean vote_loss: 0.633702
+ ---- batch: 130 ----
+mean box_loss: 0.795925
+mean center_loss: 0.151385
+mean heading_cls_loss: 2.365283
+mean heading_reg_loss: 0.220387
+mean loss: 16.455074
+mean neg_ratio: 0.808398
+mean obj_acc: 0.817085
+mean objectness_loss: 0.098964
+mean pos_ratio: 0.058203
+mean sem_cls_loss: 1.326792
+mean size_cls_loss: 1.311900
+mean size_reg_loss: 0.056434
+mean vote_loss: 0.667421
+**** EPOCH 003 ****
+Current learning rate: 0.001000
+Current BN decay momentum: 0.500000
+2025-10-30 14:06:31.299675
+ ---- batch: 010 ----
+mean box_loss: 0.700647
+mean center_loss: 0.102943
+mean heading_cls_loss: 2.498219
+mean heading_reg_loss: 0.154512
+mean loss: 16.230740
+mean neg_ratio: 0.787891
+mean obj_acc: 0.829288
+mean objectness_loss: 0.090286
+mean pos_ratio: 0.056348
+mean sem_cls_loss: 1.445471
+mean size_cls_loss: 1.457122
+mean size_reg_loss: 0.047657
+mean vote_loss: 0.732737
+ ---- batch: 020 ----
+mean box_loss: 0.695859
+mean center_loss: 0.114938
+mean heading_cls_loss: 2.299520
+mean heading_reg_loss: 0.141687
+mean loss: 16.719846
+mean neg_ratio: 0.801270
+mean obj_acc: 0.865525
+mean objectness_loss: 0.088770
+mean pos_ratio: 0.062109
+mean sem_cls_loss: 1.676290
+mean size_cls_loss: 1.679257
+mean size_reg_loss: 0.041357
+mean vote_loss: 0.764111
+ ---- batch: 030 ----
+mean box_loss: 0.619738
+mean center_loss: 0.081052
+mean heading_cls_loss: 2.312956
+mean heading_reg_loss: 0.175070
+mean loss: 13.708473
+mean neg_ratio: 0.774512
+mean obj_acc: 0.886468
+mean objectness_loss: 0.094145
+mean pos_ratio: 0.073145
+mean sem_cls_loss: 1.111416
+mean size_cls_loss: 1.081814
+mean size_reg_loss: 0.024139
+mean vote_loss: 0.592895
+ ---- batch: 040 ----
+mean box_loss: 0.658080
+mean center_loss: 0.088645
+mean heading_cls_loss: 2.428383
+mean heading_reg_loss: 0.149579
+mean loss: 16.175750
+mean neg_ratio: 0.851855
+mean obj_acc: 0.874746
+mean objectness_loss: 0.081947
+mean pos_ratio: 0.047656
+mean sem_cls_loss: 1.346719
+mean size_cls_loss: 1.340099
+mean size_reg_loss: 0.043008
+mean vote_loss: 0.783849
+ ---- batch: 050 ----
+mean box_loss: 0.681818
+mean center_loss: 0.097620
+mean heading_cls_loss: 2.329901
+mean heading_reg_loss: 0.183335
+mean loss: 14.551807
+mean neg_ratio: 0.783301
+mean obj_acc: 0.878272
+mean objectness_loss: 0.099783
+mean pos_ratio: 0.065625
+mean sem_cls_loss: 1.365360
+mean size_cls_loss: 1.346087
+mean size_reg_loss: 0.033264
+mean vote_loss: 0.586935
+ ---- batch: 060 ----
+mean box_loss: 0.611257
+mean center_loss: 0.076556
+mean heading_cls_loss: 2.399219
+mean heading_reg_loss: 0.155934
+mean loss: 13.323247
+mean neg_ratio: 0.765527
+mean obj_acc: 0.878849
+mean objectness_loss: 0.104937
+mean pos_ratio: 0.085547
+mean sem_cls_loss: 1.055001
+mean size_cls_loss: 1.063811
+mean size_reg_loss: 0.032465
+mean vote_loss: 0.563099
+ ---- batch: 070 ----
+mean box_loss: 0.651937
+mean center_loss: 0.099955
+mean heading_cls_loss: 2.402022
+mean heading_reg_loss: 0.155802
+mean loss: 14.368863
+mean neg_ratio: 0.809766
+mean obj_acc: 0.876128
+mean objectness_loss: 0.085900
+mean pos_ratio: 0.058594
+mean sem_cls_loss: 1.237368
+mean size_cls_loss: 1.235506
+mean size_reg_loss: 0.032428
+mean vote_loss: 0.618262
+ ---- batch: 080 ----
+mean box_loss: 0.708480
+mean center_loss: 0.107358
+mean heading_cls_loss: 2.400685
+mean heading_reg_loss: 0.173223
+mean loss: 16.105729
+mean neg_ratio: 0.826465
+mean obj_acc: 0.859972
+mean objectness_loss: 0.104086
+mean pos_ratio: 0.068750
+mean sem_cls_loss: 1.300430
+mean size_cls_loss: 1.292078
+mean size_reg_loss: 0.058623
+mean vote_loss: 0.720006
+ ---- batch: 090 ----
+mean box_loss: 0.660187
+mean center_loss: 0.080534
+mean heading_cls_loss: 2.322129
+mean heading_reg_loss: 0.198007
+mean loss: 15.090416
+mean neg_ratio: 0.767090
+mean obj_acc: 0.881100
+mean objectness_loss: 0.093556
+mean pos_ratio: 0.065332
+mean sem_cls_loss: 1.136351
+mean size_cls_loss: 1.145384
+mean size_reg_loss: 0.034894
+mean vote_loss: 0.688441
+ ---- batch: 100 ----
+mean box_loss: 0.684640
+mean center_loss: 0.097287
+mean heading_cls_loss: 2.319502
+mean heading_reg_loss: 0.159241
+mean loss: 15.659097
+mean neg_ratio: 0.777539
+mean obj_acc: 0.878938
+mean objectness_loss: 0.100513
+mean pos_ratio: 0.065234
+mean sem_cls_loss: 1.530129
+mean size_cls_loss: 1.526816
+mean size_reg_loss: 0.043481
+mean vote_loss: 0.678000
+ ---- batch: 110 ----
+mean box_loss: 0.699750
+mean center_loss: 0.121894
+mean heading_cls_loss: 2.312028
+mean heading_reg_loss: 0.169305
+mean loss: 16.181620
+mean neg_ratio: 0.804199
+mean obj_acc: 0.869557
+mean objectness_loss: 0.093968
+mean pos_ratio: 0.062500
+mean sem_cls_loss: 1.427215
+mean size_cls_loss: 1.418764
+mean size_reg_loss: 0.035471
+mean vote_loss: 0.728707
+ ---- batch: 120 ----
+mean box_loss: 0.675818
+mean center_loss: 0.107970
+mean heading_cls_loss: 2.441954
+mean heading_reg_loss: 0.167864
+mean loss: 15.266596
+mean neg_ratio: 0.806934
+mean obj_acc: 0.877758
+mean objectness_loss: 0.094836
+mean pos_ratio: 0.058496
+mean sem_cls_loss: 1.102074
+mean size_cls_loss: 1.109602
+mean size_reg_loss: 0.044829
+mean vote_loss: 0.693216
+ ---- batch: 130 ----
+mean box_loss: 0.640415
+mean center_loss: 0.087054
+mean heading_cls_loss: 2.346634
+mean heading_reg_loss: 0.174760
+mean loss: 13.250724
+mean neg_ratio: 0.750879
+mean obj_acc: 0.864300
+mean objectness_loss: 0.122585
+mean pos_ratio: 0.086719
+mean sem_cls_loss: 1.032614
+mean size_cls_loss: 1.050393
+mean size_reg_loss: 0.038898
+mean vote_loss: 0.520104
+**** EPOCH 004 ****
+Current learning rate: 0.001000
+Current BN decay momentum: 0.500000
+2025-10-30 14:07:08.426890
+ ---- batch: 010 ----
+mean box_loss: 0.643940
+mean center_loss: 0.079677
+mean heading_cls_loss: 2.323081
+mean heading_reg_loss: 0.163928
+mean loss: 15.246101
+mean neg_ratio: 0.774414
+mean obj_acc: 0.865353
+mean objectness_loss: 0.117296
+mean pos_ratio: 0.080664
+mean sem_cls_loss: 1.346497
+mean size_cls_loss: 1.346571
+mean size_reg_loss: 0.033370
+mean vote_loss: 0.687373
+ ---- batch: 020 ----
+mean box_loss: 0.666588
+mean center_loss: 0.118113
+mean heading_cls_loss: 2.326181
+mean heading_reg_loss: 0.187063
+mean loss: 14.792975
+mean neg_ratio: 0.761816
+mean obj_acc: 0.866987
+mean objectness_loss: 0.093288
+mean pos_ratio: 0.070215
+mean sem_cls_loss: 0.981408
+mean size_cls_loss: 0.974322
+mean size_reg_loss: 0.031361
+mean vote_loss: 0.667925
+ ---- batch: 030 ----
+mean box_loss: 0.694129
+mean center_loss: 0.091403
+mean heading_cls_loss: 2.350484
+mean heading_reg_loss: 0.196886
+mean loss: 15.526989
+mean neg_ratio: 0.762988
+mean obj_acc: 0.851992
+mean objectness_loss: 0.107421
+mean pos_ratio: 0.078906
+mean sem_cls_loss: 1.279500
+mean size_cls_loss: 1.272077
+mean size_reg_loss: 0.043585
+mean vote_loss: 0.676909
+ ---- batch: 040 ----
+mean box_loss: 0.649452
+mean center_loss: 0.085053
+mean heading_cls_loss: 2.384852
+mean heading_reg_loss: 0.162496
+mean loss: 14.777398
+mean neg_ratio: 0.749023
+mean obj_acc: 0.849031
+mean objectness_loss: 0.104624
+mean pos_ratio: 0.077344
+mean sem_cls_loss: 1.193410
+mean size_cls_loss: 1.208868
+mean size_reg_loss: 0.042531
+mean vote_loss: 0.656635
+ ---- batch: 050 ----
+mean box_loss: 0.731485
+mean center_loss: 0.129125
+mean heading_cls_loss: 2.472977
+mean heading_reg_loss: 0.182100
+mean loss: 15.476402
+mean neg_ratio: 0.833594
+mean obj_acc: 0.844313
+mean objectness_loss: 0.077192
+mean pos_ratio: 0.046387
+mean sem_cls_loss: 1.568024
+mean size_cls_loss: 1.538663
+mean size_reg_loss: 0.019096
+mean vote_loss: 0.620757
+ ---- batch: 060 ----
+mean box_loss: 0.662267
+mean center_loss: 0.087188
+mean heading_cls_loss: 2.295544
+mean heading_reg_loss: 0.176794
+mean loss: 15.865226
+mean neg_ratio: 0.798340
+mean obj_acc: 0.879717
+mean objectness_loss: 0.085773
+mean pos_ratio: 0.057715
+mean sem_cls_loss: 1.301428
+mean size_cls_loss: 1.299220
+mean size_reg_loss: 0.038809
+mean vote_loss: 0.751226
+ ---- batch: 070 ----
+mean box_loss: 0.659159
+mean center_loss: 0.097606
+mean heading_cls_loss: 2.364089
+mean heading_reg_loss: 0.153052
+mean loss: 15.443248
+mean neg_ratio: 0.830957
+mean obj_acc: 0.884725
+mean objectness_loss: 0.084118
+mean pos_ratio: 0.049512
+mean sem_cls_loss: 1.330807
+mean size_cls_loss: 1.332835
+mean size_reg_loss: 0.038808
+mean vote_loss: 0.710026
+ ---- batch: 080 ----
+mean box_loss: 0.720358
+mean center_loss: 0.103089
+mean heading_cls_loss: 2.329251
+mean heading_reg_loss: 0.188687
+mean loss: 15.962791
+mean neg_ratio: 0.763379
+mean obj_acc: 0.899465
+mean objectness_loss: 0.102620
+mean pos_ratio: 0.061328
+mean sem_cls_loss: 1.635324
+mean size_cls_loss: 1.638833
+mean size_reg_loss: 0.031773
+mean vote_loss: 0.661079
+ ---- batch: 090 ----
+mean box_loss: 0.723048
+mean center_loss: 0.097083
+mean heading_cls_loss: 2.373392
+mean heading_reg_loss: 0.207999
+mean loss: 15.671535
+mean neg_ratio: 0.782813
+mean obj_acc: 0.889393
+mean objectness_loss: 0.107510
+mean pos_ratio: 0.063379
+mean sem_cls_loss: 1.409373
+mean size_cls_loss: 1.405980
+mean size_reg_loss: 0.040028
+mean vote_loss: 0.649413
+ ---- batch: 100 ----
+mean box_loss: 0.658849
+mean center_loss: 0.085365
+mean heading_cls_loss: 2.220701
+mean heading_reg_loss: 0.156170
+mean loss: 15.217121
+mean neg_ratio: 0.773730
+mean obj_acc: 0.870834
+mean objectness_loss: 0.114793
+mean pos_ratio: 0.084082
+mean sem_cls_loss: 1.567026
+mean size_cls_loss: 1.554954
+mean size_reg_loss: 0.039749
+mean vote_loss: 0.648764
+ ---- batch: 110 ----
+mean box_loss: 0.597962
+mean center_loss: 0.090585
+mean heading_cls_loss: 2.403425
+mean heading_reg_loss: 0.127012
+mean loss: 13.091796
+mean neg_ratio: 0.734473
+mean obj_acc: 0.882745
+mean objectness_loss: 0.108568
+mean pos_ratio: 0.104004
+mean sem_cls_loss: 1.148414
+mean size_cls_loss: 1.166689
+mean size_reg_loss: 0.023354
+mean vote_loss: 0.542092
+ ---- batch: 120 ----
+mean box_loss: 0.566251
+mean center_loss: 0.067689
+mean heading_cls_loss: 2.163789
+mean heading_reg_loss: 0.171395
+mean loss: 12.189415
+mean neg_ratio: 0.808496
+mean obj_acc: 0.831965
+mean objectness_loss: 0.093058
+mean pos_ratio: 0.066406
+mean sem_cls_loss: 0.884317
+mean size_cls_loss: 0.884467
+mean size_reg_loss: 0.022342
+mean vote_loss: 0.517730
+ ---- batch: 130 ----
+mean box_loss: 0.712439
+mean center_loss: 0.093165
+mean heading_cls_loss: 2.238048
+mean heading_reg_loss: 0.211282
+mean loss: 15.919728
+mean neg_ratio: 0.825098
+mean obj_acc: 0.845117
+mean objectness_loss: 0.087941
+mean pos_ratio: 0.052051
+mean sem_cls_loss: 1.375220
+mean size_cls_loss: 1.369469
+mean size_reg_loss: 0.047241
+mean vote_loss: 0.698041
+**** EPOCH 005 ****
+Current learning rate: 0.001000
+Current BN decay momentum: 0.500000
+2025-10-30 14:07:45.913078
+ ---- batch: 010 ----
+mean box_loss: 0.714915
+mean center_loss: 0.103068
+mean heading_cls_loss: 2.294202
+mean heading_reg_loss: 0.204075
+mean loss: 16.957127
+mean neg_ratio: 0.829199
+mean obj_acc: 0.874328
+mean objectness_loss: 0.080458
+mean pos_ratio: 0.048633
+mean sem_cls_loss: 1.491907
+mean size_cls_loss: 1.486635
+mean size_reg_loss: 0.029688
+mean vote_loss: 0.791378
+ ---- batch: 020 ----
+mean box_loss: 0.629445
+mean center_loss: 0.079803
+mean heading_cls_loss: 2.309492
+mean heading_reg_loss: 0.160724
+mean loss: 13.884771
+mean neg_ratio: 0.749414
+mean obj_acc: 0.850268
+mean objectness_loss: 0.135291
+mean pos_ratio: 0.092969
+mean sem_cls_loss: 1.137588
+mean size_cls_loss: 1.152356
+mean size_reg_loss: 0.042733
+mean vote_loss: 0.577628
+ ---- batch: 030 ----
+mean box_loss: 0.671299
+mean center_loss: 0.100718
+mean heading_cls_loss: 2.209543
+mean heading_reg_loss: 0.201936
+mean loss: 15.120238
+mean neg_ratio: 0.780078
+mean obj_acc: 0.863889
+mean objectness_loss: 0.110854
+mean pos_ratio: 0.075684
+mean sem_cls_loss: 1.170675
+mean size_cls_loss: 1.166332
+mean size_reg_loss: 0.031057
+mean vote_loss: 0.668230
+ ---- batch: 040 ----
+mean box_loss: 0.646094
+mean center_loss: 0.080666
+mean heading_cls_loss: 2.304575
+mean heading_reg_loss: 0.180204
+mean loss: 14.167804
+mean neg_ratio: 0.776563
+mean obj_acc: 0.867613
+mean objectness_loss: 0.093395
+mean pos_ratio: 0.069238
+mean sem_cls_loss: 1.106253
+mean size_cls_loss: 1.100099
+mean size_reg_loss: 0.044757
+mean vote_loss: 0.613364
+ ---- batch: 050 ----
+mean box_loss: 0.615626
+mean center_loss: 0.092388
+mean heading_cls_loss: 2.137756
+mean heading_reg_loss: 0.178228
+mean loss: 13.111432
+mean neg_ratio: 0.846191
+mean obj_acc: 0.873612
+mean objectness_loss: 0.082086
+mean pos_ratio: 0.054883
+mean sem_cls_loss: 0.935915
+mean size_cls_loss: 0.925213
+mean size_reg_loss: 0.038714
+mean vote_loss: 0.560882
+ ---- batch: 060 ----
+mean box_loss: 0.632463
+mean center_loss: 0.090148
+mean heading_cls_loss: 2.504735
+mean heading_reg_loss: 0.129826
+mean loss: 14.937496
+mean neg_ratio: 0.805957
+mean obj_acc: 0.864151
+mean objectness_loss: 0.092117
+mean pos_ratio: 0.061816
+mean sem_cls_loss: 1.154369
+mean size_cls_loss: 1.157434
+mean size_reg_loss: 0.046272
+mean vote_loss: 0.699791
+ ---- batch: 070 ----
+mean box_loss: 0.572141
+mean center_loss: 0.068993
+mean heading_cls_loss: 2.190676
+mean heading_reg_loss: 0.154953
+mean loss: 12.531833
+mean neg_ratio: 0.774512
+mean obj_acc: 0.891436
+mean objectness_loss: 0.089700
+mean pos_ratio: 0.073340
+mean sem_cls_loss: 0.865128
+mean size_cls_loss: 0.875689
+mean size_reg_loss: 0.041559
+mean vote_loss: 0.549679
+ ---- batch: 080 ----
+mean box_loss: 0.657784
+mean center_loss: 0.102133
+mean heading_cls_loss: 2.262008
+mean heading_reg_loss: 0.153430
+mean loss: 16.158399
+mean neg_ratio: 0.800684
+mean obj_acc: 0.865843
+mean objectness_loss: 0.095155
+mean pos_ratio: 0.060840
+mean sem_cls_loss: 1.343577
+mean size_cls_loss: 1.346563
+mean size_reg_loss: 0.041364
+mean vote_loss: 0.776120
+ ---- batch: 090 ----
+mean box_loss: 0.583925
+mean center_loss: 0.077125
+mean heading_cls_loss: 2.279401
+mean heading_reg_loss: 0.148599
+mean loss: 12.880842
+mean neg_ratio: 0.722559
+mean obj_acc: 0.874967
+mean objectness_loss: 0.117192
+mean pos_ratio: 0.097461
+mean sem_cls_loss: 0.978690
+mean size_cls_loss: 0.986026
+mean size_reg_loss: 0.031658
+mean vote_loss: 0.547694
+ ---- batch: 100 ----
+mean box_loss: 0.641186
+mean center_loss: 0.100822
+mean heading_cls_loss: 2.368309
+mean heading_reg_loss: 0.146232
+mean loss: 15.493537
+mean neg_ratio: 0.782422
+mean obj_acc: 0.881352
+mean objectness_loss: 0.095542
+mean pos_ratio: 0.081055
+mean sem_cls_loss: 1.127741
+mean size_cls_loss: 1.120906
+mean size_reg_loss: 0.045210
+mean vote_loss: 0.747623
+ ---- batch: 110 ----
+mean box_loss: 0.709918
+mean center_loss: 0.125824
+mean heading_cls_loss: 2.121918
+mean heading_reg_loss: 0.204811
+mean loss: 15.839994
+mean neg_ratio: 0.789258
+mean obj_acc: 0.837049
+mean objectness_loss: 0.095684
+mean pos_ratio: 0.060937
+mean sem_cls_loss: 1.437279
+mean size_cls_loss: 1.406383
+mean size_reg_loss: 0.026452
+mean vote_loss: 0.682511
+ ---- batch: 120 ----
+mean box_loss: 0.606335
+mean center_loss: 0.091245
+mean heading_cls_loss: 2.396654
+mean heading_reg_loss: 0.164673
+mean loss: 12.856709
+mean neg_ratio: 0.713281
+mean obj_acc: 0.854526
+mean objectness_loss: 0.112638
+mean pos_ratio: 0.096582
+mean sem_cls_loss: 0.864822
+mean size_cls_loss: 0.875187
+mean size_reg_loss: 0.023233
+mean vote_loss: 0.536535
+ ---- batch: 130 ----
+mean box_loss: 0.690799
+mean center_loss: 0.100225
+mean heading_cls_loss: 2.219653
+mean heading_reg_loss: 0.104833
+mean loss: 16.564739
+mean neg_ratio: 0.826855
+mean obj_acc: 0.846805
+mean objectness_loss: 0.087694
+mean pos_ratio: 0.056152
+mean sem_cls_loss: 2.200120
+mean size_cls_loss: 2.169976
+mean size_reg_loss: 0.046778
+mean vote_loss: 0.701816
+**** EPOCH 006 ****
+Current learning rate: 0.001000
+Current BN decay momentum: 0.500000
+2025-10-30 14:08:23.591884
+ ---- batch: 010 ----
+mean box_loss: 0.626489
+mean center_loss: 0.088528
+mean heading_cls_loss: 2.424240
+mean heading_reg_loss: 0.149410
+mean loss: 15.479800
+mean neg_ratio: 0.839160
+mean obj_acc: 0.865611
+mean objectness_loss: 0.080847
+mean pos_ratio: 0.048242
+mean sem_cls_loss: 1.074578
+mean size_cls_loss: 1.081179
+mean size_reg_loss: 0.038009
+mean vote_loss: 0.773610
+ ---- batch: 020 ----
+mean box_loss: 0.668149
+mean center_loss: 0.108720
+mean heading_cls_loss: 2.363085
+mean heading_reg_loss: 0.175421
+mean loss: 15.433980
+mean neg_ratio: 0.800391
+mean obj_acc: 0.868910
+mean objectness_loss: 0.103497
+mean pos_ratio: 0.065332
+mean sem_cls_loss: 1.026229
+mean size_cls_loss: 1.032748
+mean size_reg_loss: 0.044425
+mean vote_loss: 0.720878
+ ---- batch: 030 ----
+mean box_loss: 0.656083
+mean center_loss: 0.089467
+mean heading_cls_loss: 2.363863
+mean heading_reg_loss: 0.199001
+mean loss: 13.572228
+mean neg_ratio: 0.784668
+mean obj_acc: 0.890400
+mean objectness_loss: 0.086099
+mean pos_ratio: 0.075977
+mean sem_cls_loss: 1.117483
+mean size_cls_loss: 1.123448
+mean size_reg_loss: 0.018884
+mean vote_loss: 0.546342
+ ---- batch: 040 ----
+mean box_loss: 0.744515
+mean center_loss: 0.096925
+mean heading_cls_loss: 2.414717
+mean heading_reg_loss: 0.169570
+mean loss: 16.379226
+mean neg_ratio: 0.812207
+mean obj_acc: 0.868106
+mean objectness_loss: 0.086587
+mean pos_ratio: 0.056250
+mean sem_cls_loss: 1.848387
+mean size_cls_loss: 1.873524
+mean size_reg_loss: 0.049196
+mean vote_loss: 0.665276
+ ---- batch: 050 ----
+mean box_loss: 0.662609
+mean center_loss: 0.099281
+mean heading_cls_loss: 2.274773
+mean heading_reg_loss: 0.174205
+mean loss: 14.795792
+mean neg_ratio: 0.774121
+mean obj_acc: 0.890201
+mean objectness_loss: 0.086334
+mean pos_ratio: 0.067578
+mean sem_cls_loss: 1.345225
+mean size_cls_loss: 1.326960
+mean size_reg_loss: 0.028950
+mean vote_loss: 0.639280
+ ---- batch: 060 ----
+mean box_loss: 0.603228
+mean center_loss: 0.094190
+mean heading_cls_loss: 2.322701
+mean heading_reg_loss: 0.162172
+mean loss: 13.032750
+mean neg_ratio: 0.805078
+mean obj_acc: 0.898312
+mean objectness_loss: 0.079087
+mean pos_ratio: 0.061035
+mean sem_cls_loss: 0.892552
+mean size_cls_loss: 0.889421
+mean size_reg_loss: 0.025654
+mean vote_loss: 0.571248
+ ---- batch: 070 ----
+mean box_loss: 0.647777
+mean center_loss: 0.085268
+mean heading_cls_loss: 2.385794
+mean heading_reg_loss: 0.143433
+mean loss: 15.123966
+mean neg_ratio: 0.778125
+mean obj_acc: 0.905182
+mean objectness_loss: 0.081887
+mean pos_ratio: 0.069824
+mean sem_cls_loss: 1.371603
+mean size_cls_loss: 1.372250
+mean size_reg_loss: 0.043272
+mean vote_loss: 0.686515
+ ---- batch: 080 ----
+mean box_loss: 0.664251
+mean center_loss: 0.089921
+mean heading_cls_loss: 2.324628
+mean heading_reg_loss: 0.191239
+mean loss: 15.032744
+mean neg_ratio: 0.795312
+mean obj_acc: 0.885466
+mean objectness_loss: 0.093015
+mean pos_ratio: 0.073340
+mean sem_cls_loss: 1.172459
+mean size_cls_loss: 1.173850
+mean size_reg_loss: 0.033244
+mean vote_loss: 0.675270
+ ---- batch: 090 ----
+mean box_loss: 0.530605
+mean center_loss: 0.103208
+mean heading_cls_loss: 2.178433
+mean heading_reg_loss: 0.083823
+mean loss: 12.746313
+mean neg_ratio: 0.786133
+mean obj_acc: 0.878162
+mean objectness_loss: 0.094885
+mean pos_ratio: 0.083887
+mean sem_cls_loss: 0.971563
+mean size_cls_loss: 0.963579
+mean size_reg_loss: 0.029372
+mean vote_loss: 0.599428
+ ---- batch: 100 ----
+mean box_loss: 0.622432
+mean center_loss: 0.082242
+mean heading_cls_loss: 2.155371
+mean heading_reg_loss: 0.159391
+mean loss: 13.980886
+mean neg_ratio: 0.832324
+mean obj_acc: 0.866870
+mean objectness_loss: 0.083508
+mean pos_ratio: 0.058691
+mean sem_cls_loss: 1.237680
+mean size_cls_loss: 1.216922
+mean size_reg_loss: 0.043570
+mean vote_loss: 0.610134
+ ---- batch: 110 ----
+mean box_loss: 0.603739
+mean center_loss: 0.076194
+mean heading_cls_loss: 2.301405
+mean heading_reg_loss: 0.170046
+mean loss: 15.133878
+mean neg_ratio: 0.751367
+mean obj_acc: 0.882926
+mean objectness_loss: 0.095435
+mean pos_ratio: 0.085547
+mean sem_cls_loss: 1.076599
+mean size_cls_loss: 1.059840
+mean size_reg_loss: 0.021375
+mean vote_loss: 0.754271
+ ---- batch: 120 ----
+mean box_loss: 0.622641
+mean center_loss: 0.111952
+mean heading_cls_loss: 2.141583
+mean heading_reg_loss: 0.151442
+mean loss: 13.780595
+mean neg_ratio: 0.761133
+mean obj_acc: 0.849455
+mean objectness_loss: 0.111026
+mean pos_ratio: 0.081738
+mean sem_cls_loss: 1.113438
+mean size_cls_loss: 1.123253
+mean size_reg_loss: 0.032763
+mean vote_loss: 0.588562
+ ---- batch: 130 ----
+mean box_loss: 0.604897
+mean center_loss: 0.078663
+mean heading_cls_loss: 2.334684
+mean heading_reg_loss: 0.137947
+mean loss: 13.358084
+mean neg_ratio: 0.791895
+mean obj_acc: 0.881538
+mean objectness_loss: 0.083560
+mean pos_ratio: 0.065039
+mean sem_cls_loss: 1.068427
+mean size_cls_loss: 1.077988
+mean size_reg_loss: 0.047020
+mean vote_loss: 0.582289
+**** EPOCH 007 ****
+Current learning rate: 0.001000
+Current BN decay momentum: 0.500000
+2025-10-30 14:09:01.665270
+ ---- batch: 010 ----
+mean box_loss: 0.729401
+mean center_loss: 0.130261
+mean heading_cls_loss: 2.414142
+mean heading_reg_loss: 0.164576
+mean loss: 16.074613
+mean neg_ratio: 0.793164
+mean obj_acc: 0.876318
+mean objectness_loss: 0.106532
+mean pos_ratio: 0.061035
+mean sem_cls_loss: 1.396423
+mean size_cls_loss: 1.391796
+mean size_reg_loss: 0.053970
+mean vote_loss: 0.685152
+ ---- batch: 020 ----
+mean box_loss: 0.577026
+mean center_loss: 0.086103
+mean heading_cls_loss: 2.250840
+mean heading_reg_loss: 0.146428
+mean loss: 13.408774
+mean neg_ratio: 0.761914
+mean obj_acc: 0.897521
+mean objectness_loss: 0.104426
+mean pos_ratio: 0.096289
+mean sem_cls_loss: 0.861820
+mean size_cls_loss: 0.856126
+mean size_reg_loss: 0.033798
+mean vote_loss: 0.625456
+ ---- batch: 030 ----
+mean box_loss: 0.650605
+mean center_loss: 0.089197
+mean heading_cls_loss: 2.345470
+mean heading_reg_loss: 0.189474
+mean loss: 14.042618
+mean neg_ratio: 0.798242
+mean obj_acc: 0.896087
+mean objectness_loss: 0.085690
+mean pos_ratio: 0.073340
+mean sem_cls_loss: 1.023609
+mean size_cls_loss: 1.030926
+mean size_reg_loss: 0.034295
+mean vote_loss: 0.608450
+ ---- batch: 040 ----
+mean box_loss: 0.632743
+mean center_loss: 0.080302
+mean heading_cls_loss: 2.162993
+mean heading_reg_loss: 0.174955
+mean loss: 14.458956
+mean neg_ratio: 0.767188
+mean obj_acc: 0.873906
+mean objectness_loss: 0.109553
+mean pos_ratio: 0.072656
+mean sem_cls_loss: 1.192191
+mean size_cls_loss: 1.177555
+mean size_reg_loss: 0.043430
+mean vote_loss: 0.639158
+ ---- batch: 050 ----
+mean box_loss: 0.602672
+mean center_loss: 0.090212
+mean heading_cls_loss: 2.161628
+mean heading_reg_loss: 0.142506
+mean loss: 13.832673
+mean neg_ratio: 0.787402
+mean obj_acc: 0.849447
+mean objectness_loss: 0.100507
+mean pos_ratio: 0.063184
+mean sem_cls_loss: 1.150201
+mean size_cls_loss: 1.152457
+mean size_reg_loss: 0.038545
+mean vote_loss: 0.615322
+ ---- batch: 060 ----
+mean box_loss: 0.693742
+mean center_loss: 0.091589
+mean heading_cls_loss: 2.373280
+mean heading_reg_loss: 0.203100
+mean loss: 14.960330
+mean neg_ratio: 0.802441
+mean obj_acc: 0.857034
+mean objectness_loss: 0.100199
+mean pos_ratio: 0.069922
+mean sem_cls_loss: 1.217145
+mean size_cls_loss: 1.205995
+mean size_reg_loss: 0.041125
+mean vote_loss: 0.630477
+ ---- batch: 070 ----
+mean box_loss: 0.716404
+mean center_loss: 0.091733
+mean heading_cls_loss: 2.341398
+mean heading_reg_loss: 0.259749
+mean loss: 15.833834
+mean neg_ratio: 0.804492
+mean obj_acc: 0.893723
+mean objectness_loss: 0.084041
+mean pos_ratio: 0.062207
+mean sem_cls_loss: 0.982384
+mean size_cls_loss: 0.977317
+mean size_reg_loss: 0.033051
+mean vote_loss: 0.726720
+ ---- batch: 080 ----
+mean box_loss: 0.671521
+mean center_loss: 0.107578
+mean heading_cls_loss: 2.171285
+mean heading_reg_loss: 0.168584
+mean loss: 15.078352
+mean neg_ratio: 0.832617
+mean obj_acc: 0.890297
+mean objectness_loss: 0.085954
+mean pos_ratio: 0.050391
+mean sem_cls_loss: 1.421063
+mean size_cls_loss: 1.427623
+mean size_reg_loss: 0.035468
+mean vote_loss: 0.651230
+ ---- batch: 090 ----
+mean box_loss: 0.639750
+mean center_loss: 0.078867
+mean heading_cls_loss: 2.382116
+mean heading_reg_loss: 0.147001
+mean loss: 13.809305
+mean neg_ratio: 0.800293
+mean obj_acc: 0.905081
+mean objectness_loss: 0.089323
+mean pos_ratio: 0.065137
+mean sem_cls_loss: 1.293845
+mean size_cls_loss: 1.294362
+mean size_reg_loss: 0.046234
+mean vote_loss: 0.567135
+ ---- batch: 100 ----
+mean box_loss: 0.574463
+mean center_loss: 0.078691
+mean heading_cls_loss: 2.235393
+mean heading_reg_loss: 0.163188
+mean loss: 12.207904
+mean neg_ratio: 0.755078
+mean obj_acc: 0.885320
+mean objectness_loss: 0.116254
+mean pos_ratio: 0.089453
+mean sem_cls_loss: 0.765887
+mean size_cls_loss: 0.767654
+mean size_reg_loss: 0.032280
+mean vote_loss: 0.511611
+ ---- batch: 110 ----
+mean box_loss: 0.618317
+mean center_loss: 0.085829
+mean heading_cls_loss: 2.431320
+mean heading_reg_loss: 0.157299
+mean loss: 14.234906
+mean neg_ratio: 0.739355
+mean obj_acc: 0.875896
+mean objectness_loss: 0.109337
+mean pos_ratio: 0.093555
+mean sem_cls_loss: 0.993034
+mean size_cls_loss: 0.988853
+mean size_reg_loss: 0.033172
+mean vote_loss: 0.651202
+ ---- batch: 120 ----
+mean box_loss: 0.619809
+mean center_loss: 0.073187
+mean heading_cls_loss: 2.277679
+mean heading_reg_loss: 0.163996
+mean loss: 13.209521
+mean neg_ratio: 0.786230
+mean obj_acc: 0.861677
+mean objectness_loss: 0.091990
+mean pos_ratio: 0.067285
+mean sem_cls_loss: 1.322613
+mean size_cls_loss: 1.300037
+mean size_reg_loss: 0.024855
+mean vote_loss: 0.522887
+ ---- batch: 130 ----
+mean box_loss: 0.720614
+mean center_loss: 0.094705
+mean heading_cls_loss: 2.324828
+mean heading_reg_loss: 0.217692
+mean loss: 15.804112
+mean neg_ratio: 0.800781
+mean obj_acc: 0.861387
+mean objectness_loss: 0.087144
+mean pos_ratio: 0.061523
+mean sem_cls_loss: 1.352472
+mean size_cls_loss: 1.347647
+mean size_reg_loss: 0.040969
+mean vote_loss: 0.680978
+**** EPOCH 008 ****
+Current learning rate: 0.001000
+Current BN decay momentum: 0.500000
+2025-10-30 14:09:40.000960
+ ---- batch: 010 ----
+mean box_loss: 0.605217
+mean center_loss: 0.089637
+mean heading_cls_loss: 2.196799
+mean heading_reg_loss: 0.172400
+mean loss: 14.026378
+mean neg_ratio: 0.788770
+mean obj_acc: 0.853783
+mean objectness_loss: 0.108232
+mean pos_ratio: 0.076855
+mean sem_cls_loss: 0.982439
+mean size_cls_loss: 0.971227
+mean size_reg_loss: 0.026377
+mean vote_loss: 0.645061
+ ---- batch: 020 ----
+mean box_loss: 0.683449
+mean center_loss: 0.082969
+mean heading_cls_loss: 2.423777
+mean heading_reg_loss: 0.226380
+mean loss: 14.507214
+mean neg_ratio: 0.730566
+mean obj_acc: 0.888796
+mean objectness_loss: 0.113638
+mean pos_ratio: 0.099805
+mean sem_cls_loss: 0.943894
+mean size_cls_loss: 0.943847
+mean size_reg_loss: 0.037337
+mean vote_loss: 0.616064
+ ---- batch: 030 ----
+mean box_loss: 0.657928
+mean center_loss: 0.078102
+mean heading_cls_loss: 2.305007
+mean heading_reg_loss: 0.187146
+mean loss: 14.470698
+mean neg_ratio: 0.743262
+mean obj_acc: 0.851984
+mean objectness_loss: 0.113138
+mean pos_ratio: 0.085742
+mean sem_cls_loss: 1.176166
+mean size_cls_loss: 1.181328
+mean size_reg_loss: 0.044047
+mean vote_loss: 0.614956
+ ---- batch: 040 ----
+mean box_loss: 0.617564
+mean center_loss: 0.086167
+mean heading_cls_loss: 2.345815
+mean heading_reg_loss: 0.158329
+mean loss: 13.338597
+mean neg_ratio: 0.783887
+mean obj_acc: 0.848157
+mean objectness_loss: 0.096110
+mean pos_ratio: 0.068262
+mean sem_cls_loss: 1.092880
+mean size_cls_loss: 1.093472
+mean size_reg_loss: 0.029139
+mean vote_loss: 0.558953
+ ---- batch: 050 ----
+mean box_loss: 0.613703
+mean center_loss: 0.102870
+mean heading_cls_loss: 2.245432
+mean heading_reg_loss: 0.143339
+mean loss: 14.158318
+mean neg_ratio: 0.803809
+mean obj_acc: 0.852663
+mean objectness_loss: 0.091285
+mean pos_ratio: 0.064062
+mean sem_cls_loss: 1.140239
+mean size_cls_loss: 1.129206
+mean size_reg_loss: 0.030030
+mean vote_loss: 0.642463
+ ---- batch: 060 ----
+mean box_loss: 0.652222
+mean center_loss: 0.084009
+mean heading_cls_loss: 2.375601
+mean heading_reg_loss: 0.160210
+mean loss: 14.880771
+mean neg_ratio: 0.751563
+mean obj_acc: 0.874086
+mean objectness_loss: 0.108503
+mean pos_ratio: 0.087500
+mean sem_cls_loss: 1.369467
+mean size_cls_loss: 1.364692
+mean size_reg_loss: 0.033974
+mean vote_loss: 0.644657
+ ---- batch: 070 ----
+mean box_loss: 0.664132
+mean center_loss: 0.107351
+mean heading_cls_loss: 2.220339
+mean heading_reg_loss: 0.161068
+mean loss: 14.312621
+mean neg_ratio: 0.756445
+mean obj_acc: 0.869500
+mean objectness_loss: 0.106748
+mean pos_ratio: 0.092969
+mean sem_cls_loss: 1.404680
+mean size_cls_loss: 1.408704
+mean size_reg_loss: 0.032810
+mean vote_loss: 0.573288
+ ---- batch: 080 ----
+mean box_loss: 0.644785
+mean center_loss: 0.099031
+mean heading_cls_loss: 2.262780
+mean heading_reg_loss: 0.169366
+mean loss: 14.732987
+mean neg_ratio: 0.784473
+mean obj_acc: 0.854319
+mean objectness_loss: 0.093692
+mean pos_ratio: 0.065137
+mean sem_cls_loss: 1.170754
+mean size_cls_loss: 1.172326
+mean size_reg_loss: 0.032877
+mean vote_loss: 0.664593
+ ---- batch: 090 ----
+mean box_loss: 0.612917
+mean center_loss: 0.092501
+mean heading_cls_loss: 2.126664
+mean heading_reg_loss: 0.133124
+mean loss: 14.860293
+mean neg_ratio: 0.774805
+mean obj_acc: 0.835988
+mean objectness_loss: 0.106885
+mean pos_ratio: 0.065039
+mean sem_cls_loss: 1.436717
+mean size_cls_loss: 1.440442
+mean size_reg_loss: 0.030581
+mean vote_loss: 0.675998
+ ---- batch: 100 ----
+mean box_loss: 0.656306
+mean center_loss: 0.080510
+mean heading_cls_loss: 2.294169
+mean heading_reg_loss: 0.196709
+mean loss: 14.624414
+mean neg_ratio: 0.746973
+mean obj_acc: 0.838023
+mean objectness_loss: 0.122519
+mean pos_ratio: 0.092578
+mean sem_cls_loss: 1.216192
+mean size_cls_loss: 1.210271
+mean size_reg_loss: 0.028643
+mean vote_loss: 0.623256
+ ---- batch: 110 ----
+mean box_loss: 0.609763
+mean center_loss: 0.103509
+mean heading_cls_loss: 2.509067
+mean heading_reg_loss: 0.133190
+mean loss: 13.631288
+mean neg_ratio: 0.769824
+mean obj_acc: 0.883809
+mean objectness_loss: 0.091505
+mean pos_ratio: 0.079004
+mean sem_cls_loss: 0.980545
+mean size_cls_loss: 0.990832
+mean size_reg_loss: 0.023073
+mean vote_loss: 0.609559
+ ---- batch: 120 ----
+mean box_loss: 0.667873
+mean center_loss: 0.112566
+mean heading_cls_loss: 2.219863
+mean heading_reg_loss: 0.164896
+mean loss: 15.267928
+mean neg_ratio: 0.815332
+mean obj_acc: 0.850518
+mean objectness_loss: 0.092897
+mean pos_ratio: 0.060742
+mean sem_cls_loss: 1.253949
+mean size_cls_loss: 1.244929
+mean size_reg_loss: 0.043932
+mean vote_loss: 0.687076
+ ---- batch: 130 ----
+mean box_loss: 0.675814
+mean center_loss: 0.140998
+mean heading_cls_loss: 2.221741
+mean heading_reg_loss: 0.155866
+mean loss: 15.147144
+mean neg_ratio: 0.823828
+mean obj_acc: 0.867325
+mean objectness_loss: 0.085058
+mean pos_ratio: 0.057910
+mean sem_cls_loss: 1.239585
+mean size_cls_loss: 1.228895
+mean size_reg_loss: 0.033886
+mean vote_loss: 0.672413
+**** EPOCH 009 ****
+Current learning rate: 0.001000
+Current BN decay momentum: 0.500000
+2025-10-30 14:10:18.185374
+ ---- batch: 010 ----
+mean box_loss: 0.691482
+mean center_loss: 0.113651
+mean heading_cls_loss: 2.134816
+mean heading_reg_loss: 0.169008
+mean loss: 16.902874
+mean neg_ratio: 0.810156
+mean obj_acc: 0.858580
+mean objectness_loss: 0.100103
+mean pos_ratio: 0.057031
+mean sem_cls_loss: 1.391155
+mean size_cls_loss: 1.386869
+mean size_reg_loss: 0.056654
+mean vote_loss: 0.809639
+ ---- batch: 020 ----
+mean box_loss: 0.634792
+mean center_loss: 0.113334
+mean heading_cls_loss: 2.211246
+mean heading_reg_loss: 0.123440
+mean loss: 14.922687
+mean neg_ratio: 0.741504
+mean obj_acc: 0.853128
+mean objectness_loss: 0.126087
+mean pos_ratio: 0.088184
+mean sem_cls_loss: 1.253275
+mean size_cls_loss: 1.245683
+mean size_reg_loss: 0.052325
+mean vote_loss: 0.669105
+ ---- batch: 030 ----
+mean box_loss: 0.648561
+mean center_loss: 0.101411
+mean heading_cls_loss: 2.530606
+mean heading_reg_loss: 0.138829
+mean loss: 14.351684
+mean neg_ratio: 0.848926
+mean obj_acc: 0.895502
+mean objectness_loss: 0.079584
+mean pos_ratio: 0.052637
+mean sem_cls_loss: 1.105366
+mean size_cls_loss: 1.098943
+mean size_reg_loss: 0.045366
+mean vote_loss: 0.636278
+ ---- batch: 040 ----
+mean box_loss: 0.645801
+mean center_loss: 0.094782
+mean heading_cls_loss: 2.373688
+mean heading_reg_loss: 0.193200
+mean loss: 13.798360
+mean neg_ratio: 0.742480
+mean obj_acc: 0.884318
+mean objectness_loss: 0.114197
+mean pos_ratio: 0.090527
+mean sem_cls_loss: 0.922127
+mean size_cls_loss: 0.923364
+mean size_reg_loss: 0.028114
+mean vote_loss: 0.584724
+ ---- batch: 050 ----
+mean box_loss: 0.593790
+mean center_loss: 0.090026
+mean heading_cls_loss: 2.442825
+mean heading_reg_loss: 0.138447
+mean loss: 13.559486
+mean neg_ratio: 0.770312
+mean obj_acc: 0.876170
+mean objectness_loss: 0.094399
+mean pos_ratio: 0.079102
+mean sem_cls_loss: 0.952978
+mean size_cls_loss: 0.947756
+mean size_reg_loss: 0.026259
+mean vote_loss: 0.619661
+ ---- batch: 060 ----
+mean box_loss: 0.654648
+mean center_loss: 0.070105
+mean heading_cls_loss: 2.258459
+mean heading_reg_loss: 0.198354
+mean loss: 14.777725
+mean neg_ratio: 0.787988
+mean obj_acc: 0.854473
+mean objectness_loss: 0.100926
+mean pos_ratio: 0.070215
+mean sem_cls_loss: 1.261366
+mean size_cls_loss: 1.251175
+mean size_reg_loss: 0.035225
+mean vote_loss: 0.646525
+ ---- batch: 070 ----
+mean box_loss: 0.612641
+mean center_loss: 0.083685
+mean heading_cls_loss: 2.244629
+mean heading_reg_loss: 0.171979
+mean loss: 13.526213
+mean neg_ratio: 0.739551
+mean obj_acc: 0.860375
+mean objectness_loss: 0.103730
+mean pos_ratio: 0.082520
+mean sem_cls_loss: 0.989446
+mean size_cls_loss: 0.967557
+mean size_reg_loss: 0.035759
+mean vote_loss: 0.589170
+ ---- batch: 080 ----
+mean box_loss: 0.585110
+mean center_loss: 0.094899
+mean heading_cls_loss: 2.047457
+mean heading_reg_loss: 0.177182
+mean loss: 13.681061
+mean neg_ratio: 0.773730
+mean obj_acc: 0.860904
+mean objectness_loss: 0.096227
+mean pos_ratio: 0.079980
+mean sem_cls_loss: 0.761963
+mean size_cls_loss: 0.763699
+mean size_reg_loss: 0.031913
+mean vote_loss: 0.658686
+ ---- batch: 090 ----
+mean box_loss: 0.634839
+mean center_loss: 0.084163
+mean heading_cls_loss: 2.330439
+mean heading_reg_loss: 0.171762
+mean loss: 14.112206
+mean neg_ratio: 0.800391
+mean obj_acc: 0.863445
+mean objectness_loss: 0.089561
+mean pos_ratio: 0.060352
+mean sem_cls_loss: 0.853864
+mean size_cls_loss: 0.850666
+mean size_reg_loss: 0.060804
+mean vote_loss: 0.646214
+ ---- batch: 100 ----
+mean box_loss: 0.635432
+mean center_loss: 0.113961
+mean heading_cls_loss: 2.326666
+mean heading_reg_loss: 0.167572
+mean loss: 12.976778
+mean neg_ratio: 0.749707
+mean obj_acc: 0.886335
+mean objectness_loss: 0.099929
+mean pos_ratio: 0.087500
+mean sem_cls_loss: 0.776382
+mean size_cls_loss: 0.779452
+mean size_reg_loss: 0.043287
+mean vote_loss: 0.534643
+ ---- batch: 110 ----
+mean box_loss: 0.644676
+mean center_loss: 0.078536
+mean heading_cls_loss: 2.098431
+mean heading_reg_loss: 0.195266
+mean loss: 13.748773
+mean neg_ratio: 0.817090
+mean obj_acc: 0.841978
+mean objectness_loss: 0.094466
+mean pos_ratio: 0.063574
+mean sem_cls_loss: 1.231133
+mean size_cls_loss: 1.223033
+mean size_reg_loss: 0.038728
+mean vote_loss: 0.559855
+ ---- batch: 120 ----
+mean box_loss: 0.624469
+mean center_loss: 0.076055
+mean heading_cls_loss: 2.208979
+mean heading_reg_loss: 0.191788
+mean loss: 13.509901
+mean neg_ratio: 0.760742
+mean obj_acc: 0.892615
+mean objectness_loss: 0.094403
+mean pos_ratio: 0.076660
+mean sem_cls_loss: 1.026348
+mean size_cls_loss: 1.035662
+mean size_reg_loss: 0.032161
+mean vote_loss: 0.576685
+ ---- batch: 130 ----
+mean box_loss: 0.642751
+mean center_loss: 0.085450
+mean heading_cls_loss: 2.255697
+mean heading_reg_loss: 0.196193
+mean loss: 14.080159
+mean neg_ratio: 0.744629
+mean obj_acc: 0.880425
+mean objectness_loss: 0.102982
+mean pos_ratio: 0.090723
+mean sem_cls_loss: 1.030792
+mean size_cls_loss: 1.025580
+mean size_reg_loss: 0.032980
+mean vote_loss: 0.610695
+eval mean box_loss: 0.627003
+eval mean center_loss: 0.083554
+eval mean heading_cls_loss: 2.309759
+eval mean heading_reg_loss: 0.165190
+eval mean loss: 14.061056
+eval mean neg_ratio: 0.734158
+eval mean obj_acc: 0.805514
+eval mean objectness_loss: 0.115237
+eval mean pos_ratio: 0.090597
+eval mean sem_cls_loss: 1.133017
+eval mean size_cls_loss: 1.137366
+eval mean size_reg_loss: 0.033548
+eval mean vote_loss: 0.608182
+eval bed Average Precision: 0.320432
+eval table Average Precision: 0.200394
+eval sofa Average Precision: 0.058414
+eval chair Average Precision: 0.221239
+eval toilet Average Precision: 0.034679
+eval desk Average Precision: 0.044301
+eval dresser Average Precision: 0.002273
+eval night_stand Average Precision: 0.002683
+eval bookshelf Average Precision: 0.001877
+eval bathtub Average Precision: 0.000284
+eval mAP: 0.088658
+eval bed Recall: 0.782524
+eval table Recall: 0.695486
+eval sofa Recall: 0.714514
+eval chair Recall: 0.754393
+eval toilet Recall: 0.896552
+eval desk Recall: 0.655154
+eval dresser Recall: 0.527523
+eval night_stand Recall: 0.658824
+eval bookshelf Recall: 0.372340
+eval bathtub Recall: 0.224490
+eval AR: 0.628180
+**** EPOCH 010 ****
+Current learning rate: 0.001000
+Current BN decay momentum: 0.500000
+2025-10-30 14:19:45.241297
+ ---- batch: 010 ----
+mean box_loss: 0.577646
+mean center_loss: 0.089121
+mean heading_cls_loss: 2.215012
+mean heading_reg_loss: 0.151126
+mean loss: 14.355148
+mean neg_ratio: 0.784570
+mean obj_acc: 0.878354
+mean objectness_loss: 0.090292
+mean pos_ratio: 0.073633
+mean sem_cls_loss: 0.803481
+mean size_cls_loss: 0.800635
+mean size_reg_loss: 0.035835
+mean vote_loss: 0.732375
+ ---- batch: 020 ----
+mean box_loss: 0.572365
+mean center_loss: 0.084081
+mean heading_cls_loss: 2.271855
+mean heading_reg_loss: 0.149282
+mean loss: 12.975874
+mean neg_ratio: 0.717676
+mean obj_acc: 0.891854
+mean objectness_loss: 0.097578
+mean pos_ratio: 0.102051
+mean sem_cls_loss: 0.821523
+mean size_cls_loss: 0.820556
+mean size_reg_loss: 0.029761
+mean vote_loss: 0.594281
+ ---- batch: 030 ----
+mean box_loss: 0.740418
+mean center_loss: 0.090373
+mean heading_cls_loss: 2.322634
+mean heading_reg_loss: 0.247215
+mean loss: 16.751198
+mean neg_ratio: 0.829297
+mean obj_acc: 0.846204
+mean objectness_loss: 0.095103
+mean pos_ratio: 0.051758
+mean sem_cls_loss: 1.390902
+mean size_cls_loss: 1.392331
+mean size_reg_loss: 0.031333
+mean vote_loss: 0.748060
+ ---- batch: 040 ----
+mean box_loss: 0.610191
+mean center_loss: 0.106514
+mean heading_cls_loss: 2.237388
+mean heading_reg_loss: 0.157160
+mean loss: 13.181614
+mean neg_ratio: 0.752832
+mean obj_acc: 0.868500
+mean objectness_loss: 0.101771
+mean pos_ratio: 0.085449
+mean sem_cls_loss: 0.905337
+mean size_cls_loss: 0.902537
+mean size_reg_loss: 0.032525
+mean vote_loss: 0.566551
+ ---- batch: 050 ----
+mean box_loss: 0.614387
+mean center_loss: 0.083908
+mean heading_cls_loss: 2.317708
+mean heading_reg_loss: 0.182790
+mean loss: 14.066720
+mean neg_ratio: 0.799023
+mean obj_acc: 0.897911
+mean objectness_loss: 0.070761
+mean pos_ratio: 0.060352
+mean sem_cls_loss: 0.779172
+mean size_cls_loss: 0.777981
+mean size_reg_loss: 0.038120
+mean vote_loss: 0.678988
+ ---- batch: 060 ----
+mean box_loss: 0.638633
+mean center_loss: 0.088313
+mean heading_cls_loss: 2.330131
+mean heading_reg_loss: 0.124810
+mean loss: 15.126514
+mean neg_ratio: 0.833496
+mean obj_acc: 0.871118
+mean objectness_loss: 0.079906
+mean pos_ratio: 0.058203
+mean sem_cls_loss: 1.371344
+mean size_cls_loss: 1.372832
+mean size_reg_loss: 0.055214
+mean vote_loss: 0.696931
+ ---- batch: 070 ----
+mean box_loss: 0.646036
+mean center_loss: 0.095348
+mean heading_cls_loss: 2.345223
+mean heading_reg_loss: 0.158134
+mean loss: 13.934147
+mean neg_ratio: 0.765332
+mean obj_acc: 0.883221
+mean objectness_loss: 0.104313
+mean pos_ratio: 0.081836
+mean sem_cls_loss: 1.183678
+mean size_cls_loss: 1.165913
+mean size_reg_loss: 0.041441
+mean vote_loss: 0.576854
+ ---- batch: 080 ----
+mean box_loss: 0.658446
+mean center_loss: 0.082853
+mean heading_cls_loss: 2.327488
+mean heading_reg_loss: 0.183056
+mean loss: 15.138520
+mean neg_ratio: 0.846289
+mean obj_acc: 0.886279
+mean objectness_loss: 0.077730
+mean pos_ratio: 0.044531
+mean sem_cls_loss: 1.251534
+mean size_cls_loss: 1.240916
+mean size_reg_loss: 0.035697
+mean vote_loss: 0.691388
+ ---- batch: 090 ----
+mean box_loss: 0.602017
+mean center_loss: 0.118446
+mean heading_cls_loss: 1.879026
+mean heading_reg_loss: 0.184079
+mean loss: 14.405045
+mean neg_ratio: 0.759277
+mean obj_acc: 0.884984
+mean objectness_loss: 0.111705
+mean pos_ratio: 0.082812
+mean sem_cls_loss: 0.933453
+mean size_cls_loss: 0.932650
+mean size_reg_loss: 0.018325
+mean vote_loss: 0.689289
+ ---- batch: 100 ----
+mean box_loss: 0.678319
+mean center_loss: 0.095885
+mean heading_cls_loss: 2.258551
+mean heading_reg_loss: 0.215829
+mean loss: 14.313504
+mean neg_ratio: 0.793555
+mean obj_acc: 0.923524
+mean objectness_loss: 0.078877
+mean pos_ratio: 0.073926
+mean sem_cls_loss: 1.011298
+mean size_cls_loss: 1.017218
+mean size_reg_loss: 0.039028
+mean vote_loss: 0.612463
+ ---- batch: 110 ----
+mean box_loss: 0.682476
+mean center_loss: 0.106869
+mean heading_cls_loss: 2.208342
+mean heading_reg_loss: 0.180026
+mean loss: 14.925991
+mean neg_ratio: 0.794336
+mean obj_acc: 0.906516
+mean objectness_loss: 0.086918
+mean pos_ratio: 0.064941
+mean sem_cls_loss: 1.230701
+mean size_cls_loss: 1.240025
+mean size_reg_loss: 0.050744
+mean vote_loss: 0.643594
+ ---- batch: 120 ----
+mean box_loss: 0.602224
+mean center_loss: 0.091555
+mean heading_cls_loss: 2.379848
+mean heading_reg_loss: 0.139978
+mean loss: 13.959564
+mean neg_ratio: 0.796582
+mean obj_acc: 0.891252
+mean objectness_loss: 0.085281
+mean pos_ratio: 0.068262
+mean sem_cls_loss: 0.991851
+mean size_cls_loss: 0.987380
+mean size_reg_loss: 0.033968
+mean vote_loss: 0.651907
+ ---- batch: 130 ----
+mean box_loss: 0.617475
+mean center_loss: 0.083185
+mean heading_cls_loss: 2.287912
+mean heading_reg_loss: 0.165260
+mean loss: 13.262570
+mean neg_ratio: 0.772852
+mean obj_acc: 0.895239
+mean objectness_loss: 0.089586
+mean pos_ratio: 0.079687
+mean sem_cls_loss: 1.050662
+mean size_cls_loss: 1.037690
+mean size_reg_loss: 0.036470
+mean vote_loss: 0.558923
+**** EPOCH 011 ****
+Current learning rate: 0.001000
+Current BN decay momentum: 0.500000
+2025-10-30 14:20:21.845761
+ ---- batch: 010 ----
+mean box_loss: 0.568992
+mean center_loss: 0.081501
+mean heading_cls_loss: 2.191913
+mean heading_reg_loss: 0.148763
+mean loss: 12.597929
+mean neg_ratio: 0.788770
+mean obj_acc: 0.905809
+mean objectness_loss: 0.089838
+mean pos_ratio: 0.074316
+mean sem_cls_loss: 0.854996
+mean size_cls_loss: 0.856193
+mean size_reg_loss: 0.033917
+mean vote_loss: 0.560382
+ ---- batch: 020 ----
+mean box_loss: 0.603292
+mean center_loss: 0.087439
+mean heading_cls_loss: 2.295729
+mean heading_reg_loss: 0.157545
+mean loss: 13.965552
+mean neg_ratio: 0.789160
+mean obj_acc: 0.867139
+mean objectness_loss: 0.094836
+mean pos_ratio: 0.063086
+mean sem_cls_loss: 1.025563
+mean size_cls_loss: 1.026394
+mean size_reg_loss: 0.026097
+mean vote_loss: 0.643289
+ ---- batch: 030 ----
+mean box_loss: 0.652893
+mean center_loss: 0.066070
+mean heading_cls_loss: 2.265592
+mean heading_reg_loss: 0.247046
+mean loss: 12.756770
+mean neg_ratio: 0.741602
+mean obj_acc: 0.887531
+mean objectness_loss: 0.105468
+mean pos_ratio: 0.099707
+mean sem_cls_loss: 0.920727
+mean size_cls_loss: 0.912541
+mean size_reg_loss: 0.021963
+mean vote_loss: 0.477977
+ ---- batch: 040 ----
+mean box_loss: 0.609133
+mean center_loss: 0.082212
+mean heading_cls_loss: 2.254461
+mean heading_reg_loss: 0.177061
+mean loss: 13.550405
+mean neg_ratio: 0.695605
+mean obj_acc: 0.898319
+mean objectness_loss: 0.099058
+mean pos_ratio: 0.107617
+mean sem_cls_loss: 0.914274
+mean size_cls_loss: 0.918472
+mean size_reg_loss: 0.032567
+mean vote_loss: 0.604951
+ ---- batch: 050 ----
+mean box_loss: 0.541837
+mean center_loss: 0.094637
+mean heading_cls_loss: 2.106546
+mean heading_reg_loss: 0.113348
+mean loss: 13.272181
+mean neg_ratio: 0.819922
+mean obj_acc: 0.850292
+mean objectness_loss: 0.083387
+mean pos_ratio: 0.063281
+mean sem_cls_loss: 0.872410
+mean size_cls_loss: 0.880591
+mean size_reg_loss: 0.035138
+mean vote_loss: 0.656447
+ ---- batch: 060 ----
+mean box_loss: 0.631236
+mean center_loss: 0.088844
+mean heading_cls_loss: 2.133824
+mean heading_reg_loss: 0.212788
+mean loss: 14.658828
+mean neg_ratio: 0.796094
+mean obj_acc: 0.873437
+mean objectness_loss: 0.088018
+mean pos_ratio: 0.069922
+mean sem_cls_loss: 0.880253
+mean size_cls_loss: 0.881693
+mean size_reg_loss: 0.028052
+mean vote_loss: 0.702613
+ ---- batch: 070 ----
+mean box_loss: 0.702278
+mean center_loss: 0.112828
+mean heading_cls_loss: 2.302457
+mean heading_reg_loss: 0.210893
+mean loss: 14.891235
+mean neg_ratio: 0.766992
+mean obj_acc: 0.885701
+mean objectness_loss: 0.105045
+mean pos_ratio: 0.084375
+mean sem_cls_loss: 1.010420
+mean size_cls_loss: 1.007649
+mean size_reg_loss: 0.047546
+mean vote_loss: 0.633280
+ ---- batch: 080 ----
+mean box_loss: 0.664820
+mean center_loss: 0.102061
+mean heading_cls_loss: 2.154728
+mean heading_reg_loss: 0.163095
+mean loss: 16.833352
+mean neg_ratio: 0.826465
+mean obj_acc: 0.875047
+mean objectness_loss: 0.084983
+mean pos_ratio: 0.054492
+mean sem_cls_loss: 1.240928
+mean size_cls_loss: 1.241965
+mean size_reg_loss: 0.059994
+mean vote_loss: 0.851931
+ ---- batch: 090 ----
+mean box_loss: 0.599155
+mean center_loss: 0.082537
+mean heading_cls_loss: 2.436147
+mean heading_reg_loss: 0.144667
+mean loss: 13.659159
+mean neg_ratio: 0.819629
+mean obj_acc: 0.909412
+mean objectness_loss: 0.070587
+mean pos_ratio: 0.057031
+mean sem_cls_loss: 0.944303
+mean size_cls_loss: 0.945251
+mean size_reg_loss: 0.033811
+mean vote_loss: 0.637037
+ ---- batch: 100 ----
+mean box_loss: 0.528384
+mean center_loss: 0.066678
+mean heading_cls_loss: 1.908127
+mean heading_reg_loss: 0.131749
+mean loss: 12.002754
+mean neg_ratio: 0.769922
+mean obj_acc: 0.872057
+mean objectness_loss: 0.106159
+mean pos_ratio: 0.087500
+mean sem_cls_loss: 0.922357
+mean size_cls_loss: 0.919373
+mean size_reg_loss: 0.047206
+mean vote_loss: 0.526577
+ ---- batch: 110 ----
+mean box_loss: 0.591814
+mean center_loss: 0.069620
+mean heading_cls_loss: 2.270865
+mean heading_reg_loss: 0.154006
+mean loss: 13.018512
+mean neg_ratio: 0.768066
+mean obj_acc: 0.906125
+mean objectness_loss: 0.088697
+mean pos_ratio: 0.082227
+mean sem_cls_loss: 1.015808
+mean size_cls_loss: 1.029026
+mean size_reg_loss: 0.038199
+mean vote_loss: 0.564107
+ ---- batch: 120 ----
+mean box_loss: 0.597668
+mean center_loss: 0.064758
+mean heading_cls_loss: 2.111084
+mean heading_reg_loss: 0.186631
+mean loss: 13.010893
+mean neg_ratio: 0.803906
+mean obj_acc: 0.909922
+mean objectness_loss: 0.080267
+mean pos_ratio: 0.064551
+mean sem_cls_loss: 1.062120
+mean size_cls_loss: 1.059245
+mean size_reg_loss: 0.029246
+mean vote_loss: 0.557076
+ ---- batch: 130 ----
+mean box_loss: 0.577485
+mean center_loss: 0.077714
+mean heading_cls_loss: 2.317083
+mean heading_reg_loss: 0.140664
+mean loss: 13.120131
+mean neg_ratio: 0.824902
+mean obj_acc: 0.902319
+mean objectness_loss: 0.082891
+mean pos_ratio: 0.055762
+mean sem_cls_loss: 0.851105
+mean size_cls_loss: 0.842897
+mean size_reg_loss: 0.043108
+mean vote_loss: 0.607972
+**** EPOCH 012 ****
+Current learning rate: 0.001000
+Current BN decay momentum: 0.500000
+2025-10-30 14:20:59.701902
+ ---- batch: 010 ----
+mean box_loss: 0.576576
+mean center_loss: 0.074772
+mean heading_cls_loss: 2.305280
+mean heading_reg_loss: 0.157656
+mean loss: 12.063882
+mean neg_ratio: 0.798242
+mean obj_acc: 0.934706
+mean objectness_loss: 0.070949
+mean pos_ratio: 0.073535
+mean sem_cls_loss: 0.825573
+mean size_cls_loss: 0.839938
+mean size_reg_loss: 0.029627
+mean vote_loss: 0.511780
+ ---- batch: 020 ----
+mean box_loss: 0.623843
+mean center_loss: 0.092962
+mean heading_cls_loss: 2.104298
+mean heading_reg_loss: 0.203107
+mean loss: 13.031257
+mean neg_ratio: 0.783789
+mean obj_acc: 0.900727
+mean objectness_loss: 0.081322
+mean pos_ratio: 0.080078
+mean sem_cls_loss: 0.891668
+mean size_cls_loss: 0.894951
+mean size_reg_loss: 0.027848
+mean vote_loss: 0.549455
+ ---- batch: 030 ----
+mean box_loss: 0.639430
+mean center_loss: 0.094075
+mean heading_cls_loss: 2.254761
+mean heading_reg_loss: 0.182389
+mean loss: 13.653951
+mean neg_ratio: 0.745801
+mean obj_acc: 0.889332
+mean objectness_loss: 0.108433
+mean pos_ratio: 0.091211
+mean sem_cls_loss: 0.971409
+mean size_cls_loss: 0.964725
+mean size_reg_loss: 0.041017
+mean vote_loss: 0.574608
+ ---- batch: 040 ----
+mean box_loss: 0.604066
+mean center_loss: 0.066124
+mean heading_cls_loss: 2.239351
+mean heading_reg_loss: 0.175430
+mean loss: 12.981657
+mean neg_ratio: 0.691016
+mean obj_acc: 0.888105
+mean objectness_loss: 0.111570
+mean pos_ratio: 0.108984
+mean sem_cls_loss: 1.049814
+mean size_cls_loss: 1.054969
+mean size_reg_loss: 0.033080
+mean vote_loss: 0.533334
+ ---- batch: 050 ----
+mean box_loss: 0.701322
+mean center_loss: 0.086602
+mean heading_cls_loss: 2.269288
+mean heading_reg_loss: 0.220624
+mean loss: 15.200079
+mean neg_ratio: 0.754980
+mean obj_acc: 0.853908
+mean objectness_loss: 0.100736
+mean pos_ratio: 0.091016
+mean sem_cls_loss: 1.234121
+mean size_cls_loss: 1.233114
+mean size_reg_loss: 0.043856
+mean vote_loss: 0.644906
+ ---- batch: 060 ----
+mean box_loss: 0.609689
+mean center_loss: 0.082974
+mean heading_cls_loss: 1.998230
+mean heading_reg_loss: 0.209645
+mean loss: 13.600273
+mean neg_ratio: 0.818945
+mean obj_acc: 0.799462
+mean objectness_loss: 0.099997
+mean pos_ratio: 0.054297
+mean sem_cls_loss: 0.880947
+mean size_cls_loss: 0.873293
+mean size_reg_loss: 0.029918
+mean vote_loss: 0.612245
+ ---- batch: 070 ----
+mean box_loss: 0.594236
+mean center_loss: 0.068908
+mean heading_cls_loss: 2.265351
+mean heading_reg_loss: 0.197948
+mean loss: 12.342150
+mean neg_ratio: 0.766406
+mean obj_acc: 0.873388
+mean objectness_loss: 0.085914
+mean pos_ratio: 0.098535
+mean sem_cls_loss: 0.771466
+mean size_cls_loss: 0.769920
+mean size_reg_loss: 0.023853
+mean vote_loss: 0.519875
+ ---- batch: 080 ----
+mean box_loss: 0.667296
+mean center_loss: 0.093639
+mean heading_cls_loss: 2.200764
+mean heading_reg_loss: 0.216855
+mean loss: 14.877589
+mean neg_ratio: 0.801953
+mean obj_acc: 0.853367
+mean objectness_loss: 0.094245
+mean pos_ratio: 0.062012
+mean sem_cls_loss: 1.106568
+mean size_cls_loss: 1.096374
+mean size_reg_loss: 0.027088
+mean vote_loss: 0.662684
+ ---- batch: 090 ----
+mean box_loss: 0.540374
+mean center_loss: 0.079186
+mean heading_cls_loss: 2.007328
+mean heading_reg_loss: 0.153659
+mean loss: 12.084068
+mean neg_ratio: 0.823047
+mean obj_acc: 0.859744
+mean objectness_loss: 0.097386
+mean pos_ratio: 0.064258
+mean sem_cls_loss: 0.748833
+mean size_cls_loss: 0.744760
+mean size_reg_loss: 0.032320
+mean vote_loss: 0.544456
+ ---- batch: 100 ----
+mean box_loss: 0.598252
+mean center_loss: 0.082019
+mean heading_cls_loss: 2.195824
+mean heading_reg_loss: 0.151279
+mean loss: 13.695755
+mean neg_ratio: 0.799121
+mean obj_acc: 0.874167
+mean objectness_loss: 0.094763
+mean pos_ratio: 0.067090
+mean sem_cls_loss: 0.926108
+mean size_cls_loss: 0.935750
+mean size_reg_loss: 0.051796
+mean vote_loss: 0.631331
+ ---- batch: 110 ----
+mean box_loss: 0.591963
+mean center_loss: 0.070520
+mean heading_cls_loss: 2.258030
+mean heading_reg_loss: 0.166057
+mean loss: 13.165078
+mean neg_ratio: 0.763867
+mean obj_acc: 0.908879
+mean objectness_loss: 0.088711
+mean pos_ratio: 0.080469
+mean sem_cls_loss: 0.923770
+mean size_cls_loss: 0.924777
+mean size_reg_loss: 0.037105
+mean vote_loss: 0.587813
+ ---- batch: 120 ----
+mean box_loss: 0.652201
+mean center_loss: 0.117286
+mean heading_cls_loss: 2.155375
+mean heading_reg_loss: 0.142399
+mean loss: 16.343872
+mean neg_ratio: 0.828906
+mean obj_acc: 0.877533
+mean objectness_loss: 0.084739
+mean pos_ratio: 0.054590
+mean sem_cls_loss: 1.058229
+mean size_cls_loss: 1.054788
+mean size_reg_loss: 0.071499
+mean vote_loss: 0.833994
+ ---- batch: 130 ----
+mean box_loss: 0.568377
+mean center_loss: 0.073263
+mean heading_cls_loss: 2.317874
+mean heading_reg_loss: 0.144857
+mean loss: 12.948671
+mean neg_ratio: 0.751563
+mean obj_acc: 0.872993
+mean objectness_loss: 0.108326
+mean pos_ratio: 0.091699
+mean sem_cls_loss: 0.932103
+mean size_cls_loss: 0.929561
+mean size_reg_loss: 0.025513
+mean vote_loss: 0.579117
+**** EPOCH 013 ****
+Current learning rate: 0.001000
+Current BN decay momentum: 0.500000
+2025-10-30 14:21:37.360022
+ ---- batch: 010 ----
+mean box_loss: 0.567628
+mean center_loss: 0.083990
+mean heading_cls_loss: 2.136664
+mean heading_reg_loss: 0.143258
+mean loss: 13.080418
+mean neg_ratio: 0.794141
+mean obj_acc: 0.880860
+mean objectness_loss: 0.088624
+mean pos_ratio: 0.063281
+mean sem_cls_loss: 0.983973
+mean size_cls_loss: 0.985451
+mean size_reg_loss: 0.028169
+mean vote_loss: 0.597704
+ ---- batch: 020 ----
+mean box_loss: 0.657951
+mean center_loss: 0.088217
+mean heading_cls_loss: 2.170805
+mean heading_reg_loss: 0.211445
+mean loss: 13.477847
+mean neg_ratio: 0.761133
+mean obj_acc: 0.922830
+mean objectness_loss: 0.083399
+mean pos_ratio: 0.084180
+mean sem_cls_loss: 0.991439
+mean size_cls_loss: 0.999367
+mean size_reg_loss: 0.041271
+mean vote_loss: 0.548991
+ ---- batch: 030 ----
+mean box_loss: 0.530931
+mean center_loss: 0.065718
+mean heading_cls_loss: 2.146934
+mean heading_reg_loss: 0.153046
+mean loss: 12.319533
+mean neg_ratio: 0.699316
+mean obj_acc: 0.891427
+mean objectness_loss: 0.120347
+mean pos_ratio: 0.109766
+mean sem_cls_loss: 0.723793
+mean size_cls_loss: 0.718132
+mean size_reg_loss: 0.025659
+mean vote_loss: 0.568470
+ ---- batch: 040 ----
+mean box_loss: 0.606854
+mean center_loss: 0.068232
+mean heading_cls_loss: 2.078325
+mean heading_reg_loss: 0.189853
+mean loss: 13.683526
+mean neg_ratio: 0.765723
+mean obj_acc: 0.879017
+mean objectness_loss: 0.094394
+mean pos_ratio: 0.079199
+mean sem_cls_loss: 1.156516
+mean size_cls_loss: 1.142429
+mean size_reg_loss: 0.026694
+mean vote_loss: 0.598650
+ ---- batch: 050 ----
+mean box_loss: 0.607579
+mean center_loss: 0.078542
+mean heading_cls_loss: 2.295231
+mean heading_reg_loss: 0.184540
+mean loss: 12.936704
+mean neg_ratio: 0.715918
+mean obj_acc: 0.905918
+mean objectness_loss: 0.088540
+mean pos_ratio: 0.101953
+mean sem_cls_loss: 0.850671
+mean size_cls_loss: 0.854739
+mean size_reg_loss: 0.029500
+mean vote_loss: 0.556754
+ ---- batch: 060 ----
+mean box_loss: 0.570311
+mean center_loss: 0.083531
+mean heading_cls_loss: 2.202236
+mean heading_reg_loss: 0.145507
+mean loss: 13.125517
+mean neg_ratio: 0.781152
+mean obj_acc: 0.865513
+mean objectness_loss: 0.084388
+mean pos_ratio: 0.074219
+mean sem_cls_loss: 0.711614
+mean size_cls_loss: 0.706461
+mean size_reg_loss: 0.050404
+mean vote_loss: 0.628885
+ ---- batch: 070 ----
+mean box_loss: 0.549221
+mean center_loss: 0.076745
+mean heading_cls_loss: 2.196836
+mean heading_reg_loss: 0.133788
+mean loss: 12.771256
+mean neg_ratio: 0.796875
+mean obj_acc: 0.858584
+mean objectness_loss: 0.085671
+mean pos_ratio: 0.072852
+mean sem_cls_loss: 0.805479
+mean size_cls_loss: 0.805758
+mean size_reg_loss: 0.038427
+mean vote_loss: 0.604521
+ ---- batch: 080 ----
+mean box_loss: 0.575377
+mean center_loss: 0.069790
+mean heading_cls_loss: 2.100148
+mean heading_reg_loss: 0.171425
+mean loss: 13.309185
+mean neg_ratio: 0.825000
+mean obj_acc: 0.887377
+mean objectness_loss: 0.073453
+mean pos_ratio: 0.062598
+mean sem_cls_loss: 0.907025
+mean size_cls_loss: 0.913202
+mean size_reg_loss: 0.032827
+mean vote_loss: 0.628112
+ ---- batch: 090 ----
+mean box_loss: 0.611802
+mean center_loss: 0.077092
+mean heading_cls_loss: 2.154035
+mean heading_reg_loss: 0.171346
+mean loss: 13.777719
+mean neg_ratio: 0.733496
+mean obj_acc: 0.865262
+mean objectness_loss: 0.126768
+mean pos_ratio: 0.104102
+mean sem_cls_loss: 1.269626
+mean size_cls_loss: 1.261782
+mean size_reg_loss: 0.021782
+mean vote_loss: 0.575623
+ ---- batch: 100 ----
+mean box_loss: 0.656534
+mean center_loss: 0.085547
+mean heading_cls_loss: 2.437092
+mean heading_reg_loss: 0.173400
+mean loss: 14.792032
+mean neg_ratio: 0.806641
+mean obj_acc: 0.899750
+mean objectness_loss: 0.092330
+mean pos_ratio: 0.066504
+mean sem_cls_loss: 1.114896
+mean size_cls_loss: 1.101792
+mean size_reg_loss: 0.043699
+mean vote_loss: 0.665015
+ ---- batch: 110 ----
+mean box_loss: 0.643226
+mean center_loss: 0.093397
+mean heading_cls_loss: 2.182151
+mean heading_reg_loss: 0.174325
+mean loss: 13.918866
+mean neg_ratio: 0.775879
+mean obj_acc: 0.880360
+mean objectness_loss: 0.101408
+mean pos_ratio: 0.070996
+mean sem_cls_loss: 1.009416
+mean size_cls_loss: 1.006713
+mean size_reg_loss: 0.056617
+mean vote_loss: 0.597015
+ ---- batch: 120 ----
+mean box_loss: 0.659860
+mean center_loss: 0.101288
+mean heading_cls_loss: 2.295441
+mean heading_reg_loss: 0.177422
+mean loss: 15.036181
+mean neg_ratio: 0.784180
+mean obj_acc: 0.896277
+mean objectness_loss: 0.092504
+mean pos_ratio: 0.064941
+mean sem_cls_loss: 0.944229
+mean size_cls_loss: 0.950346
+mean size_reg_loss: 0.056571
+mean vote_loss: 0.703083
+ ---- batch: 130 ----
+mean box_loss: 0.556051
+mean center_loss: 0.103570
+mean heading_cls_loss: 1.802114
+mean heading_reg_loss: 0.166601
+mean loss: 13.118345
+mean neg_ratio: 0.797363
+mean obj_acc: 0.882152
+mean objectness_loss: 0.093978
+mean pos_ratio: 0.074023
+mean sem_cls_loss: 0.716923
+mean size_cls_loss: 0.716438
+mean size_reg_loss: 0.034024
+mean vote_loss: 0.637103
+**** EPOCH 014 ****
+Current learning rate: 0.001000
+Current BN decay momentum: 0.500000
+2025-10-30 14:22:15.699402
+ ---- batch: 010 ----
+mean box_loss: 0.611922
+mean center_loss: 0.085450
+mean heading_cls_loss: 2.137461
+mean heading_reg_loss: 0.173116
+mean loss: 12.951751
+mean neg_ratio: 0.781250
+mean obj_acc: 0.896877
+mean objectness_loss: 0.085092
+mean pos_ratio: 0.070410
+mean sem_cls_loss: 0.963455
+mean size_cls_loss: 0.972486
+mean size_reg_loss: 0.042361
+mean vote_loss: 0.544362
+ ---- batch: 020 ----
+mean box_loss: 0.569228
+mean center_loss: 0.081890
+mean heading_cls_loss: 2.206005
+mean heading_reg_loss: 0.169400
+mean loss: 12.609391
+mean neg_ratio: 0.790039
+mean obj_acc: 0.896883
+mean objectness_loss: 0.080197
+mean pos_ratio: 0.072852
+mean sem_cls_loss: 0.742523
+mean size_cls_loss: 0.738945
+mean size_reg_loss: 0.023443
+mean vote_loss: 0.577360
+ ---- batch: 030 ----
+mean box_loss: 0.567529
+mean center_loss: 0.099573
+mean heading_cls_loss: 2.119869
+mean heading_reg_loss: 0.135726
+mean loss: 12.944606
+mean neg_ratio: 0.744043
+mean obj_acc: 0.888229
+mean objectness_loss: 0.102410
+mean pos_ratio: 0.101367
+mean sem_cls_loss: 0.762977
+mean size_cls_loss: 0.761634
+mean size_reg_loss: 0.044079
+mean vote_loss: 0.599429
+ ---- batch: 040 ----
+mean box_loss: 0.626052
+mean center_loss: 0.074100
+mean heading_cls_loss: 2.163058
+mean heading_reg_loss: 0.152457
+mean loss: 14.183568
+mean neg_ratio: 0.759082
+mean obj_acc: 0.879402
+mean objectness_loss: 0.096937
+mean pos_ratio: 0.082617
+mean sem_cls_loss: 1.295903
+mean size_cls_loss: 1.295786
+mean size_reg_loss: 0.053610
+mean vote_loss: 0.614246
+ ---- batch: 050 ----
+mean box_loss: 0.499589
+mean center_loss: 0.066040
+mean heading_cls_loss: 2.040875
+mean heading_reg_loss: 0.119001
+mean loss: 11.648822
+mean neg_ratio: 0.755957
+mean obj_acc: 0.865394
+mean objectness_loss: 0.097997
+mean pos_ratio: 0.086914
+mean sem_cls_loss: 0.851121
+mean size_cls_loss: 0.848109
+mean size_reg_loss: 0.025649
+mean vote_loss: 0.531183
+ ---- batch: 060 ----
+mean box_loss: 0.601212
+mean center_loss: 0.082915
+mean heading_cls_loss: 2.354029
+mean heading_reg_loss: 0.173348
+mean loss: 13.059123
+mean neg_ratio: 0.756934
+mean obj_acc: 0.842655
+mean objectness_loss: 0.111293
+mean pos_ratio: 0.088281
+mean sem_cls_loss: 0.833057
+mean size_cls_loss: 0.841120
+mean size_reg_loss: 0.025435
+mean vote_loss: 0.565748
+ ---- batch: 070 ----
+mean box_loss: 0.652162
+mean center_loss: 0.074507
+mean heading_cls_loss: 2.277833
+mean heading_reg_loss: 0.181613
+mean loss: 15.093732
+mean neg_ratio: 0.811133
+mean obj_acc: 0.860156
+mean objectness_loss: 0.088058
+mean pos_ratio: 0.064258
+mean sem_cls_loss: 0.987617
+mean size_cls_loss: 0.982435
+mean size_reg_loss: 0.070016
+mean vote_loss: 0.714420
+ ---- batch: 080 ----
+mean box_loss: 0.595712
+mean center_loss: 0.086565
+mean heading_cls_loss: 2.053581
+mean heading_reg_loss: 0.187357
+mean loss: 13.390703
+mean neg_ratio: 0.739551
+mean obj_acc: 0.882908
+mean objectness_loss: 0.116794
+mean pos_ratio: 0.098145
+mean sem_cls_loss: 0.839713
+mean size_cls_loss: 0.851463
+mean size_reg_loss: 0.031284
+mean vote_loss: 0.600990
+ ---- batch: 090 ----
+mean box_loss: 0.624862
+mean center_loss: 0.103503
+mean heading_cls_loss: 2.191826
+mean heading_reg_loss: 0.133357
+mean loss: 13.765529
+mean neg_ratio: 0.801074
+mean obj_acc: 0.887229
+mean objectness_loss: 0.089371
+mean pos_ratio: 0.075586
+mean sem_cls_loss: 1.408489
+mean size_cls_loss: 1.424162
+mean size_reg_loss: 0.026403
+mean vote_loss: 0.566156
+ ---- batch: 100 ----
+mean box_loss: 0.619113
+mean center_loss: 0.079725
+mean heading_cls_loss: 1.969615
+mean heading_reg_loss: 0.188552
+mean loss: 13.897268
+mean neg_ratio: 0.791309
+mean obj_acc: 0.885472
+mean objectness_loss: 0.093564
+mean pos_ratio: 0.056250
+mean sem_cls_loss: 1.282306
+mean size_cls_loss: 1.288511
+mean size_reg_loss: 0.025022
+mean vote_loss: 0.595602
+ ---- batch: 110 ----
+mean box_loss: 0.637041
+mean center_loss: 0.104151
+mean heading_cls_loss: 2.295990
+mean heading_reg_loss: 0.161531
+mean loss: 13.332231
+mean neg_ratio: 0.712695
+mean obj_acc: 0.892980
+mean objectness_loss: 0.109223
+mean pos_ratio: 0.101465
+mean sem_cls_loss: 1.152498
+mean size_cls_loss: 1.138623
+mean size_reg_loss: 0.027898
+mean vote_loss: 0.526320
+ ---- batch: 120 ----
+mean box_loss: 0.587184
+mean center_loss: 0.077724
+mean heading_cls_loss: 2.014224
+mean heading_reg_loss: 0.174433
+mean loss: 13.454896
+mean neg_ratio: 0.789941
+mean obj_acc: 0.874629
+mean objectness_loss: 0.090849
+mean pos_ratio: 0.067773
+mean sem_cls_loss: 0.938034
+mean size_cls_loss: 0.949164
+mean size_reg_loss: 0.038689
+mean vote_loss: 0.619078
+ ---- batch: 130 ----
+mean box_loss: 0.587893
+mean center_loss: 0.089868
+mean heading_cls_loss: 2.045853
+mean heading_reg_loss: 0.157436
+mean loss: 13.084429
+mean neg_ratio: 0.780273
+mean obj_acc: 0.862873
+mean objectness_loss: 0.096654
+mean pos_ratio: 0.075098
+mean sem_cls_loss: 1.151775
+mean size_cls_loss: 1.126341
+mean size_reg_loss: 0.023369
+mean vote_loss: 0.557045
+**** EPOCH 015 ****
+Current learning rate: 0.001000
+Current BN decay momentum: 0.500000
+2025-10-30 14:22:54.045048
+ ---- batch: 010 ----
+mean box_loss: 0.594605
+mean center_loss: 0.093114
+mean heading_cls_loss: 2.183743
+mean heading_reg_loss: 0.154202
+mean loss: 14.371476
+mean neg_ratio: 0.814453
+mean obj_acc: 0.887731
+mean objectness_loss: 0.078877
+mean pos_ratio: 0.068066
+mean sem_cls_loss: 0.978692
+mean size_cls_loss: 0.985844
+mean size_reg_loss: 0.030330
+mean vote_loss: 0.705235
+ ---- batch: 020 ----
+mean box_loss: 0.703210
+mean center_loss: 0.129228
+mean heading_cls_loss: 2.330943
+mean heading_reg_loss: 0.206242
+mean loss: 16.060435
+mean neg_ratio: 0.806055
+mean obj_acc: 0.900027
+mean objectness_loss: 0.084369
+mean pos_ratio: 0.070801
+mean sem_cls_loss: 0.737694
+mean size_cls_loss: 0.737829
+mean size_reg_loss: 0.060863
+mean vote_loss: 0.786880
+ ---- batch: 030 ----
+mean box_loss: 0.680538
+mean center_loss: 0.097465
+mean heading_cls_loss: 1.970057
+mean heading_reg_loss: 0.213970
+mean loss: 15.110925
+mean neg_ratio: 0.790625
+mean obj_acc: 0.892006
+mean objectness_loss: 0.084220
+mean pos_ratio: 0.061523
+mean sem_cls_loss: 1.373211
+mean size_cls_loss: 1.363191
+mean size_reg_loss: 0.035778
+mean vote_loss: 0.651124
+ ---- batch: 040 ----
+mean box_loss: 0.578835
+mean center_loss: 0.093270
+mean heading_cls_loss: 2.088098
+mean heading_reg_loss: 0.166890
+mean loss: 13.230584
+mean neg_ratio: 0.705762
+mean obj_acc: 0.873831
+mean objectness_loss: 0.126484
+mean pos_ratio: 0.109473
+mean sem_cls_loss: 0.860928
+mean size_cls_loss: 0.855124
+mean size_reg_loss: 0.024352
+mean vote_loss: 0.594889
+ ---- batch: 050 ----
+mean box_loss: 0.508463
+mean center_loss: 0.081281
+mean heading_cls_loss: 2.076920
+mean heading_reg_loss: 0.117480
+mean loss: 12.278648
+mean neg_ratio: 0.795215
+mean obj_acc: 0.874902
+mean objectness_loss: 0.081038
+mean pos_ratio: 0.065918
+mean sem_cls_loss: 0.721741
+mean size_cls_loss: 0.723880
+mean size_reg_loss: 0.029622
+mean vote_loss: 0.606709
+ ---- batch: 060 ----
+mean box_loss: 0.638646
+mean center_loss: 0.089329
+mean heading_cls_loss: 2.068314
+mean heading_reg_loss: 0.213885
+mean loss: 14.534202
+mean neg_ratio: 0.775488
+mean obj_acc: 0.857268
+mean objectness_loss: 0.096932
+mean pos_ratio: 0.063184
+mean sem_cls_loss: 1.051718
+mean size_cls_loss: 1.031685
+mean size_reg_loss: 0.025433
+mean vote_loss: 0.661136
+ ---- batch: 070 ----
+mean box_loss: 0.573950
+mean center_loss: 0.081227
+mean heading_cls_loss: 2.047394
+mean heading_reg_loss: 0.171276
+mean loss: 13.058234
+mean neg_ratio: 0.731055
+mean obj_acc: 0.883176
+mean objectness_loss: 0.095937
+mean pos_ratio: 0.091602
+mean sem_cls_loss: 0.957141
+mean size_cls_loss: 0.956128
+mean size_reg_loss: 0.021095
+mean vote_loss: 0.588191
+ ---- batch: 080 ----
+mean box_loss: 0.633738
+mean center_loss: 0.104618
+mean heading_cls_loss: 2.198551
+mean heading_reg_loss: 0.193458
+mean loss: 13.710192
+mean neg_ratio: 0.723535
+mean obj_acc: 0.892014
+mean objectness_loss: 0.104045
+mean pos_ratio: 0.098730
+mean sem_cls_loss: 0.811107
+mean size_cls_loss: 0.816823
+mean size_reg_loss: 0.034125
+mean vote_loss: 0.604148
+ ---- batch: 090 ----
+mean box_loss: 0.678205
+mean center_loss: 0.108747
+mean heading_cls_loss: 2.194375
+mean heading_reg_loss: 0.212682
+mean loss: 14.504772
+mean neg_ratio: 0.857617
+mean obj_acc: 0.857932
+mean objectness_loss: 0.077235
+mean pos_ratio: 0.045508
+mean sem_cls_loss: 1.099609
+mean size_cls_loss: 1.100336
+mean size_reg_loss: 0.027305
+mean vote_loss: 0.623693
+ ---- batch: 100 ----
+mean box_loss: 0.573306
+mean center_loss: 0.088106
+mean heading_cls_loss: 2.245345
+mean heading_reg_loss: 0.143595
+mean loss: 12.360778
+mean neg_ratio: 0.784668
+mean obj_acc: 0.858663
+mean objectness_loss: 0.096581
+mean pos_ratio: 0.086816
+mean sem_cls_loss: 0.836961
+mean size_cls_loss: 0.839067
+mean size_reg_loss: 0.033163
+mean vote_loss: 0.530786
+ ---- batch: 110 ----
+mean box_loss: 0.641296
+mean center_loss: 0.089784
+mean heading_cls_loss: 2.262309
+mean heading_reg_loss: 0.186540
+mean loss: 16.398944
+mean neg_ratio: 0.816309
+mean obj_acc: 0.876703
+mean objectness_loss: 0.071904
+mean pos_ratio: 0.059863
+mean sem_cls_loss: 0.874606
+mean size_cls_loss: 0.873045
+mean size_reg_loss: 0.051436
+mean vote_loss: 0.875186
+ ---- batch: 120 ----
+mean box_loss: 0.541527
+mean center_loss: 0.070610
+mean heading_cls_loss: 2.208405
+mean heading_reg_loss: 0.117080
+mean loss: 12.063362
+mean neg_ratio: 0.713184
+mean obj_acc: 0.895744
+mean objectness_loss: 0.102312
+mean pos_ratio: 0.121777
+mean sem_cls_loss: 0.998489
+mean size_cls_loss: 0.996237
+mean size_reg_loss: 0.033373
+mean vote_loss: 0.513804
+ ---- batch: 130 ----
+mean box_loss: 0.620209
+mean center_loss: 0.093421
+mean heading_cls_loss: 2.344366
+mean heading_reg_loss: 0.150946
+mean loss: 13.956403
+mean neg_ratio: 0.814648
+mean obj_acc: 0.869505
+mean objectness_loss: 0.079302
+mean pos_ratio: 0.056348
+mean sem_cls_loss: 0.970564
+mean size_cls_loss: 0.965590
+mean size_reg_loss: 0.044846
+mean vote_loss: 0.638724
+**** EPOCH 016 ****
+Current learning rate: 0.001000
+Current BN decay momentum: 0.500000
+2025-10-30 14:23:32.209914
+ ---- batch: 010 ----
+mean box_loss: 0.620804
+mean center_loss: 0.086610
+mean heading_cls_loss: 2.032664
+mean heading_reg_loss: 0.172625
+mean loss: 14.448172
+mean neg_ratio: 0.816504
+mean obj_acc: 0.895261
+mean objectness_loss: 0.083116
+mean pos_ratio: 0.060156
+mean sem_cls_loss: 1.223699
+mean size_cls_loss: 1.238229
+mean size_reg_loss: 0.034480
+mean vote_loss: 0.660085
+ ---- batch: 020 ----
+mean box_loss: 0.605037
+mean center_loss: 0.093297
+mean heading_cls_loss: 2.146711
+mean heading_reg_loss: 0.151336
+mean loss: 14.253234
+mean neg_ratio: 0.708984
+mean obj_acc: 0.894271
+mean objectness_loss: 0.116038
+mean pos_ratio: 0.096680
+mean sem_cls_loss: 1.091319
+mean size_cls_loss: 1.084510
+mean size_reg_loss: 0.037283
+mean vote_loss: 0.653135
+ ---- batch: 030 ----
+mean box_loss: 0.566051
+mean center_loss: 0.073168
+mean heading_cls_loss: 2.020031
+mean heading_reg_loss: 0.166099
+mean loss: 12.069734
+mean neg_ratio: 0.742090
+mean obj_acc: 0.877893
+mean objectness_loss: 0.110360
+mean pos_ratio: 0.098633
+mean sem_cls_loss: 1.028345
+mean size_cls_loss: 1.030274
+mean size_reg_loss: 0.021754
+mean vote_loss: 0.482908
+ ---- batch: 040 ----
+mean box_loss: 0.575871
+mean center_loss: 0.079284
+mean heading_cls_loss: 2.201776
+mean heading_reg_loss: 0.160933
+mean loss: 13.072242
+mean neg_ratio: 0.793164
+mean obj_acc: 0.862800
+mean objectness_loss: 0.085878
+mean pos_ratio: 0.073730
+mean sem_cls_loss: 0.876252
+mean size_cls_loss: 0.880721
+mean size_reg_loss: 0.027405
+mean vote_loss: 0.600789
+ ---- batch: 050 ----
+mean box_loss: 0.625601
+mean center_loss: 0.112992
+mean heading_cls_loss: 2.022375
+mean heading_reg_loss: 0.156727
+mean loss: 13.837943
+mean neg_ratio: 0.712500
+mean obj_acc: 0.853590
+mean objectness_loss: 0.108132
+mean pos_ratio: 0.091699
+mean sem_cls_loss: 1.112912
+mean size_cls_loss: 1.100681
+mean size_reg_loss: 0.043576
+mean vote_loss: 0.592836
+ ---- batch: 060 ----
+mean box_loss: 0.604785
+mean center_loss: 0.080356
+mean heading_cls_loss: 2.101294
+mean heading_reg_loss: 0.208614
+mean loss: 12.615950
+mean neg_ratio: 0.754980
+mean obj_acc: 0.880747
+mean objectness_loss: 0.084764
+mean pos_ratio: 0.079980
+mean sem_cls_loss: 0.826646
+mean size_cls_loss: 0.822519
+mean size_reg_loss: 0.023434
+mean vote_loss: 0.531763
+ ---- batch: 070 ----
+mean box_loss: 0.535041
+mean center_loss: 0.064001
+mean heading_cls_loss: 2.388414
+mean heading_reg_loss: 0.125731
+mean loss: 12.123624
+mean neg_ratio: 0.806152
+mean obj_acc: 0.876766
+mean objectness_loss: 0.081775
+mean pos_ratio: 0.066406
+mean sem_cls_loss: 0.830648
+mean size_cls_loss: 0.821774
+mean size_reg_loss: 0.024290
+mean vote_loss: 0.553370
+ ---- batch: 080 ----
+mean box_loss: 0.635708
+mean center_loss: 0.081003
+mean heading_cls_loss: 2.040047
+mean heading_reg_loss: 0.203543
+mean loss: 14.695730
+mean neg_ratio: 0.812695
+mean obj_acc: 0.889790
+mean objectness_loss: 0.076718
+mean pos_ratio: 0.057227
+mean sem_cls_loss: 1.139858
+mean size_cls_loss: 1.138958
+mean size_reg_loss: 0.033262
+mean vote_loss: 0.681520
+ ---- batch: 090 ----
+mean box_loss: 0.561857
+mean center_loss: 0.083523
+mean heading_cls_loss: 2.057423
+mean heading_reg_loss: 0.143287
+mean loss: 13.010572
+mean neg_ratio: 0.789746
+mean obj_acc: 0.895531
+mean objectness_loss: 0.096674
+mean pos_ratio: 0.076270
+mean sem_cls_loss: 0.885389
+mean size_cls_loss: 0.881271
+mean size_reg_loss: 0.041178
+mean vote_loss: 0.602325
+ ---- batch: 100 ----
+mean box_loss: 0.611286
+mean center_loss: 0.082568
+mean heading_cls_loss: 2.225982
+mean heading_reg_loss: 0.173148
+mean loss: 12.989241
+mean neg_ratio: 0.760938
+mean obj_acc: 0.908702
+mean objectness_loss: 0.087167
+mean pos_ratio: 0.087402
+mean sem_cls_loss: 1.005718
+mean size_cls_loss: 1.017143
+mean size_reg_loss: 0.031258
+mean vote_loss: 0.543483
+ ---- batch: 110 ----
+mean box_loss: 0.516890
+mean center_loss: 0.059961
+mean heading_cls_loss: 1.866660
+mean heading_reg_loss: 0.160895
+mean loss: 11.173439
+mean neg_ratio: 0.759863
+mean obj_acc: 0.885233
+mean objectness_loss: 0.113998
+mean pos_ratio: 0.094629
+mean sem_cls_loss: 0.801220
+mean size_cls_loss: 0.805617
+mean size_reg_loss: 0.028807
+mean vote_loss: 0.463333
+ ---- batch: 120 ----
+mean box_loss: 0.621478
+mean center_loss: 0.066708
+mean heading_cls_loss: 2.226678
+mean heading_reg_loss: 0.205369
+mean loss: 12.949322
+mean neg_ratio: 0.714551
+mean obj_acc: 0.894802
+mean objectness_loss: 0.105467
+mean pos_ratio: 0.108105
+mean sem_cls_loss: 0.655686
+mean size_cls_loss: 0.657021
+mean size_reg_loss: 0.061032
+mean vote_loss: 0.555151
+ ---- batch: 130 ----
+mean box_loss: 0.563380
+mean center_loss: 0.068028
+mean heading_cls_loss: 2.065952
+mean heading_reg_loss: 0.153037
+mean loss: 14.158604
+mean neg_ratio: 0.808008
+mean obj_acc: 0.864618
+mean objectness_loss: 0.080952
+mean pos_ratio: 0.065039
+mean sem_cls_loss: 1.063264
+mean size_cls_loss: 1.055733
+mean size_reg_loss: 0.030147
+mean vote_loss: 0.705678
+**** EPOCH 017 ****
+Current learning rate: 0.001000
+Current BN decay momentum: 0.500000
+2025-10-30 14:24:10.520449
+ ---- batch: 010 ----
+mean box_loss: 0.618607
+mean center_loss: 0.104340
+mean heading_cls_loss: 1.986204
+mean heading_reg_loss: 0.167976
+mean loss: 13.573824
+mean neg_ratio: 0.817480
+mean obj_acc: 0.847120
+mean objectness_loss: 0.101838
+mean pos_ratio: 0.059570
+mean sem_cls_loss: 0.954334
+mean size_cls_loss: 0.947157
+mean size_reg_loss: 0.052955
+mean vote_loss: 0.592423
+ ---- batch: 020 ----
+mean box_loss: 0.630408
+mean center_loss: 0.085603
+mean heading_cls_loss: 2.311488
+mean heading_reg_loss: 0.156309
+mean loss: 13.846298
+mean neg_ratio: 0.797266
+mean obj_acc: 0.906452
+mean objectness_loss: 0.073525
+mean pos_ratio: 0.067383
+mean sem_cls_loss: 1.220250
+mean size_cls_loss: 1.236248
+mean size_reg_loss: 0.033722
+mean vote_loss: 0.595434
+ ---- batch: 030 ----
+mean box_loss: 0.604491
+mean center_loss: 0.075570
+mean heading_cls_loss: 2.043952
+mean heading_reg_loss: 0.174322
+mean loss: 13.072142
+mean neg_ratio: 0.779590
+mean obj_acc: 0.913062
+mean objectness_loss: 0.080889
+mean pos_ratio: 0.072656
+mean sem_cls_loss: 1.092317
+mean size_cls_loss: 1.083265
+mean size_reg_loss: 0.041877
+mean vote_loss: 0.553047
+ ---- batch: 040 ----
+mean box_loss: 0.489779
+mean center_loss: 0.089109
+mean heading_cls_loss: 1.947241
+mean heading_reg_loss: 0.105485
+mean loss: 12.020847
+mean neg_ratio: 0.719336
+mean obj_acc: 0.867132
+mean objectness_loss: 0.126686
+mean pos_ratio: 0.111035
+mean sem_cls_loss: 0.752683
+mean size_cls_loss: 0.751791
+mean size_reg_loss: 0.025281
+mean vote_loss: 0.573695
+ ---- batch: 050 ----
+mean box_loss: 0.694123
+mean center_loss: 0.144529
+mean heading_cls_loss: 2.131988
+mean heading_reg_loss: 0.154258
+mean loss: 17.178623
+mean neg_ratio: 0.840918
+mean obj_acc: 0.850530
+mean objectness_loss: 0.077596
+mean pos_ratio: 0.043066
+mean sem_cls_loss: 1.183168
+mean size_cls_loss: 1.169112
+mean size_reg_loss: 0.065225
+mean vote_loss: 0.866625
+ ---- batch: 060 ----
+mean box_loss: 0.567955
+mean center_loss: 0.082218
+mean heading_cls_loss: 2.243858
+mean heading_reg_loss: 0.145897
+mean loss: 12.411435
+mean neg_ratio: 0.775195
+mean obj_acc: 0.868816
+mean objectness_loss: 0.080421
+mean pos_ratio: 0.078711
+mean sem_cls_loss: 0.926912
+mean size_cls_loss: 0.928867
+mean size_reg_loss: 0.022568
+mean vote_loss: 0.540287
+ ---- batch: 070 ----
+mean box_loss: 0.619672
+mean center_loss: 0.090265
+mean heading_cls_loss: 2.086127
+mean heading_reg_loss: 0.191706
+mean loss: 12.755559
+mean neg_ratio: 0.796484
+mean obj_acc: 0.870744
+mean objectness_loss: 0.096161
+mean pos_ratio: 0.085449
+mean sem_cls_loss: 0.967883
+mean size_cls_loss: 0.965812
+mean size_reg_loss: 0.032508
+mean vote_loss: 0.511015
+ ---- batch: 080 ----
+mean box_loss: 0.581080
+mean center_loss: 0.073221
+mean heading_cls_loss: 2.219323
+mean heading_reg_loss: 0.139088
+mean loss: 12.806863
+mean neg_ratio: 0.819922
+mean obj_acc: 0.860958
+mean objectness_loss: 0.085932
+mean pos_ratio: 0.067480
+mean sem_cls_loss: 0.978212
+mean size_cls_loss: 0.974254
+mean size_reg_loss: 0.049414
+mean vote_loss: 0.558818
+ ---- batch: 090 ----
+mean box_loss: 0.701301
+mean center_loss: 0.074745
+mean heading_cls_loss: 2.103041
+mean heading_reg_loss: 0.265681
+mean loss: 13.821856
+mean neg_ratio: 0.776660
+mean obj_acc: 0.870736
+mean objectness_loss: 0.092934
+mean pos_ratio: 0.074707
+mean sem_cls_loss: 1.144044
+mean size_cls_loss: 1.155224
+mean size_reg_loss: 0.035049
+mean vote_loss: 0.520013
+ ---- batch: 100 ----
+mean box_loss: 0.610679
+mean center_loss: 0.092434
+mean heading_cls_loss: 2.042653
+mean heading_reg_loss: 0.150980
+mean loss: 14.566507
+mean neg_ratio: 0.762109
+mean obj_acc: 0.861372
+mean objectness_loss: 0.100274
+mean pos_ratio: 0.089551
+mean sem_cls_loss: 1.050955
+mean size_cls_loss: 1.059014
+mean size_reg_loss: 0.057099
+mean vote_loss: 0.690739
+ ---- batch: 110 ----
+mean box_loss: 0.585607
+mean center_loss: 0.079629
+mean heading_cls_loss: 2.179818
+mean heading_reg_loss: 0.174768
+mean loss: 13.204015
+mean neg_ratio: 0.737500
+mean obj_acc: 0.887870
+mean objectness_loss: 0.087724
+mean pos_ratio: 0.095898
+mean sem_cls_loss: 0.865349
+mean size_cls_loss: 0.864963
+mean size_reg_loss: 0.026732
+mean vote_loss: 0.604397
+ ---- batch: 120 ----
+mean box_loss: 0.636218
+mean center_loss: 0.089865
+mean heading_cls_loss: 1.921808
+mean heading_reg_loss: 0.223266
+mean loss: 13.851464
+mean neg_ratio: 0.779492
+mean obj_acc: 0.851456
+mean objectness_loss: 0.091601
+mean pos_ratio: 0.072656
+mean sem_cls_loss: 0.969225
+mean size_cls_loss: 0.976433
+mean size_reg_loss: 0.033263
+mean vote_loss: 0.606205
+ ---- batch: 130 ----
+mean box_loss: 0.539312
+mean center_loss: 0.062670
+mean heading_cls_loss: 2.139823
+mean heading_reg_loss: 0.129602
+mean loss: 12.368096
+mean neg_ratio: 0.769434
+mean obj_acc: 0.865623
+mean objectness_loss: 0.094052
+mean pos_ratio: 0.091113
+mean sem_cls_loss: 0.939282
+mean size_cls_loss: 0.936239
+mean size_reg_loss: 0.039434
+mean vote_loss: 0.556543
+**** EPOCH 018 ****
+Current learning rate: 0.001000
+Current BN decay momentum: 0.500000
+2025-10-30 14:24:48.588246
+ ---- batch: 010 ----
+mean box_loss: 0.613433
+mean center_loss: 0.075894
+mean heading_cls_loss: 2.281573
+mean heading_reg_loss: 0.175158
+mean loss: 13.947295
+mean neg_ratio: 0.766016
+mean obj_acc: 0.888431
+mean objectness_loss: 0.079321
+mean pos_ratio: 0.082324
+mean sem_cls_loss: 1.021942
+mean size_cls_loss: 1.018906
+mean size_reg_loss: 0.032333
+mean vote_loss: 0.639442
+ ---- batch: 020 ----
+mean box_loss: 0.604699
+mean center_loss: 0.076919
+mean heading_cls_loss: 2.010709
+mean heading_reg_loss: 0.220222
+mean loss: 12.972725
+mean neg_ratio: 0.800879
+mean obj_acc: 0.868787
+mean objectness_loss: 0.081691
+mean pos_ratio: 0.077246
+mean sem_cls_loss: 0.727283
+mean size_cls_loss: 0.732899
+mean size_reg_loss: 0.033197
+mean vote_loss: 0.579000
+ ---- batch: 030 ----
+mean box_loss: 0.588294
+mean center_loss: 0.076439
+mean heading_cls_loss: 1.961629
+mean heading_reg_loss: 0.205052
+mean loss: 12.880455
+mean neg_ratio: 0.751270
+mean obj_acc: 0.864143
+mean objectness_loss: 0.091198
+mean pos_ratio: 0.089648
+mean sem_cls_loss: 0.872122
+mean size_cls_loss: 0.866341
+mean size_reg_loss: 0.024005
+mean vote_loss: 0.566940
+ ---- batch: 040 ----
+mean box_loss: 0.609789
+mean center_loss: 0.091793
+mean heading_cls_loss: 2.185645
+mean heading_reg_loss: 0.153957
+mean loss: 12.369461
+mean neg_ratio: 0.797266
+mean obj_acc: 0.856504
+mean objectness_loss: 0.104738
+mean pos_ratio: 0.082031
+mean sem_cls_loss: 1.144159
+mean size_cls_loss: 1.142825
+mean size_reg_loss: 0.031192
+mean vote_loss: 0.460373
+ ---- batch: 050 ----
+mean box_loss: 0.634417
+mean center_loss: 0.075448
+mean heading_cls_loss: 2.258168
+mean heading_reg_loss: 0.195107
+mean loss: 13.849756
+mean neg_ratio: 0.743457
+mean obj_acc: 0.873055
+mean objectness_loss: 0.095491
+mean pos_ratio: 0.097070
+mean sem_cls_loss: 1.076545
+mean size_cls_loss: 1.085493
+mean size_reg_loss: 0.029496
+mean vote_loss: 0.595159
+ ---- batch: 060 ----
+mean box_loss: 0.567152
+mean center_loss: 0.075152
+mean heading_cls_loss: 2.071454
+mean heading_reg_loss: 0.175961
+mean loss: 12.699451
+mean neg_ratio: 0.752637
+mean obj_acc: 0.875479
+mean objectness_loss: 0.089413
+mean pos_ratio: 0.098535
+mean sem_cls_loss: 0.776010
+mean size_cls_loss: 0.774048
+mean size_reg_loss: 0.031489
+mean vote_loss: 0.580486
+ ---- batch: 070 ----
+mean box_loss: 0.617294
+mean center_loss: 0.087487
+mean heading_cls_loss: 2.068434
+mean heading_reg_loss: 0.202651
+mean loss: 13.847638
+mean neg_ratio: 0.752344
+mean obj_acc: 0.848193
+mean objectness_loss: 0.095502
+mean pos_ratio: 0.086230
+mean sem_cls_loss: 0.817177
+mean size_cls_loss: 0.816764
+mean size_reg_loss: 0.038637
+mean vote_loss: 0.638001
+ ---- batch: 080 ----
+mean box_loss: 0.527045
+mean center_loss: 0.077693
+mean heading_cls_loss: 1.975757
+mean heading_reg_loss: 0.144228
+mean loss: 13.386952
+mean neg_ratio: 0.818750
+mean obj_acc: 0.833061
+mean objectness_loss: 0.085171
+mean pos_ratio: 0.060449
+mean sem_cls_loss: 0.705538
+mean size_cls_loss: 0.710555
+mean size_reg_loss: 0.036492
+mean vote_loss: 0.698511
+ ---- batch: 090 ----
+mean box_loss: 0.592394
+mean center_loss: 0.084833
+mean heading_cls_loss: 2.055885
+mean heading_reg_loss: 0.210670
+mean loss: 12.628230
+mean neg_ratio: 0.785937
+mean obj_acc: 0.881013
+mean objectness_loss: 0.088233
+mean pos_ratio: 0.077637
+mean sem_cls_loss: 0.612206
+mean size_cls_loss: 0.605346
+mean size_reg_loss: 0.030768
+mean vote_loss: 0.565092
+ ---- batch: 100 ----
+mean box_loss: 0.545163
+mean center_loss: 0.084437
+mean heading_cls_loss: 2.075895
+mean heading_reg_loss: 0.129054
+mean loss: 13.111715
+mean neg_ratio: 0.728320
+mean obj_acc: 0.887678
+mean objectness_loss: 0.112074
+mean pos_ratio: 0.095996
+mean sem_cls_loss: 0.883292
+mean size_cls_loss: 0.886271
+mean size_reg_loss: 0.035455
+mean vote_loss: 0.621643
+ ---- batch: 110 ----
+mean box_loss: 0.603810
+mean center_loss: 0.085799
+mean heading_cls_loss: 1.975303
+mean heading_reg_loss: 0.174037
+mean loss: 13.319505
+mean neg_ratio: 0.783105
+mean obj_acc: 0.865714
+mean objectness_loss: 0.111532
+mean pos_ratio: 0.072266
+mean sem_cls_loss: 1.043843
+mean size_cls_loss: 1.053045
+mean size_reg_loss: 0.041139
+mean vote_loss: 0.567991
+ ---- batch: 120 ----
+mean box_loss: 0.619976
+mean center_loss: 0.072825
+mean heading_cls_loss: 1.944783
+mean heading_reg_loss: 0.220864
+mean loss: 12.428632
+mean neg_ratio: 0.770215
+mean obj_acc: 0.889656
+mean objectness_loss: 0.099267
+mean pos_ratio: 0.090430
+mean sem_cls_loss: 1.052304
+mean size_cls_loss: 1.074973
+mean size_reg_loss: 0.024311
+mean vote_loss: 0.468023
+ ---- batch: 130 ----
+mean box_loss: 0.558087
+mean center_loss: 0.083792
+mean heading_cls_loss: 1.989723
+mean heading_reg_loss: 0.142576
+mean loss: 12.930467
+mean neg_ratio: 0.760254
+mean obj_acc: 0.893521
+mean objectness_loss: 0.094518
+mean pos_ratio: 0.077344
+mean sem_cls_loss: 0.936865
+mean size_cls_loss: 0.936424
+mean size_reg_loss: 0.039104
+mean vote_loss: 0.594015
+**** EPOCH 019 ****
+Current learning rate: 0.001000
+Current BN decay momentum: 0.500000
+2025-10-30 14:25:27.233201
+ ---- batch: 010 ----
+mean box_loss: 0.637028
+mean center_loss: 0.117472
+mean heading_cls_loss: 2.125097
+mean heading_reg_loss: 0.162656
+mean loss: 13.242151
+mean neg_ratio: 0.814551
+mean obj_acc: 0.844004
+mean objectness_loss: 0.109747
+mean pos_ratio: 0.074219
+mean sem_cls_loss: 1.079186
+mean size_cls_loss: 1.064694
+mean size_reg_loss: 0.037922
+mean vote_loss: 0.524395
+ ---- batch: 020 ----
+mean box_loss: 0.667697
+mean center_loss: 0.082861
+mean heading_cls_loss: 2.210375
+mean heading_reg_loss: 0.186119
+mean loss: 15.042026
+mean neg_ratio: 0.753516
+mean obj_acc: 0.891802
+mean objectness_loss: 0.102643
+mean pos_ratio: 0.082422
+mean sem_cls_loss: 1.247153
+mean size_cls_loss: 1.247899
+mean size_reg_loss: 0.052889
+mean vote_loss: 0.660469
+ ---- batch: 030 ----
+mean box_loss: 0.589316
+mean center_loss: 0.074273
+mean heading_cls_loss: 2.165319
+mean heading_reg_loss: 0.170590
+mean loss: 12.360703
+mean neg_ratio: 0.794043
+mean obj_acc: 0.888123
+mean objectness_loss: 0.083552
+mean pos_ratio: 0.082227
+mean sem_cls_loss: 0.682979
+mean size_cls_loss: 0.685131
+mean size_reg_loss: 0.059408
+mean vote_loss: 0.536680
+ ---- batch: 040 ----
+mean box_loss: 0.621181
+mean center_loss: 0.073015
+mean heading_cls_loss: 2.324429
+mean heading_reg_loss: 0.155946
+mean loss: 14.128941
+mean neg_ratio: 0.774707
+mean obj_acc: 0.838774
+mean objectness_loss: 0.131541
+mean pos_ratio: 0.087207
+mean sem_cls_loss: 1.295879
+mean size_cls_loss: 1.288918
+mean size_reg_loss: 0.030885
+mean vote_loss: 0.596355
+ ---- batch: 050 ----
+mean box_loss: 0.558594
+mean center_loss: 0.073961
+mean heading_cls_loss: 1.972493
+mean heading_reg_loss: 0.182707
+mean loss: 13.405574
+mean neg_ratio: 0.800684
+mean obj_acc: 0.889041
+mean objectness_loss: 0.074706
+mean pos_ratio: 0.076855
+mean sem_cls_loss: 0.698962
+mean size_cls_loss: 0.694346
+mean size_reg_loss: 0.035243
+mean vote_loss: 0.674714
+ ---- batch: 060 ----
+mean box_loss: 0.551249
+mean center_loss: 0.075334
+mean heading_cls_loss: 1.931386
+mean heading_reg_loss: 0.154391
+mean loss: 12.459913
+mean neg_ratio: 0.768359
+mean obj_acc: 0.862609
+mean objectness_loss: 0.093945
+mean pos_ratio: 0.079199
+mean sem_cls_loss: 0.979954
+mean size_cls_loss: 0.986962
+mean size_reg_loss: 0.029689
+mean vote_loss: 0.549774
+ ---- batch: 070 ----
+mean box_loss: 0.570266
+mean center_loss: 0.065614
+mean heading_cls_loss: 1.990721
+mean heading_reg_loss: 0.168506
+mean loss: 13.852494
+mean neg_ratio: 0.762598
+mean obj_acc: 0.866732
+mean objectness_loss: 0.102073
+mean pos_ratio: 0.095801
+mean sem_cls_loss: 1.097313
+mean size_cls_loss: 1.104520
+mean size_reg_loss: 0.026622
+mean vote_loss: 0.654215
+ ---- batch: 080 ----
+mean box_loss: 0.629486
+mean center_loss: 0.075699
+mean heading_cls_loss: 2.004001
+mean heading_reg_loss: 0.209088
+mean loss: 14.403896
+mean neg_ratio: 0.795020
+mean obj_acc: 0.865215
+mean objectness_loss: 0.094801
+mean pos_ratio: 0.066309
+mean sem_cls_loss: 1.037100
+mean size_cls_loss: 1.043004
+mean size_reg_loss: 0.039999
+mean vote_loss: 0.659793
+ ---- batch: 090 ----
+mean box_loss: 0.537833
+mean center_loss: 0.097023
+mean heading_cls_loss: 1.930420
+mean heading_reg_loss: 0.142220
+mean loss: 13.327291
+mean neg_ratio: 0.732910
+mean obj_acc: 0.878564
+mean objectness_loss: 0.112302
+mean pos_ratio: 0.090820
+mean sem_cls_loss: 0.806944
+mean size_cls_loss: 0.800957
+mean size_reg_loss: 0.025453
+mean vote_loss: 0.658050
+ ---- batch: 100 ----
+mean box_loss: 0.531985
+mean center_loss: 0.081353
+mean heading_cls_loss: 2.158961
+mean heading_reg_loss: 0.131852
+mean loss: 12.145420
+mean neg_ratio: 0.762109
+mean obj_acc: 0.846006
+mean objectness_loss: 0.103449
+mean pos_ratio: 0.084863
+mean sem_cls_loss: 0.738923
+mean size_cls_loss: 0.740781
+mean size_reg_loss: 0.028806
+mean vote_loss: 0.556940
+ ---- batch: 110 ----
+mean box_loss: 0.609271
+mean center_loss: 0.098251
+mean heading_cls_loss: 1.996261
+mean heading_reg_loss: 0.170992
+mean loss: 14.056495
+mean neg_ratio: 0.767969
+mean obj_acc: 0.852830
+mean objectness_loss: 0.097311
+mean pos_ratio: 0.079395
+mean sem_cls_loss: 1.097546
+mean size_cls_loss: 1.096235
+mean size_reg_loss: 0.030777
+mean vote_loss: 0.637969
+ ---- batch: 120 ----
+mean box_loss: 0.576451
+mean center_loss: 0.080358
+mean heading_cls_loss: 2.023138
+mean heading_reg_loss: 0.185727
+mean loss: 12.586777
+mean neg_ratio: 0.775488
+mean obj_acc: 0.889852
+mean objectness_loss: 0.093113
+mean pos_ratio: 0.079395
+mean sem_cls_loss: 0.728754
+mean size_cls_loss: 0.720062
+mean size_reg_loss: 0.036046
+mean vote_loss: 0.562795
+ ---- batch: 130 ----
+mean box_loss: 0.557153
+mean center_loss: 0.078234
+mean heading_cls_loss: 2.046925
+mean heading_reg_loss: 0.153798
+mean loss: 12.157021
+mean neg_ratio: 0.709375
+mean obj_acc: 0.902144
+mean objectness_loss: 0.097267
+mean pos_ratio: 0.112695
+mean sem_cls_loss: 0.946258
+mean size_cls_loss: 0.937364
+mean size_reg_loss: 0.026692
+mean vote_loss: 0.515290
+eval mean box_loss: 0.581269
+eval mean center_loss: 0.079692
+eval mean heading_cls_loss: 2.007413
+eval mean heading_reg_loss: 0.162403
+eval mean loss: 13.045273
+eval mean neg_ratio: 0.724770
+eval mean obj_acc: 0.849749
+eval mean objectness_loss: 0.104210
+eval mean pos_ratio: 0.099442
+eval mean sem_cls_loss: 1.029453
+eval mean size_cls_loss: 1.022871
+eval mean size_reg_loss: 0.036146
+eval mean vote_loss: 0.568208
+eval bed Average Precision: 0.473026
+eval table Average Precision: 0.173451
+eval sofa Average Precision: 0.103252
+eval chair Average Precision: 0.350112
+eval toilet Average Precision: 0.207166
+eval desk Average Precision: 0.033105
+eval dresser Average Precision: 0.003865
+eval night_stand Average Precision: 0.006322
+eval bookshelf Average Precision: 0.004050
+eval bathtub Average Precision: 0.000430
+eval mAP: 0.135478
+eval bed Recall: 0.695146
+eval table Recall: 0.658007
+eval sofa Recall: 0.594896
+eval chair Recall: 0.788139
+eval toilet Recall: 0.910345
+eval desk Recall: 0.637620
+eval dresser Recall: 0.564220
+eval night_stand Recall: 0.662745
+eval bookshelf Recall: 0.439716
+eval bathtub Recall: 0.265306
+eval AR: 0.621614
+**** EPOCH 020 ****
+Current learning rate: 0.001000
+Current BN decay momentum: 0.500000
+2025-10-30 14:35:17.570880
+ ---- batch: 010 ----
+mean box_loss: 0.543678
+mean center_loss: 0.071541
+mean heading_cls_loss: 1.989477
+mean heading_reg_loss: 0.174325
+mean loss: 12.069059
+mean neg_ratio: 0.737305
+mean obj_acc: 0.871482
+mean objectness_loss: 0.097239
+mean pos_ratio: 0.101758
+mean sem_cls_loss: 0.642726
+mean size_cls_loss: 0.641029
+mean size_reg_loss: 0.034762
+mean vote_loss: 0.550335
+ ---- batch: 020 ----
+mean box_loss: 0.547156
+mean center_loss: 0.109009
+mean heading_cls_loss: 1.685491
+mean heading_reg_loss: 0.152687
+mean loss: 12.873505
+mean neg_ratio: 0.839746
+mean obj_acc: 0.848011
+mean objectness_loss: 0.085198
+mean pos_ratio: 0.050000
+mean sem_cls_loss: 0.801125
+mean size_cls_loss: 0.801743
+mean size_reg_loss: 0.036737
+mean vote_loss: 0.617483
+ ---- batch: 030 ----
+mean box_loss: 0.642471
+mean center_loss: 0.078541
+mean heading_cls_loss: 1.894638
+mean heading_reg_loss: 0.205750
+mean loss: 14.368926
+mean neg_ratio: 0.758789
+mean obj_acc: 0.853212
+mean objectness_loss: 0.109828
+mean pos_ratio: 0.080273
+mean sem_cls_loss: 1.068856
+mean size_cls_loss: 1.079686
+mean size_reg_loss: 0.060747
+mean vote_loss: 0.632622
+ ---- batch: 040 ----
+mean box_loss: 0.597010
+mean center_loss: 0.078766
+mean heading_cls_loss: 2.133358
+mean heading_reg_loss: 0.173728
+mean loss: 12.876471
+mean neg_ratio: 0.798438
+mean obj_acc: 0.881938
+mean objectness_loss: 0.078902
+mean pos_ratio: 0.067285
+mean sem_cls_loss: 0.999705
+mean size_cls_loss: 0.997619
+mean size_reg_loss: 0.031419
+mean vote_loss: 0.551215
+ ---- batch: 050 ----
+mean box_loss: 0.543081
+mean center_loss: 0.072318
+mean heading_cls_loss: 1.912575
+mean heading_reg_loss: 0.152915
+mean loss: 12.389168
+mean neg_ratio: 0.789062
+mean obj_acc: 0.875516
+mean objectness_loss: 0.092763
+mean pos_ratio: 0.069824
+mean sem_cls_loss: 0.876511
+mean size_cls_loss: 0.867719
+mean size_reg_loss: 0.039819
+mean vote_loss: 0.561803
+ ---- batch: 060 ----
+mean box_loss: 0.624788
+mean center_loss: 0.088769
+mean heading_cls_loss: 1.954738
+mean heading_reg_loss: 0.168652
+mean loss: 13.970417
+mean neg_ratio: 0.804395
+mean obj_acc: 0.890847
+mean objectness_loss: 0.088198
+mean pos_ratio: 0.074707
+mean sem_cls_loss: 1.280096
+mean size_cls_loss: 1.289083
+mean size_reg_loss: 0.042985
+mean vote_loss: 0.600145
+ ---- batch: 070 ----
+mean box_loss: 0.507874
+mean center_loss: 0.061035
+mean heading_cls_loss: 1.851132
+mean heading_reg_loss: 0.180351
+mean loss: 10.762626
+mean neg_ratio: 0.769824
+mean obj_acc: 0.906046
+mean objectness_loss: 0.087296
+mean pos_ratio: 0.081348
+mean sem_cls_loss: 0.604486
+mean size_cls_loss: 0.610019
+mean size_reg_loss: 0.020373
+mean vote_loss: 0.464292
+ ---- batch: 080 ----
+mean box_loss: 0.504825
+mean center_loss: 0.070474
+mean heading_cls_loss: 2.002201
+mean heading_reg_loss: 0.130007
+mean loss: 11.444020
+mean neg_ratio: 0.808594
+mean obj_acc: 0.891846
+mean objectness_loss: 0.071520
+mean pos_ratio: 0.060937
+mean sem_cls_loss: 0.793718
+mean size_cls_loss: 0.795377
+mean size_reg_loss: 0.024587
+mean vote_loss: 0.524445
+ ---- batch: 090 ----
+mean box_loss: 0.578299
+mean center_loss: 0.079737
+mean heading_cls_loss: 1.991012
+mean heading_reg_loss: 0.180938
+mean loss: 12.218963
+mean neg_ratio: 0.721680
+mean obj_acc: 0.904048
+mean objectness_loss: 0.100936
+mean pos_ratio: 0.095703
+mean sem_cls_loss: 0.937935
+mean size_cls_loss: 0.930678
+mean size_reg_loss: 0.025455
+mean vote_loss: 0.499335
+ ---- batch: 100 ----
+mean box_loss: 0.591637
+mean center_loss: 0.063860
+mean heading_cls_loss: 2.032471
+mean heading_reg_loss: 0.199741
+mean loss: 11.940196
+mean neg_ratio: 0.750586
+mean obj_acc: 0.916181
+mean objectness_loss: 0.080892
+mean pos_ratio: 0.108008
+mean sem_cls_loss: 0.902995
+mean size_cls_loss: 0.905363
+mean size_reg_loss: 0.034253
+mean vote_loss: 0.471637
+ ---- batch: 110 ----
+mean box_loss: 0.549940
+mean center_loss: 0.067980
+mean heading_cls_loss: 2.010338
+mean heading_reg_loss: 0.159473
+mean loss: 12.512555
+mean neg_ratio: 0.702734
+mean obj_acc: 0.885823
+mean objectness_loss: 0.104903
+mean pos_ratio: 0.120703
+mean sem_cls_loss: 0.880275
+mean size_cls_loss: 0.868869
+mean size_reg_loss: 0.034566
+mean vote_loss: 0.560837
+ ---- batch: 120 ----
+mean box_loss: 0.589598
+mean center_loss: 0.081021
+mean heading_cls_loss: 2.027865
+mean heading_reg_loss: 0.184898
+mean loss: 13.377875
+mean neg_ratio: 0.777734
+mean obj_acc: 0.841639
+mean objectness_loss: 0.093813
+mean pos_ratio: 0.075293
+mean sem_cls_loss: 0.754096
+mean size_cls_loss: 0.759318
+mean size_reg_loss: 0.044961
+mean vote_loss: 0.625873
+ ---- batch: 130 ----
+mean box_loss: 0.599656
+mean center_loss: 0.114746
+mean heading_cls_loss: 1.923444
+mean heading_reg_loss: 0.148646
+mean loss: 13.508322
+mean neg_ratio: 0.807910
+mean obj_acc: 0.859726
+mean objectness_loss: 0.078508
+mean pos_ratio: 0.058008
+mean sem_cls_loss: 1.008200
+mean size_cls_loss: 0.997095
+mean size_reg_loss: 0.044211
+mean vote_loss: 0.611102
+**** EPOCH 021 ****
+Current learning rate: 0.001000
+Current BN decay momentum: 0.250000
+2025-10-30 14:35:53.076071
+ ---- batch: 010 ----
+mean box_loss: 0.570205
+mean center_loss: 0.069395
+mean heading_cls_loss: 2.019408
+mean heading_reg_loss: 0.197592
+mean loss: 12.052046
+mean neg_ratio: 0.774121
+mean obj_acc: 0.840383
+mean objectness_loss: 0.104337
+mean pos_ratio: 0.081543
+mean sem_cls_loss: 0.681632
+mean size_cls_loss: 0.687521
+mean size_reg_loss: 0.032525
+mean vote_loss: 0.514668
+ ---- batch: 020 ----
+mean box_loss: 0.579122
+mean center_loss: 0.098948
+mean heading_cls_loss: 2.157505
+mean heading_reg_loss: 0.156951
+mean loss: 12.657143
+mean neg_ratio: 0.732812
+mean obj_acc: 0.887295
+mean objectness_loss: 0.088985
+mean pos_ratio: 0.085840
+mean sem_cls_loss: 0.727277
+mean size_cls_loss: 0.724489
+mean size_reg_loss: 0.035024
+mean vote_loss: 0.569373
+ ---- batch: 030 ----
+mean box_loss: 0.507568
+mean center_loss: 0.090014
+mean heading_cls_loss: 2.039092
+mean heading_reg_loss: 0.106610
+mean loss: 11.997723
+mean neg_ratio: 0.839941
+mean obj_acc: 0.866529
+mean objectness_loss: 0.084372
+mean pos_ratio: 0.055273
+mean sem_cls_loss: 0.771257
+mean size_cls_loss: 0.770072
+mean size_reg_loss: 0.030027
+mean vote_loss: 0.572892
+ ---- batch: 040 ----
+mean box_loss: 0.581808
+mean center_loss: 0.082269
+mean heading_cls_loss: 1.957974
+mean heading_reg_loss: 0.153946
+mean loss: 13.061184
+mean neg_ratio: 0.810742
+mean obj_acc: 0.878581
+mean objectness_loss: 0.081332
+mean pos_ratio: 0.067676
+mean sem_cls_loss: 1.186771
+mean size_cls_loss: 1.182101
+mean size_reg_loss: 0.031585
+mean vote_loss: 0.564968
+ ---- batch: 050 ----
+mean box_loss: 0.546589
+mean center_loss: 0.070664
+mean heading_cls_loss: 1.776724
+mean heading_reg_loss: 0.194754
+mean loss: 11.474037
+mean neg_ratio: 0.777734
+mean obj_acc: 0.894592
+mean objectness_loss: 0.109918
+mean pos_ratio: 0.100879
+mean sem_cls_loss: 0.746982
+mean size_cls_loss: 0.736612
+mean size_reg_loss: 0.029837
+mean vote_loss: 0.471158
+ ---- batch: 060 ----
+mean box_loss: 0.563019
+mean center_loss: 0.071524
+mean heading_cls_loss: 1.943866
+mean heading_reg_loss: 0.151828
+mean loss: 12.901510
+mean neg_ratio: 0.795020
+mean obj_acc: 0.904219
+mean objectness_loss: 0.085745
+mean pos_ratio: 0.072070
+mean sem_cls_loss: 1.078247
+mean size_cls_loss: 1.083180
+mean size_reg_loss: 0.036962
+mean vote_loss: 0.576434
+ ---- batch: 070 ----
+mean box_loss: 0.553906
+mean center_loss: 0.072167
+mean heading_cls_loss: 2.184237
+mean heading_reg_loss: 0.124373
+mean loss: 12.645254
+mean neg_ratio: 0.777832
+mean obj_acc: 0.880050
+mean objectness_loss: 0.094422
+mean pos_ratio: 0.096484
+mean sem_cls_loss: 0.897863
+mean size_cls_loss: 0.903228
+mean size_reg_loss: 0.048620
+mean vote_loss: 0.573622
+ ---- batch: 080 ----
+mean box_loss: 0.607609
+mean center_loss: 0.097097
+mean heading_cls_loss: 1.956987
+mean heading_reg_loss: 0.198380
+mean loss: 13.957331
+mean neg_ratio: 0.777051
+mean obj_acc: 0.870984
+mean objectness_loss: 0.090521
+mean pos_ratio: 0.075879
+mean sem_cls_loss: 0.851207
+mean size_cls_loss: 0.854463
+mean size_reg_loss: 0.030987
+mean vote_loss: 0.657743
+ ---- batch: 090 ----
+mean box_loss: 0.555030
+mean center_loss: 0.064777
+mean heading_cls_loss: 2.111077
+mean heading_reg_loss: 0.174153
+mean loss: 12.063939
+mean neg_ratio: 0.745215
+mean obj_acc: 0.877967
+mean objectness_loss: 0.097048
+mean pos_ratio: 0.092090
+mean sem_cls_loss: 0.822316
+mean size_cls_loss: 0.829884
+mean size_reg_loss: 0.022004
+mean vote_loss: 0.520608
+ ---- batch: 100 ----
+mean box_loss: 0.513406
+mean center_loss: 0.063193
+mean heading_cls_loss: 2.029117
+mean heading_reg_loss: 0.130878
+mean loss: 12.568008
+mean neg_ratio: 0.806934
+mean obj_acc: 0.881513
+mean objectness_loss: 0.074355
+mean pos_ratio: 0.072559
+mean sem_cls_loss: 0.794890
+mean size_cls_loss: 0.789889
+mean size_reg_loss: 0.037435
+mean vote_loss: 0.626728
+ ---- batch: 110 ----
+mean box_loss: 0.531945
+mean center_loss: 0.096626
+mean heading_cls_loss: 2.002889
+mean heading_reg_loss: 0.148600
+mean loss: 11.573137
+mean neg_ratio: 0.780566
+mean obj_acc: 0.915524
+mean objectness_loss: 0.073130
+mean pos_ratio: 0.081055
+mean sem_cls_loss: 0.569002
+mean size_cls_loss: 0.579624
+mean size_reg_loss: 0.028468
+mean vote_loss: 0.531903
+ ---- batch: 120 ----
+mean box_loss: 0.550965
+mean center_loss: 0.078882
+mean heading_cls_loss: 1.877618
+mean heading_reg_loss: 0.146189
+mean loss: 13.186423
+mean neg_ratio: 0.805371
+mean obj_acc: 0.894080
+mean objectness_loss: 0.079244
+mean pos_ratio: 0.064453
+mean sem_cls_loss: 1.005431
+mean size_cls_loss: 0.991619
+mean size_reg_loss: 0.038970
+mean vote_loss: 0.627513
+ ---- batch: 130 ----
+mean box_loss: 0.573334
+mean center_loss: 0.093183
+mean heading_cls_loss: 1.961436
+mean heading_reg_loss: 0.135922
+mean loss: 14.285979
+mean neg_ratio: 0.793457
+mean obj_acc: 0.882069
+mean objectness_loss: 0.086937
+mean pos_ratio: 0.069336
+mean sem_cls_loss: 0.954175
+mean size_cls_loss: 0.949778
+mean size_reg_loss: 0.053108
+mean vote_loss: 0.716378
+**** EPOCH 022 ****
+Current learning rate: 0.001000
+Current BN decay momentum: 0.250000
+2025-10-30 14:36:29.658463
+ ---- batch: 010 ----
+mean box_loss: 0.572446
+mean center_loss: 0.072880
+mean heading_cls_loss: 2.243278
+mean heading_reg_loss: 0.140424
+mean loss: 12.634194
+mean neg_ratio: 0.814844
+mean obj_acc: 0.885355
+mean objectness_loss: 0.083722
+mean pos_ratio: 0.066016
+mean sem_cls_loss: 0.831427
+mean size_cls_loss: 0.840040
+mean size_reg_loss: 0.050810
+mean vote_loss: 0.565969
+ ---- batch: 020 ----
+mean box_loss: 0.535224
+mean center_loss: 0.072139
+mean heading_cls_loss: 1.841492
+mean heading_reg_loss: 0.158725
+mean loss: 11.500042
+mean neg_ratio: 0.787500
+mean obj_acc: 0.896206
+mean objectness_loss: 0.084906
+mean pos_ratio: 0.065332
+mean sem_cls_loss: 0.879238
+mean size_cls_loss: 0.884277
+mean size_reg_loss: 0.031783
+mean vote_loss: 0.484403
+ ---- batch: 030 ----
+mean box_loss: 0.605229
+mean center_loss: 0.082687
+mean heading_cls_loss: 2.103174
+mean heading_reg_loss: 0.157455
+mean loss: 12.831653
+mean neg_ratio: 0.757422
+mean obj_acc: 0.881743
+mean objectness_loss: 0.100288
+mean pos_ratio: 0.093750
+mean sem_cls_loss: 1.171394
+mean size_cls_loss: 1.169250
+mean size_reg_loss: 0.037845
+mean vote_loss: 0.510653
+ ---- batch: 040 ----
+mean box_loss: 0.533798
+mean center_loss: 0.102766
+mean heading_cls_loss: 1.736859
+mean heading_reg_loss: 0.141007
+mean loss: 11.776370
+mean neg_ratio: 0.850098
+mean obj_acc: 0.867652
+mean objectness_loss: 0.085087
+mean pos_ratio: 0.058691
+mean sem_cls_loss: 0.943450
+mean size_cls_loss: 0.937480
+mean size_reg_loss: 0.022591
+mean vote_loss: 0.506950
+ ---- batch: 050 ----
+mean box_loss: 0.555221
+mean center_loss: 0.089281
+mean heading_cls_loss: 1.964777
+mean heading_reg_loss: 0.164130
+mean loss: 13.228843
+mean neg_ratio: 0.733301
+mean obj_acc: 0.903629
+mean objectness_loss: 0.096111
+mean pos_ratio: 0.094434
+mean sem_cls_loss: 0.761950
+mean size_cls_loss: 0.770228
+mean size_reg_loss: 0.028309
+mean vote_loss: 0.643413
+ ---- batch: 060 ----
+mean box_loss: 0.587364
+mean center_loss: 0.068598
+mean heading_cls_loss: 1.991276
+mean heading_reg_loss: 0.182187
+mean loss: 13.381631
+mean neg_ratio: 0.789941
+mean obj_acc: 0.858694
+mean objectness_loss: 0.092534
+mean pos_ratio: 0.070703
+mean sem_cls_loss: 1.072287
+mean size_cls_loss: 1.061395
+mean size_reg_loss: 0.031312
+mean vote_loss: 0.597303
+ ---- batch: 070 ----
+mean box_loss: 0.545251
+mean center_loss: 0.072970
+mean heading_cls_loss: 1.929347
+mean heading_reg_loss: 0.156355
+mean loss: 12.004940
+mean neg_ratio: 0.744238
+mean obj_acc: 0.861409
+mean objectness_loss: 0.103381
+mean pos_ratio: 0.097852
+mean sem_cls_loss: 1.010109
+mean size_cls_loss: 1.017377
+mean size_reg_loss: 0.021254
+mean vote_loss: 0.502542
+ ---- batch: 080 ----
+mean box_loss: 0.594312
+mean center_loss: 0.068155
+mean heading_cls_loss: 1.897085
+mean heading_reg_loss: 0.223872
+mean loss: 13.417512
+mean neg_ratio: 0.828711
+mean obj_acc: 0.875926
+mean objectness_loss: 0.079066
+mean pos_ratio: 0.061523
+mean sem_cls_loss: 0.729596
+mean size_cls_loss: 0.728660
+mean size_reg_loss: 0.039710
+mean vote_loss: 0.634946
+ ---- batch: 090 ----
+mean box_loss: 0.483430
+mean center_loss: 0.070044
+mean heading_cls_loss: 1.853579
+mean heading_reg_loss: 0.135265
+mean loss: 11.926654
+mean neg_ratio: 0.786914
+mean obj_acc: 0.908924
+mean objectness_loss: 0.070572
+mean pos_ratio: 0.078027
+mean sem_cls_loss: 0.605427
+mean size_cls_loss: 0.608979
+mean size_reg_loss: 0.031865
+mean vote_loss: 0.613407
+ ---- batch: 100 ----
+mean box_loss: 0.593677
+mean center_loss: 0.068800
+mean heading_cls_loss: 2.043523
+mean heading_reg_loss: 0.218631
+mean loss: 12.336004
+mean neg_ratio: 0.800684
+mean obj_acc: 0.925040
+mean objectness_loss: 0.061806
+mean pos_ratio: 0.066504
+mean sem_cls_loss: 0.625103
+mean size_cls_loss: 0.615807
+mean size_reg_loss: 0.040312
+mean vote_loss: 0.546511
+ ---- batch: 110 ----
+mean box_loss: 0.537923
+mean center_loss: 0.057110
+mean heading_cls_loss: 2.036905
+mean heading_reg_loss: 0.152793
+mean loss: 12.245503
+mean neg_ratio: 0.745313
+mean obj_acc: 0.913164
+mean objectness_loss: 0.083806
+mean pos_ratio: 0.089941
+mean sem_cls_loss: 0.823701
+mean size_cls_loss: 0.818382
+mean size_reg_loss: 0.042492
+mean vote_loss: 0.562354
+ ---- batch: 120 ----
+mean box_loss: 0.507155
+mean center_loss: 0.067384
+mean heading_cls_loss: 1.822545
+mean heading_reg_loss: 0.165193
+mean loss: 11.792360
+mean neg_ratio: 0.727832
+mean obj_acc: 0.908206
+mean objectness_loss: 0.094747
+mean pos_ratio: 0.103809
+mean sem_cls_loss: 0.721206
+mean size_cls_loss: 0.713014
+mean size_reg_loss: 0.021022
+mean vote_loss: 0.552587
+ ---- batch: 130 ----
+mean box_loss: 0.507493
+mean center_loss: 0.092573
+mean heading_cls_loss: 1.741713
+mean heading_reg_loss: 0.109167
+mean loss: 11.432450
+mean neg_ratio: 0.790430
+mean obj_acc: 0.885431
+mean objectness_loss: 0.081308
+mean pos_ratio: 0.069238
+mean sem_cls_loss: 0.942127
+mean size_cls_loss: 0.939977
+mean size_reg_loss: 0.037584
+mean vote_loss: 0.500885
+**** EPOCH 023 ****
+Current learning rate: 0.001000
+Current BN decay momentum: 0.250000
+2025-10-30 14:37:06.280685
+ ---- batch: 010 ----
+mean box_loss: 0.698219
+mean center_loss: 0.123516
+mean heading_cls_loss: 2.164125
+mean heading_reg_loss: 0.211894
+mean loss: 14.245692
+mean neg_ratio: 0.816504
+mean obj_acc: 0.859838
+mean objectness_loss: 0.086842
+mean pos_ratio: 0.070020
+mean sem_cls_loss: 1.033597
+mean size_cls_loss: 1.011435
+mean size_reg_loss: 0.045252
+mean vote_loss: 0.579570
+ ---- batch: 020 ----
+mean box_loss: 0.471056
+mean center_loss: 0.063920
+mean heading_cls_loss: 1.679541
+mean heading_reg_loss: 0.138787
+mean loss: 10.983101
+mean neg_ratio: 0.785645
+mean obj_acc: 0.881437
+mean objectness_loss: 0.083609
+mean pos_ratio: 0.081055
+mean sem_cls_loss: 0.698752
+mean size_cls_loss: 0.706992
+mean size_reg_loss: 0.029696
+mean vote_loss: 0.515574
+ ---- batch: 030 ----
+mean box_loss: 0.578278
+mean center_loss: 0.076830
+mean heading_cls_loss: 1.954975
+mean heading_reg_loss: 0.176678
+mean loss: 12.132111
+mean neg_ratio: 0.754590
+mean obj_acc: 0.899868
+mean objectness_loss: 0.092839
+mean pos_ratio: 0.094531
+mean sem_cls_loss: 0.949017
+mean size_cls_loss: 0.954637
+mean size_reg_loss: 0.033808
+mean vote_loss: 0.493612
+ ---- batch: 040 ----
+mean box_loss: 0.593889
+mean center_loss: 0.082461
+mean heading_cls_loss: 2.124491
+mean heading_reg_loss: 0.183355
+mean loss: 12.880452
+mean neg_ratio: 0.776270
+mean obj_acc: 0.914318
+mean objectness_loss: 0.073451
+mean pos_ratio: 0.076563
+mean sem_cls_loss: 0.910118
+mean size_cls_loss: 0.930421
+mean size_reg_loss: 0.022582
+mean vote_loss: 0.566419
+ ---- batch: 050 ----
+mean box_loss: 0.582815
+mean center_loss: 0.100732
+mean heading_cls_loss: 1.906683
+mean heading_reg_loss: 0.172742
+mean loss: 11.859821
+mean neg_ratio: 0.798242
+mean obj_acc: 0.871820
+mean objectness_loss: 0.083607
+mean pos_ratio: 0.072656
+mean sem_cls_loss: 0.843763
+mean size_cls_loss: 0.840639
+mean size_reg_loss: 0.034609
+mean vote_loss: 0.476987
+ ---- batch: 060 ----
+mean box_loss: 0.550883
+mean center_loss: 0.070621
+mean heading_cls_loss: 1.957696
+mean heading_reg_loss: 0.131144
+mean loss: 13.498913
+mean neg_ratio: 0.824805
+mean obj_acc: 0.851261
+mean objectness_loss: 0.090835
+mean pos_ratio: 0.066895
+mean sem_cls_loss: 1.160877
+mean size_cls_loss: 1.155144
+mean size_reg_loss: 0.037834
+mean vote_loss: 0.637503
+ ---- batch: 070 ----
+mean box_loss: 0.543963
+mean center_loss: 0.073067
+mean heading_cls_loss: 1.876320
+mean heading_reg_loss: 0.157429
+mean loss: 12.079870
+mean neg_ratio: 0.770020
+mean obj_acc: 0.885220
+mean objectness_loss: 0.079501
+mean pos_ratio: 0.073242
+mean sem_cls_loss: 1.024918
+mean size_cls_loss: 1.024855
+mean size_reg_loss: 0.023349
+mean vote_loss: 0.521782
+ ---- batch: 080 ----
+mean box_loss: 0.572458
+mean center_loss: 0.102484
+mean heading_cls_loss: 1.799031
+mean heading_reg_loss: 0.151336
+mean loss: 13.936083
+mean neg_ratio: 0.824805
+mean obj_acc: 0.883806
+mean objectness_loss: 0.080602
+mean pos_ratio: 0.061328
+mean sem_cls_loss: 1.013818
+mean size_cls_loss: 1.007683
+mean size_reg_loss: 0.037967
+mean vote_loss: 0.679467
+ ---- batch: 090 ----
+mean box_loss: 0.539460
+mean center_loss: 0.077486
+mean heading_cls_loss: 2.012703
+mean heading_reg_loss: 0.136951
+mean loss: 12.728691
+mean neg_ratio: 0.806934
+mean obj_acc: 0.908533
+mean objectness_loss: 0.083815
+mean pos_ratio: 0.060840
+mean sem_cls_loss: 0.753975
+mean size_cls_loss: 0.763222
+mean size_reg_loss: 0.047430
+mean vote_loss: 0.616104
+ ---- batch: 100 ----
+mean box_loss: 0.531846
+mean center_loss: 0.080288
+mean heading_cls_loss: 2.028604
+mean heading_reg_loss: 0.125982
+mean loss: 12.282486
+mean neg_ratio: 0.799414
+mean obj_acc: 0.906426
+mean objectness_loss: 0.070857
+mean pos_ratio: 0.072266
+mean sem_cls_loss: 0.822494
+mean size_cls_loss: 0.820723
+mean size_reg_loss: 0.040644
+mean vote_loss: 0.578724
+ ---- batch: 110 ----
+mean box_loss: 0.554444
+mean center_loss: 0.083707
+mean heading_cls_loss: 2.043188
+mean heading_reg_loss: 0.154814
+mean loss: 12.637226
+mean neg_ratio: 0.708887
+mean obj_acc: 0.883080
+mean objectness_loss: 0.107919
+mean pos_ratio: 0.110937
+mean sem_cls_loss: 0.799912
+mean size_cls_loss: 0.804307
+mean size_reg_loss: 0.031172
+mean vote_loss: 0.575328
+ ---- batch: 120 ----
+mean box_loss: 0.545567
+mean center_loss: 0.076176
+mean heading_cls_loss: 1.864190
+mean heading_reg_loss: 0.155699
+mean loss: 12.868165
+mean neg_ratio: 0.772461
+mean obj_acc: 0.878916
+mean objectness_loss: 0.118214
+mean pos_ratio: 0.089648
+mean sem_cls_loss: 0.853451
+mean size_cls_loss: 0.844819
+mean size_reg_loss: 0.042790
+mean vote_loss: 0.596798
+ ---- batch: 130 ----
+mean box_loss: 0.557155
+mean center_loss: 0.077481
+mean heading_cls_loss: 1.945487
+mean heading_reg_loss: 0.163647
+mean loss: 12.632566
+mean neg_ratio: 0.783887
+mean obj_acc: 0.874702
+mean objectness_loss: 0.086362
+mean pos_ratio: 0.076758
+mean sem_cls_loss: 0.719971
+mean size_cls_loss: 0.715265
+mean size_reg_loss: 0.049953
+mean vote_loss: 0.590923
+**** EPOCH 024 ****
+Current learning rate: 0.001000
+Current BN decay momentum: 0.250000
+2025-10-30 14:37:42.360714
+ ---- batch: 010 ----
+mean box_loss: 0.549053
+mean center_loss: 0.090137
+mean heading_cls_loss: 1.778461
+mean heading_reg_loss: 0.137853
+mean loss: 12.973310
+mean neg_ratio: 0.808887
+mean obj_acc: 0.888375
+mean objectness_loss: 0.082515
+mean pos_ratio: 0.062891
+mean sem_cls_loss: 0.933717
+mean size_cls_loss: 0.933763
+mean size_reg_loss: 0.049840
+mean vote_loss: 0.613649
+ ---- batch: 020 ----
+mean box_loss: 0.538512
+mean center_loss: 0.065072
+mean heading_cls_loss: 1.997890
+mean heading_reg_loss: 0.168571
+mean loss: 11.479539
+mean neg_ratio: 0.741504
+mean obj_acc: 0.905876
+mean objectness_loss: 0.100159
+mean pos_ratio: 0.088867
+mean sem_cls_loss: 0.735811
+mean size_cls_loss: 0.743908
+mean size_reg_loss: 0.030689
+mean vote_loss: 0.485781
+ ---- batch: 030 ----
+mean box_loss: 0.468360
+mean center_loss: 0.075408
+mean heading_cls_loss: 1.773388
+mean heading_reg_loss: 0.085615
+mean loss: 11.455886
+mean neg_ratio: 0.749121
+mean obj_acc: 0.877434
+mean objectness_loss: 0.122809
+mean pos_ratio: 0.102832
+mean sem_cls_loss: 1.015045
+mean size_cls_loss: 1.030698
+mean size_reg_loss: 0.026929
+mean vote_loss: 0.514319
+ ---- batch: 040 ----
+mean box_loss: 0.539719
+mean center_loss: 0.089736
+mean heading_cls_loss: 1.965305
+mean heading_reg_loss: 0.133274
+mean loss: 12.783321
+mean neg_ratio: 0.775586
+mean obj_acc: 0.847147
+mean objectness_loss: 0.097689
+mean pos_ratio: 0.079102
+mean sem_cls_loss: 0.890555
+mean size_cls_loss: 0.885866
+mean size_reg_loss: 0.031592
+mean vote_loss: 0.600713
+ ---- batch: 050 ----
+mean box_loss: 0.625073
+mean center_loss: 0.103393
+mean heading_cls_loss: 2.008253
+mean heading_reg_loss: 0.185017
+mean loss: 13.334649
+mean neg_ratio: 0.801270
+mean obj_acc: 0.906996
+mean objectness_loss: 0.067505
+mean pos_ratio: 0.072168
+mean sem_cls_loss: 0.905195
+mean size_cls_loss: 0.896106
+mean size_reg_loss: 0.046228
+mean vote_loss: 0.584119
+ ---- batch: 060 ----
+mean box_loss: 0.617143
+mean center_loss: 0.110953
+mean heading_cls_loss: 1.947874
+mean heading_reg_loss: 0.166741
+mean loss: 13.806121
+mean neg_ratio: 0.791016
+mean obj_acc: 0.888598
+mean objectness_loss: 0.092180
+mean pos_ratio: 0.076660
+mean sem_cls_loss: 1.027462
+mean size_cls_loss: 1.016061
+mean size_reg_loss: 0.043055
+mean vote_loss: 0.614633
+ ---- batch: 070 ----
+mean box_loss: 0.625682
+mean center_loss: 0.080478
+mean heading_cls_loss: 2.200762
+mean heading_reg_loss: 0.217950
+mean loss: 13.752643
+mean neg_ratio: 0.837012
+mean obj_acc: 0.886688
+mean objectness_loss: 0.070271
+mean pos_ratio: 0.056152
+mean sem_cls_loss: 0.764750
+mean size_cls_loss: 0.763928
+mean size_reg_loss: 0.030785
+mean vote_loss: 0.637972
+ ---- batch: 080 ----
+mean box_loss: 0.548717
+mean center_loss: 0.085110
+mean heading_cls_loss: 2.013174
+mean heading_reg_loss: 0.139082
+mean loss: 12.998074
+mean neg_ratio: 0.784668
+mean obj_acc: 0.914904
+mean objectness_loss: 0.082804
+mean pos_ratio: 0.075488
+mean sem_cls_loss: 0.936732
+mean size_cls_loss: 0.938635
+mean size_reg_loss: 0.029344
+mean vote_loss: 0.616015
+ ---- batch: 090 ----
+mean box_loss: 0.519032
+mean center_loss: 0.061805
+mean heading_cls_loss: 1.850217
+mean heading_reg_loss: 0.147373
+mean loss: 12.120230
+mean neg_ratio: 0.801172
+mean obj_acc: 0.896074
+mean objectness_loss: 0.074363
+mean pos_ratio: 0.067090
+mean sem_cls_loss: 0.915190
+mean size_cls_loss: 0.917202
+mean size_reg_loss: 0.033112
+mean vote_loss: 0.564291
+ ---- batch: 100 ----
+mean box_loss: 0.560793
+mean center_loss: 0.077775
+mean heading_cls_loss: 2.255478
+mean heading_reg_loss: 0.147202
+mean loss: 12.707846
+mean neg_ratio: 0.739062
+mean obj_acc: 0.929037
+mean objectness_loss: 0.080352
+mean pos_ratio: 0.085449
+mean sem_cls_loss: 0.707442
+mean size_cls_loss: 0.699189
+mean size_reg_loss: 0.040349
+mean vote_loss: 0.599071
+ ---- batch: 110 ----
+mean box_loss: 0.558953
+mean center_loss: 0.079981
+mean heading_cls_loss: 1.905401
+mean heading_reg_loss: 0.179252
+mean loss: 12.115051
+mean neg_ratio: 0.808496
+mean obj_acc: 0.874930
+mean objectness_loss: 0.085883
+mean pos_ratio: 0.069531
+mean sem_cls_loss: 0.757544
+mean size_cls_loss: 0.757987
+mean size_reg_loss: 0.033381
+mean vote_loss: 0.533856
+ ---- batch: 120 ----
+mean box_loss: 0.557682
+mean center_loss: 0.078193
+mean heading_cls_loss: 2.096395
+mean heading_reg_loss: 0.148217
+mean loss: 11.800327
+mean neg_ratio: 0.811230
+mean obj_acc: 0.897633
+mean objectness_loss: 0.071564
+mean pos_ratio: 0.077734
+mean sem_cls_loss: 0.729708
+mean size_cls_loss: 0.731980
+mean size_reg_loss: 0.048434
+mean vote_loss: 0.513598
+ ---- batch: 130 ----
+mean box_loss: 0.578344
+mean center_loss: 0.075717
+mean heading_cls_loss: 1.947334
+mean heading_reg_loss: 0.191108
+mean loss: 12.978474
+mean neg_ratio: 0.708496
+mean obj_acc: 0.867425
+mean objectness_loss: 0.121439
+mean pos_ratio: 0.119727
+mean sem_cls_loss: 0.794753
+mean size_cls_loss: 0.798675
+mean size_reg_loss: 0.036918
+mean vote_loss: 0.579309
+**** EPOCH 025 ****
+Current learning rate: 0.001000
+Current BN decay momentum: 0.250000
+2025-10-30 14:38:18.239212
+ ---- batch: 010 ----
+mean box_loss: 0.542761
+mean center_loss: 0.100042
+mean heading_cls_loss: 2.009369
+mean heading_reg_loss: 0.129072
+mean loss: 13.351628
+mean neg_ratio: 0.789160
+mean obj_acc: 0.872561
+mean objectness_loss: 0.080049
+mean pos_ratio: 0.073438
+mean sem_cls_loss: 0.859723
+mean size_cls_loss: 0.854611
+mean size_reg_loss: 0.027248
+mean vote_loss: 0.666405
+ ---- batch: 020 ----
+mean box_loss: 0.621337
+mean center_loss: 0.096425
+mean heading_cls_loss: 2.016099
+mean heading_reg_loss: 0.179460
+mean loss: 13.709953
+mean neg_ratio: 0.846289
+mean obj_acc: 0.867985
+mean objectness_loss: 0.075937
+mean pos_ratio: 0.053418
+mean sem_cls_loss: 0.930731
+mean size_cls_loss: 0.926997
+mean size_reg_loss: 0.051143
+mean vote_loss: 0.618617
+ ---- batch: 030 ----
+mean box_loss: 0.565683
+mean center_loss: 0.072930
+mean heading_cls_loss: 2.014947
+mean heading_reg_loss: 0.183295
+mean loss: 12.373536
+mean neg_ratio: 0.751563
+mean obj_acc: 0.894824
+mean objectness_loss: 0.095926
+mean pos_ratio: 0.088965
+mean sem_cls_loss: 0.692103
+mean size_cls_loss: 0.692848
+mean size_reg_loss: 0.038679
+mean vote_loss: 0.554497
+ ---- batch: 040 ----
+mean box_loss: 0.507976
+mean center_loss: 0.082290
+mean heading_cls_loss: 1.955287
+mean heading_reg_loss: 0.137875
+mean loss: 11.133843
+mean neg_ratio: 0.782227
+mean obj_acc: 0.901759
+mean objectness_loss: 0.086390
+mean pos_ratio: 0.087598
+mean sem_cls_loss: 0.674308
+mean size_cls_loss: 0.673798
+mean size_reg_loss: 0.024903
+mean vote_loss: 0.494782
+ ---- batch: 050 ----
+mean box_loss: 0.568657
+mean center_loss: 0.099505
+mean heading_cls_loss: 1.710437
+mean heading_reg_loss: 0.171396
+mean loss: 12.539849
+mean neg_ratio: 0.772266
+mean obj_acc: 0.895573
+mean objectness_loss: 0.074732
+mean pos_ratio: 0.075488
+mean sem_cls_loss: 0.917225
+mean size_cls_loss: 0.928777
+mean size_reg_loss: 0.033834
+mean vote_loss: 0.556239
+ ---- batch: 060 ----
+mean box_loss: 0.595627
+mean center_loss: 0.116010
+mean heading_cls_loss: 1.765590
+mean heading_reg_loss: 0.130285
+mean loss: 13.198984
+mean neg_ratio: 0.802051
+mean obj_acc: 0.866504
+mean objectness_loss: 0.099393
+mean pos_ratio: 0.066406
+mean sem_cls_loss: 1.202599
+mean size_cls_loss: 1.195762
+mean size_reg_loss: 0.053196
+mean vote_loss: 0.554315
+ ---- batch: 070 ----
+mean box_loss: 0.589934
+mean center_loss: 0.091796
+mean heading_cls_loss: 1.847391
+mean heading_reg_loss: 0.209927
+mean loss: 13.236946
+mean neg_ratio: 0.765723
+mean obj_acc: 0.910600
+mean objectness_loss: 0.083720
+mean pos_ratio: 0.077832
+mean sem_cls_loss: 0.742752
+mean size_cls_loss: 0.755156
+mean size_reg_loss: 0.027956
+mean vote_loss: 0.617626
+ ---- batch: 080 ----
+mean box_loss: 0.600547
+mean center_loss: 0.066027
+mean heading_cls_loss: 1.971894
+mean heading_reg_loss: 0.220649
+mean loss: 13.055485
+mean neg_ratio: 0.761426
+mean obj_acc: 0.896431
+mean objectness_loss: 0.095589
+mean pos_ratio: 0.086816
+mean sem_cls_loss: 0.761346
+mean size_cls_loss: 0.760966
+mean size_reg_loss: 0.040585
+mean vote_loss: 0.581072
+ ---- batch: 090 ----
+mean box_loss: 0.530141
+mean center_loss: 0.069901
+mean heading_cls_loss: 2.065716
+mean heading_reg_loss: 0.136447
+mean loss: 12.027947
+mean neg_ratio: 0.778809
+mean obj_acc: 0.920365
+mean objectness_loss: 0.079202
+mean pos_ratio: 0.081445
+mean sem_cls_loss: 0.832060
+mean size_cls_loss: 0.832638
+mean size_reg_loss: 0.033957
+mean vote_loss: 0.549847
+ ---- batch: 100 ----
+mean box_loss: 0.592528
+mean center_loss: 0.075552
+mean heading_cls_loss: 1.797865
+mean heading_reg_loss: 0.198171
+mean loss: 13.083182
+mean neg_ratio: 0.793848
+mean obj_acc: 0.877304
+mean objectness_loss: 0.086586
+mean pos_ratio: 0.075488
+mean sem_cls_loss: 1.159015
+mean size_cls_loss: 1.162118
+mean size_reg_loss: 0.022807
+mean vote_loss: 0.556596
+ ---- batch: 110 ----
+mean box_loss: 0.613490
+mean center_loss: 0.079966
+mean heading_cls_loss: 1.927039
+mean heading_reg_loss: 0.197085
+mean loss: 13.150385
+mean neg_ratio: 0.735938
+mean obj_acc: 0.897588
+mean objectness_loss: 0.090744
+mean pos_ratio: 0.101367
+mean sem_cls_loss: 1.003411
+mean size_cls_loss: 0.988897
+mean size_reg_loss: 0.044845
+mean vote_loss: 0.555836
+ ---- batch: 120 ----
+mean box_loss: 0.564673
+mean center_loss: 0.081337
+mean heading_cls_loss: 1.896735
+mean heading_reg_loss: 0.162098
+mean loss: 12.045711
+mean neg_ratio: 0.764746
+mean obj_acc: 0.869563
+mean objectness_loss: 0.083530
+mean pos_ratio: 0.078027
+mean sem_cls_loss: 1.057457
+mean size_cls_loss: 1.053474
+mean size_reg_loss: 0.026217
+mean vote_loss: 0.492388
+ ---- batch: 130 ----
+mean box_loss: 0.586625
+mean center_loss: 0.072983
+mean heading_cls_loss: 1.799521
+mean heading_reg_loss: 0.211426
+mean loss: 12.687390
+mean neg_ratio: 0.726660
+mean obj_acc: 0.861919
+mean objectness_loss: 0.127580
+mean pos_ratio: 0.106836
+mean sem_cls_loss: 0.839741
+mean size_cls_loss: 0.837464
+mean size_reg_loss: 0.038517
+mean vote_loss: 0.534350
+**** EPOCH 026 ****
+Current learning rate: 0.001000
+Current BN decay momentum: 0.250000
+2025-10-30 14:38:55.160114
+ ---- batch: 010 ----
+mean box_loss: 0.632765
+mean center_loss: 0.110493
+mean heading_cls_loss: 1.870932
+mean heading_reg_loss: 0.179003
+mean loss: 13.534642
+mean neg_ratio: 0.719336
+mean obj_acc: 0.872077
+mean objectness_loss: 0.093936
+mean pos_ratio: 0.088574
+mean sem_cls_loss: 1.251675
+mean size_cls_loss: 1.247171
+mean size_reg_loss: 0.031458
+mean vote_loss: 0.548564
+ ---- batch: 020 ----
+mean box_loss: 0.526712
+mean center_loss: 0.084383
+mean heading_cls_loss: 1.816159
+mean heading_reg_loss: 0.148193
+mean loss: 11.700647
+mean neg_ratio: 0.775684
+mean obj_acc: 0.889956
+mean objectness_loss: 0.071860
+mean pos_ratio: 0.076074
+mean sem_cls_loss: 0.730421
+mean size_cls_loss: 0.735650
+mean size_reg_loss: 0.038955
+mean vote_loss: 0.534381
+ ---- batch: 030 ----
+mean box_loss: 0.588397
+mean center_loss: 0.069279
+mean heading_cls_loss: 2.014408
+mean heading_reg_loss: 0.190215
+mean loss: 12.607684
+mean neg_ratio: 0.733008
+mean obj_acc: 0.871069
+mean objectness_loss: 0.103621
+mean pos_ratio: 0.116016
+mean sem_cls_loss: 0.924084
+mean size_cls_loss: 0.931537
+mean size_reg_loss: 0.034309
+mean vote_loss: 0.528152
+ ---- batch: 040 ----
+mean box_loss: 0.548606
+mean center_loss: 0.070183
+mean heading_cls_loss: 1.925936
+mean heading_reg_loss: 0.156905
+mean loss: 12.522370
+mean neg_ratio: 0.777734
+mean obj_acc: 0.864891
+mean objectness_loss: 0.087236
+mean pos_ratio: 0.075488
+mean sem_cls_loss: 0.903384
+mean size_cls_loss: 0.908475
+mean size_reg_loss: 0.038077
+mean vote_loss: 0.569675
+ ---- batch: 050 ----
+mean box_loss: 0.549531
+mean center_loss: 0.076667
+mean heading_cls_loss: 1.882463
+mean heading_reg_loss: 0.160923
+mean loss: 12.194469
+mean neg_ratio: 0.815430
+mean obj_acc: 0.835532
+mean objectness_loss: 0.091305
+mean pos_ratio: 0.062305
+mean sem_cls_loss: 0.881290
+mean size_cls_loss: 0.870329
+mean size_reg_loss: 0.036661
+mean vote_loss: 0.536135
+ ---- batch: 060 ----
+mean box_loss: 0.493236
+mean center_loss: 0.072071
+mean heading_cls_loss: 2.029567
+mean heading_reg_loss: 0.130643
+mean loss: 11.997617
+mean neg_ratio: 0.778125
+mean obj_acc: 0.897858
+mean objectness_loss: 0.079889
+mean pos_ratio: 0.094824
+mean sem_cls_loss: 0.633593
+mean size_cls_loss: 0.642379
+mean size_reg_loss: 0.023328
+mean vote_loss: 0.603221
+ ---- batch: 070 ----
+mean box_loss: 0.556564
+mean center_loss: 0.070734
+mean heading_cls_loss: 2.248600
+mean heading_reg_loss: 0.139426
+mean loss: 11.957548
+mean neg_ratio: 0.762402
+mean obj_acc: 0.904112
+mean objectness_loss: 0.076737
+mean pos_ratio: 0.077051
+mean sem_cls_loss: 0.990597
+mean size_cls_loss: 0.993062
+mean size_reg_loss: 0.022237
+mean vote_loss: 0.501763
+ ---- batch: 080 ----
+mean box_loss: 0.547509
+mean center_loss: 0.077265
+mean heading_cls_loss: 1.839850
+mean heading_reg_loss: 0.144398
+mean loss: 13.019499
+mean neg_ratio: 0.802344
+mean obj_acc: 0.900591
+mean objectness_loss: 0.076910
+mean pos_ratio: 0.072754
+mean sem_cls_loss: 0.959511
+mean size_cls_loss: 0.962391
+mean size_reg_loss: 0.045622
+mean vote_loss: 0.620035
+ ---- batch: 090 ----
+mean box_loss: 0.570948
+mean center_loss: 0.075476
+mean heading_cls_loss: 1.970635
+mean heading_reg_loss: 0.182732
+mean loss: 12.309524
+mean neg_ratio: 0.762402
+mean obj_acc: 0.887130
+mean objectness_loss: 0.104013
+mean pos_ratio: 0.091504
+mean sem_cls_loss: 0.732197
+mean size_cls_loss: 0.732223
+mean size_reg_loss: 0.042454
+mean vote_loss: 0.534779
+ ---- batch: 100 ----
+mean box_loss: 0.513309
+mean center_loss: 0.065873
+mean heading_cls_loss: 1.792573
+mean heading_reg_loss: 0.178346
+mean loss: 10.738829
+mean neg_ratio: 0.777441
+mean obj_acc: 0.887777
+mean objectness_loss: 0.093271
+mean pos_ratio: 0.090430
+mean sem_cls_loss: 0.541275
+mean size_cls_loss: 0.542756
+mean size_reg_loss: 0.035557
+mean vote_loss: 0.459811
+ ---- batch: 110 ----
+mean box_loss: 0.539555
+mean center_loss: 0.065400
+mean heading_cls_loss: 1.733553
+mean heading_reg_loss: 0.179162
+mean loss: 11.998006
+mean neg_ratio: 0.806934
+mean obj_acc: 0.892246
+mean objectness_loss: 0.085471
+mean pos_ratio: 0.081055
+mean sem_cls_loss: 0.679060
+mean size_cls_loss: 0.669145
+mean size_reg_loss: 0.054724
+mean vote_loss: 0.549604
+ ---- batch: 120 ----
+mean box_loss: 0.537638
+mean center_loss: 0.082706
+mean heading_cls_loss: 1.828645
+mean heading_reg_loss: 0.157200
+mean loss: 12.216116
+mean neg_ratio: 0.788672
+mean obj_acc: 0.872881
+mean objectness_loss: 0.109746
+mean pos_ratio: 0.082422
+mean sem_cls_loss: 0.793316
+mean size_cls_loss: 0.793269
+mean size_reg_loss: 0.035541
+mean vote_loss: 0.549769
+ ---- batch: 130 ----
+mean box_loss: 0.550577
+mean center_loss: 0.099799
+mean heading_cls_loss: 1.918081
+mean heading_reg_loss: 0.165474
+mean loss: 11.612722
+mean neg_ratio: 0.821094
+mean obj_acc: 0.905773
+mean objectness_loss: 0.065449
+mean pos_ratio: 0.067090
+mean sem_cls_loss: 0.727469
+mean size_cls_loss: 0.723351
+mean size_reg_loss: 0.021161
+mean vote_loss: 0.505224
+**** EPOCH 027 ****
+Current learning rate: 0.001000
+Current BN decay momentum: 0.250000
+2025-10-30 14:39:32.165770
+ ---- batch: 010 ----
+mean box_loss: 0.568121
+mean center_loss: 0.084472
+mean heading_cls_loss: 1.903778
+mean heading_reg_loss: 0.151760
+mean loss: 13.857017
+mean neg_ratio: 0.822168
+mean obj_acc: 0.863799
+mean objectness_loss: 0.096531
+mean pos_ratio: 0.062402
+mean sem_cls_loss: 0.858595
+mean size_cls_loss: 0.866204
+mean size_reg_loss: 0.054891
+mean vote_loss: 0.683456
+ ---- batch: 020 ----
+mean box_loss: 0.534508
+mean center_loss: 0.086294
+mean heading_cls_loss: 1.854262
+mean heading_reg_loss: 0.141726
+mean loss: 12.488248
+mean neg_ratio: 0.732617
+mean obj_acc: 0.904645
+mean objectness_loss: 0.102375
+mean pos_ratio: 0.096289
+mean sem_cls_loss: 0.789756
+mean size_cls_loss: 0.795086
+mean size_reg_loss: 0.041554
+mean vote_loss: 0.584154
+ ---- batch: 030 ----
+mean box_loss: 0.522009
+mean center_loss: 0.074097
+mean heading_cls_loss: 1.773273
+mean heading_reg_loss: 0.175063
+mean loss: 10.787782
+mean neg_ratio: 0.731641
+mean obj_acc: 0.923229
+mean objectness_loss: 0.087905
+mean pos_ratio: 0.102441
+mean sem_cls_loss: 0.704462
+mean size_cls_loss: 0.702920
+mean size_reg_loss: 0.025230
+mean vote_loss: 0.442370
+ ---- batch: 040 ----
+mean box_loss: 0.510601
+mean center_loss: 0.067421
+mean heading_cls_loss: 1.826499
+mean heading_reg_loss: 0.147801
+mean loss: 11.789465
+mean neg_ratio: 0.750098
+mean obj_acc: 0.873703
+mean objectness_loss: 0.098525
+mean pos_ratio: 0.096387
+mean sem_cls_loss: 0.815543
+mean size_cls_loss: 0.817256
+mean size_reg_loss: 0.031003
+mean vote_loss: 0.537529
+ ---- batch: 050 ----
+mean box_loss: 0.521839
+mean center_loss: 0.097347
+mean heading_cls_loss: 1.898542
+mean heading_reg_loss: 0.127853
+mean loss: 11.769750
+mean neg_ratio: 0.775293
+mean obj_acc: 0.857667
+mean objectness_loss: 0.091753
+mean pos_ratio: 0.084180
+mean sem_cls_loss: 0.800141
+mean size_cls_loss: 0.812371
+mean size_reg_loss: 0.025547
+mean vote_loss: 0.529245
+ ---- batch: 060 ----
+mean box_loss: 0.547775
+mean center_loss: 0.079762
+mean heading_cls_loss: 1.654260
+mean heading_reg_loss: 0.168445
+mean loss: 12.785375
+mean neg_ratio: 0.796191
+mean obj_acc: 0.851716
+mean objectness_loss: 0.090503
+mean pos_ratio: 0.063770
+mean sem_cls_loss: 0.930178
+mean size_cls_loss: 0.924637
+mean size_reg_loss: 0.041678
+mean vote_loss: 0.592494
+ ---- batch: 070 ----
+mean box_loss: 0.532681
+mean center_loss: 0.068179
+mean heading_cls_loss: 1.786599
+mean heading_reg_loss: 0.174232
+mean loss: 11.570733
+mean neg_ratio: 0.784180
+mean obj_acc: 0.893939
+mean objectness_loss: 0.077438
+mean pos_ratio: 0.070215
+mean sem_cls_loss: 0.803260
+mean size_cls_loss: 0.808093
+mean size_reg_loss: 0.030801
+mean vote_loss: 0.505348
+ ---- batch: 080 ----
+mean box_loss: 0.568754
+mean center_loss: 0.080181
+mean heading_cls_loss: 2.003806
+mean heading_reg_loss: 0.170584
+mean loss: 12.144238
+mean neg_ratio: 0.762695
+mean obj_acc: 0.885015
+mean objectness_loss: 0.094346
+mean pos_ratio: 0.088672
+mean sem_cls_loss: 0.786310
+mean size_cls_loss: 0.793915
+mean size_reg_loss: 0.038217
+mean vote_loss: 0.519866
+ ---- batch: 090 ----
+mean box_loss: 0.550767
+mean center_loss: 0.104976
+mean heading_cls_loss: 1.796702
+mean heading_reg_loss: 0.172675
+mean loss: 11.593132
+mean neg_ratio: 0.704199
+mean obj_acc: 0.902146
+mean objectness_loss: 0.090312
+mean pos_ratio: 0.107031
+mean sem_cls_loss: 0.680775
+mean size_cls_loss: 0.675873
+mean size_reg_loss: 0.025859
+mean vote_loss: 0.495312
+ ---- batch: 100 ----
+mean box_loss: 0.530631
+mean center_loss: 0.081617
+mean heading_cls_loss: 1.863686
+mean heading_reg_loss: 0.137524
+mean loss: 12.273316
+mean neg_ratio: 0.736914
+mean obj_acc: 0.880551
+mean objectness_loss: 0.098324
+mean pos_ratio: 0.107520
+mean sem_cls_loss: 0.879765
+mean size_cls_loss: 0.873166
+mean size_reg_loss: 0.037805
+mean vote_loss: 0.559562
+ ---- batch: 110 ----
+mean box_loss: 0.494690
+mean center_loss: 0.073748
+mean heading_cls_loss: 1.791422
+mean heading_reg_loss: 0.147413
+mean loss: 11.144702
+mean neg_ratio: 0.807129
+mean obj_acc: 0.866870
+mean objectness_loss: 0.078094
+mean pos_ratio: 0.066504
+mean sem_cls_loss: 0.573604
+mean size_cls_loss: 0.571768
+mean size_reg_loss: 0.037210
+mean vote_loss: 0.523373
+ ---- batch: 120 ----
+mean box_loss: 0.575198
+mean center_loss: 0.074498
+mean heading_cls_loss: 1.771198
+mean heading_reg_loss: 0.192773
+mean loss: 13.218408
+mean neg_ratio: 0.794336
+mean obj_acc: 0.874930
+mean objectness_loss: 0.085836
+mean pos_ratio: 0.070898
+mean sem_cls_loss: 1.083343
+mean size_cls_loss: 1.077695
+mean size_reg_loss: 0.023038
+mean vote_loss: 0.595390
+ ---- batch: 130 ----
+mean box_loss: 0.531710
+mean center_loss: 0.081037
+mean heading_cls_loss: 1.802225
+mean heading_reg_loss: 0.134963
+mean loss: 13.170165
+mean neg_ratio: 0.792383
+mean obj_acc: 0.899337
+mean objectness_loss: 0.080200
+mean pos_ratio: 0.080469
+mean sem_cls_loss: 0.866870
+mean size_cls_loss: 0.873135
+mean size_reg_loss: 0.048174
+mean vote_loss: 0.658520
+**** EPOCH 028 ****
+Current learning rate: 0.001000
+Current BN decay momentum: 0.250000
+2025-10-30 14:40:08.700142
+ ---- batch: 010 ----
+mean box_loss: 0.519430
+mean center_loss: 0.073521
+mean heading_cls_loss: 1.869575
+mean heading_reg_loss: 0.161733
+mean loss: 10.973329
+mean neg_ratio: 0.770605
+mean obj_acc: 0.897488
+mean objectness_loss: 0.077060
+mean pos_ratio: 0.079980
+mean sem_cls_loss: 0.628805
+mean size_cls_loss: 0.628961
+mean size_reg_loss: 0.034323
+mean vote_loss: 0.476492
+ ---- batch: 020 ----
+mean box_loss: 0.542858
+mean center_loss: 0.078168
+mean heading_cls_loss: 1.759584
+mean heading_reg_loss: 0.154358
+mean loss: 12.053638
+mean neg_ratio: 0.775781
+mean obj_acc: 0.903782
+mean objectness_loss: 0.073994
+mean pos_ratio: 0.082617
+mean sem_cls_loss: 0.870735
+mean size_cls_loss: 0.878241
+mean size_reg_loss: 0.046550
+mean vote_loss: 0.538435
+ ---- batch: 030 ----
+mean box_loss: 0.529177
+mean center_loss: 0.084835
+mean heading_cls_loss: 1.865857
+mean heading_reg_loss: 0.154580
+mean loss: 12.267814
+mean neg_ratio: 0.854688
+mean obj_acc: 0.903544
+mean objectness_loss: 0.060708
+mean pos_ratio: 0.050293
+mean sem_cls_loss: 0.702802
+mean size_cls_loss: 0.713309
+mean size_reg_loss: 0.031846
+mean vote_loss: 0.596971
+ ---- batch: 040 ----
+mean box_loss: 0.534459
+mean center_loss: 0.087484
+mean heading_cls_loss: 1.853547
+mean heading_reg_loss: 0.122634
+mean loss: 13.003545
+mean neg_ratio: 0.779883
+mean obj_acc: 0.912033
+mean objectness_loss: 0.085549
+mean pos_ratio: 0.080566
+mean sem_cls_loss: 1.050987
+mean size_cls_loss: 1.046843
+mean size_reg_loss: 0.034303
+mean vote_loss: 0.618022
+ ---- batch: 050 ----
+mean box_loss: 0.602270
+mean center_loss: 0.127527
+mean heading_cls_loss: 1.802736
+mean heading_reg_loss: 0.166492
+mean loss: 14.824708
+mean neg_ratio: 0.786914
+mean obj_acc: 0.891882
+mean objectness_loss: 0.103942
+mean pos_ratio: 0.073828
+mean sem_cls_loss: 0.970610
+mean size_cls_loss: 0.963971
+mean size_reg_loss: 0.031579
+mean vote_loss: 0.731169
+ ---- batch: 060 ----
+mean box_loss: 0.537271
+mean center_loss: 0.074753
+mean heading_cls_loss: 1.946018
+mean heading_reg_loss: 0.164002
+mean loss: 12.079301
+mean neg_ratio: 0.790234
+mean obj_acc: 0.910449
+mean objectness_loss: 0.081495
+mean pos_ratio: 0.087598
+mean sem_cls_loss: 0.739544
+mean size_cls_loss: 0.733431
+mean size_reg_loss: 0.030571
+mean vote_loss: 0.555957
+ ---- batch: 070 ----
+mean box_loss: 0.552924
+mean center_loss: 0.082145
+mean heading_cls_loss: 1.970130
+mean heading_reg_loss: 0.171480
+mean loss: 12.009928
+mean neg_ratio: 0.744922
+mean obj_acc: 0.894445
+mean objectness_loss: 0.093868
+mean pos_ratio: 0.104102
+mean sem_cls_loss: 0.764813
+mean size_cls_loss: 0.762979
+mean size_reg_loss: 0.025988
+mean vote_loss: 0.524654
+ ---- batch: 080 ----
+mean box_loss: 0.506779
+mean center_loss: 0.076759
+mean heading_cls_loss: 1.939113
+mean heading_reg_loss: 0.135811
+mean loss: 12.843478
+mean neg_ratio: 0.829004
+mean obj_acc: 0.883689
+mean objectness_loss: 0.071234
+mean pos_ratio: 0.062305
+mean sem_cls_loss: 0.553927
+mean size_cls_loss: 0.554923
+mean size_reg_loss: 0.044806
+mean vote_loss: 0.686559
+ ---- batch: 090 ----
+mean box_loss: 0.592374
+mean center_loss: 0.080197
+mean heading_cls_loss: 1.942864
+mean heading_reg_loss: 0.183719
+mean loss: 13.215629
+mean neg_ratio: 0.806836
+mean obj_acc: 0.874244
+mean objectness_loss: 0.084305
+mean pos_ratio: 0.072168
+mean sem_cls_loss: 0.987277
+mean size_cls_loss: 0.992384
+mean size_reg_loss: 0.034933
+mean vote_loss: 0.588309
+ ---- batch: 100 ----
+mean box_loss: 0.543916
+mean center_loss: 0.132948
+mean heading_cls_loss: 1.670721
+mean heading_reg_loss: 0.141882
+mean loss: 10.992684
+mean neg_ratio: 0.767871
+mean obj_acc: 0.910240
+mean objectness_loss: 0.074022
+mean pos_ratio: 0.089941
+mean sem_cls_loss: 0.735067
+mean size_cls_loss: 0.733591
+mean size_reg_loss: 0.028655
+mean vote_loss: 0.444835
+ ---- batch: 110 ----
+mean box_loss: 0.520870
+mean center_loss: 0.067547
+mean heading_cls_loss: 1.738402
+mean heading_reg_loss: 0.169468
+mean loss: 11.344645
+mean neg_ratio: 0.754297
+mean obj_acc: 0.902874
+mean objectness_loss: 0.092574
+mean pos_ratio: 0.100977
+mean sem_cls_loss: 0.618011
+mean size_cls_loss: 0.616122
+mean size_reg_loss: 0.048403
+mean vote_loss: 0.505507
+ ---- batch: 120 ----
+mean box_loss: 0.616028
+mean center_loss: 0.091699
+mean heading_cls_loss: 1.752112
+mean heading_reg_loss: 0.198883
+mean loss: 14.021441
+mean neg_ratio: 0.806738
+mean obj_acc: 0.880772
+mean objectness_loss: 0.079838
+mean pos_ratio: 0.072754
+mean sem_cls_loss: 1.034336
+mean size_cls_loss: 1.030460
+mean size_reg_loss: 0.047189
+mean vote_loss: 0.642764
+ ---- batch: 130 ----
+mean box_loss: 0.494553
+mean center_loss: 0.080520
+mean heading_cls_loss: 1.761913
+mean heading_reg_loss: 0.131859
+mean loss: 11.630729
+mean neg_ratio: 0.805078
+mean obj_acc: 0.878886
+mean objectness_loss: 0.078692
+mean pos_ratio: 0.061719
+mean sem_cls_loss: 0.727124
+mean size_cls_loss: 0.739392
+mean size_reg_loss: 0.032045
+mean vote_loss: 0.556461
+**** EPOCH 029 ****
+Current learning rate: 0.001000
+Current BN decay momentum: 0.250000
+2025-10-30 14:40:44.845240
+ ---- batch: 010 ----
+mean box_loss: 0.630322
+mean center_loss: 0.105890
+mean heading_cls_loss: 1.946155
+mean heading_reg_loss: 0.196847
+mean loss: 13.380865
+mean neg_ratio: 0.763477
+mean obj_acc: 0.881964
+mean objectness_loss: 0.089106
+mean pos_ratio: 0.079785
+mean sem_cls_loss: 0.970165
+mean size_cls_loss: 0.956465
+mean size_reg_loss: 0.037322
+mean vote_loss: 0.566195
+ ---- batch: 020 ----
+mean box_loss: 0.496672
+mean center_loss: 0.091942
+mean heading_cls_loss: 1.811393
+mean heading_reg_loss: 0.114455
+mean loss: 11.600437
+mean neg_ratio: 0.769043
+mean obj_acc: 0.911354
+mean objectness_loss: 0.078795
+mean pos_ratio: 0.091797
+mean sem_cls_loss: 0.808660
+mean size_cls_loss: 0.808644
+mean size_reg_loss: 0.028271
+mean vote_loss: 0.543108
+ ---- batch: 030 ----
+mean box_loss: 0.501001
+mean center_loss: 0.080966
+mean heading_cls_loss: 1.719894
+mean heading_reg_loss: 0.133154
+mean loss: 12.526035
+mean neg_ratio: 0.756641
+mean obj_acc: 0.894270
+mean objectness_loss: 0.092685
+mean pos_ratio: 0.085449
+mean sem_cls_loss: 0.757559
+mean size_cls_loss: 0.764405
+mean size_reg_loss: 0.038451
+mean vote_loss: 0.629505
+ ---- batch: 040 ----
+mean box_loss: 0.538525
+mean center_loss: 0.049802
+mean heading_cls_loss: 2.013620
+mean heading_reg_loss: 0.177078
+mean loss: 11.165687
+mean neg_ratio: 0.729492
+mean obj_acc: 0.881669
+mean objectness_loss: 0.102516
+mean pos_ratio: 0.099414
+mean sem_cls_loss: 0.792277
+mean size_cls_loss: 0.801605
+mean size_reg_loss: 0.030122
+mean vote_loss: 0.447558
+ ---- batch: 050 ----
+mean box_loss: 0.518751
+mean center_loss: 0.074413
+mean heading_cls_loss: 1.777648
+mean heading_reg_loss: 0.131054
+mean loss: 12.697062
+mean neg_ratio: 0.776270
+mean obj_acc: 0.869885
+mean objectness_loss: 0.088882
+mean pos_ratio: 0.076074
+mean sem_cls_loss: 1.013838
+mean size_cls_loss: 1.007989
+mean size_reg_loss: 0.034720
+mean vote_loss: 0.605131
+ ---- batch: 060 ----
+mean box_loss: 0.548630
+mean center_loss: 0.110368
+mean heading_cls_loss: 1.899965
+mean heading_reg_loss: 0.132777
+mean loss: 13.142370
+mean neg_ratio: 0.751660
+mean obj_acc: 0.861175
+mean objectness_loss: 0.097815
+mean pos_ratio: 0.089648
+mean sem_cls_loss: 0.635798
+mean size_cls_loss: 0.645706
+mean size_reg_loss: 0.050918
+mean vote_loss: 0.653120
+ ---- batch: 070 ----
+mean box_loss: 0.546683
+mean center_loss: 0.073459
+mean heading_cls_loss: 1.825893
+mean heading_reg_loss: 0.204314
+mean loss: 11.465888
+mean neg_ratio: 0.808398
+mean obj_acc: 0.881641
+mean objectness_loss: 0.066300
+mean pos_ratio: 0.072656
+mean sem_cls_loss: 0.583924
+mean size_cls_loss: 0.582999
+mean size_reg_loss: 0.028022
+mean vote_loss: 0.508363
+ ---- batch: 080 ----
+mean box_loss: 0.547489
+mean center_loss: 0.072301
+mean heading_cls_loss: 1.739958
+mean heading_reg_loss: 0.210844
+mean loss: 13.697480
+mean neg_ratio: 0.811719
+mean obj_acc: 0.877348
+mean objectness_loss: 0.068179
+mean pos_ratio: 0.064355
+mean sem_cls_loss: 0.614657
+mean size_cls_loss: 0.621175
+mean size_reg_loss: 0.028231
+mean vote_loss: 0.726704
+ ---- batch: 090 ----
+mean box_loss: 0.523002
+mean center_loss: 0.091068
+mean heading_cls_loss: 1.989974
+mean heading_reg_loss: 0.119621
+mean loss: 11.442839
+mean neg_ratio: 0.831836
+mean obj_acc: 0.895538
+mean objectness_loss: 0.071271
+mean pos_ratio: 0.059863
+mean sem_cls_loss: 0.935835
+mean size_cls_loss: 0.940800
+mean size_reg_loss: 0.019235
+mean vote_loss: 0.492063
+ ---- batch: 100 ----
+mean box_loss: 0.629091
+mean center_loss: 0.093750
+mean heading_cls_loss: 1.803736
+mean heading_reg_loss: 0.214363
+mean loss: 14.628514
+mean neg_ratio: 0.801855
+mean obj_acc: 0.896475
+mean objectness_loss: 0.090522
+mean pos_ratio: 0.073828
+mean sem_cls_loss: 0.897758
+mean size_cls_loss: 0.893587
+mean size_reg_loss: 0.051246
+mean vote_loss: 0.698723
+ ---- batch: 110 ----
+mean box_loss: 0.595005
+mean center_loss: 0.093366
+mean heading_cls_loss: 2.125234
+mean heading_reg_loss: 0.149474
+mean loss: 11.973393
+mean neg_ratio: 0.745215
+mean obj_acc: 0.899238
+mean objectness_loss: 0.102510
+mean pos_ratio: 0.102148
+mean sem_cls_loss: 0.908867
+mean size_cls_loss: 0.890316
+mean size_reg_loss: 0.050611
+mean vote_loss: 0.460192
+ ---- batch: 120 ----
+mean box_loss: 0.527478
+mean center_loss: 0.071681
+mean heading_cls_loss: 1.911702
+mean heading_reg_loss: 0.166930
+mean loss: 11.789681
+mean neg_ratio: 0.825586
+mean obj_acc: 0.869927
+mean objectness_loss: 0.080006
+mean pos_ratio: 0.069043
+mean sem_cls_loss: 0.609775
+mean size_cls_loss: 0.614359
+mean size_reg_loss: 0.036260
+mean vote_loss: 0.550510
+ ---- batch: 130 ----
+mean box_loss: 0.582792
+mean center_loss: 0.102555
+mean heading_cls_loss: 1.890930
+mean heading_reg_loss: 0.183359
+mean loss: 12.471059
+mean neg_ratio: 0.820312
+mean obj_acc: 0.892368
+mean objectness_loss: 0.079765
+mean pos_ratio: 0.069629
+mean sem_cls_loss: 0.769162
+mean size_cls_loss: 0.770501
+mean size_reg_loss: 0.030735
+mean vote_loss: 0.547515
+eval mean box_loss: 0.566856
+eval mean center_loss: 0.086690
+eval mean heading_cls_loss: 1.878406
+eval mean heading_reg_loss: 0.166604
+eval mean loss: 12.643607
+eval mean neg_ratio: 0.761090
+eval mean obj_acc: 0.876507
+eval mean objectness_loss: 0.086420
+eval mean pos_ratio: 0.089716
+eval mean sem_cls_loss: 0.907489
+eval mean size_cls_loss: 0.907758
+eval mean size_reg_loss: 0.034945
+eval mean vote_loss: 0.563546
+eval bed Average Precision: 0.571079
+eval table Average Precision: 0.193087
+eval sofa Average Precision: 0.164006
+eval chair Average Precision: 0.373542
+eval toilet Average Precision: 0.131569
+eval desk Average Precision: 0.039057
+eval dresser Average Precision: 0.001252
+eval night_stand Average Precision: 0.006263
+eval bookshelf Average Precision: 0.002712
+eval bathtub Average Precision: 0.006961
+eval mAP: 0.148953
+eval bed Recall: 0.780583
+eval table Recall: 0.651193
+eval sofa Recall: 0.653907
+eval chair Recall: 0.806809
+eval toilet Recall: 0.793103
+eval desk Recall: 0.653029
+eval dresser Recall: 0.477064
+eval night_stand Recall: 0.572549
+eval bookshelf Recall: 0.404255
+eval bathtub Recall: 0.469388
+eval AR: 0.626188

@@ -1,0 +1,3 @@
+Namespace(model='votenet', dataset='sunrgbd', checkpoint_path='log_sunrgbd/checkpoint.tar', dump_dir='eval_sunrgbd', num_point=20000, num_target=256, batch_size=8, vote_factor=1, cluster_sampling='seed_fps', ap_iou_thresholds='0.25,0.5', no_height=False, use_color=False, use_sunrgbd_v2=False, use_3d_nms=True, use_cls_nms=True, use_old_type_nms=False, per_class_proposal=True, nms_iou=0.25, conf_thresh=0.05, faster_eval=False, shuffle_dataset=False, DUMP_DIR='eval_sunrgbd')
+Loaded checkpoint log_sunrgbd/checkpoint.tar (epoch: 30)
+2025-10-27 11:33:54.367075

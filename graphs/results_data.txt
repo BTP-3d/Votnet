@@ -1,0 +1,232 @@
+
+
+10 percent dataset 
+
+
+eval mean box_loss: 0.566856
+eval mean center_loss: 0.086690
+eval mean heading_cls_loss: 1.878406
+eval mean heading_reg_loss: 0.166604
+eval mean loss: 12.643607
+eval mean neg_ratio: 0.761090
+eval mean obj_acc: 0.876507
+eval mean objectness_loss: 0.086420
+eval mean pos_ratio: 0.089716
+eval mean sem_cls_loss: 0.907489
+eval mean size_cls_loss: 0.907758
+eval mean size_reg_loss: 0.034945
+eval mean vote_loss: 0.563546
+eval bed Average Precision: 0.571079
+eval table Average Precision: 0.193087
+eval sofa Average Precision: 0.164006
+eval chair Average Precision: 0.373542
+eval toilet Average Precision: 0.131569
+eval desk Average Precision: 0.039057
+eval dresser Average Precision: 0.001252
+eval night_stand Average Precision: 0.006263
+eval bookshelf Average Precision: 0.002712
+eval bathtub Average Precision: 0.006961
+eval mAP: 0.148953
+eval bed Recall: 0.780583
+eval table Recall: 0.651193
+eval sofa Recall: 0.653907
+eval chair Recall: 0.806809
+eval toilet Recall: 0.793103
+eval desk Recall: 0.653029
+eval dresser Recall: 0.477064
+eval night_stand Recall: 0.572549
+eval bookshelf Recall: 0.404255
+eval bathtub Recall: 0.469388
+eval AR: 0.626188
+
+
+
+
+
+
+
+
+25 percent dataset 
+
+
+
+eval mean box_loss: 0.462360
+eval mean center_loss: 0.072670
+eval mean heading_cls_loss: 1.556008
+eval mean heading_reg_loss: 0.130659
+eval mean loss: 10.591804
+eval mean neg_ratio: 0.711100
+eval mean obj_acc: 0.834268
+eval mean objectness_loss: 0.097392
+eval mean pos_ratio: 0.114203
+eval mean sem_cls_loss: 0.707064
+eval mean size_cls_loss: 0.706752
+eval mean size_reg_loss: 0.032755
+eval mean vote_loss: 0.477418
+eval bed Average Precision: 0.657337
+eval table Average Precision: 0.286508
+eval sofa Average Precision: 0.396619
+eval chair Average Precision: 0.526304
+eval toilet Average Precision: 0.514618
+eval desk Average Precision: 0.066553
+eval dresser Average Precision: 0.014023
+eval night_stand Average Precision: 0.153880
+eval bookshelf Average Precision: 0.011409
+eval bathtub Average Precision: 0.163657
+eval mAP: 0.279091
+eval bed Recall: 0.864078
+eval table Recall: 0.739779
+eval sofa Recall: 0.803828
+eval chair Recall: 0.831170
+eval toilet Recall: 0.903448
+eval desk Recall: 0.701382
+eval dresser Recall: 0.623853
+eval night_stand Recall: 0.686275
+eval bookshelf Recall: 0.439716
+eval bathtub Recall: 0.591837
+eval AR: 0.718536
+
+
+
+
+
+
+
+50 percent dataset 
+
+
+
+eval mean box_loss: 0.395042
+eval mean center_loss: 0.062209
+eval mean heading_cls_loss: 1.331110
+eval mean heading_reg_loss: 0.100677
+eval mean loss: 9.350423
+eval mean neg_ratio: 0.713477
+eval mean obj_acc: 0.859747
+eval mean objectness_loss: 0.086983
+eval mean pos_ratio: 0.117170
+eval mean sem_cls_loss: 0.673855
+eval mean size_cls_loss: 0.674550
+eval mean size_reg_loss: 0.031589
+eval mean vote_loss: 0.429124
+eval bed Average Precision: 0.707316
+eval table Average Precision: 0.386509
+eval sofa Average Precision: 0.419380
+eval chair Average Precision: 0.635732
+eval toilet Average Precision: 0.715048
+eval desk Average Precision: 0.103835
+eval dresser Average Precision: 0.048365
+eval night_stand Average Precision: 0.158762
+eval bookshelf Average Precision: 0.045276
+eval bathtub Average Precision: 0.429616
+eval mAP: 0.364984
+eval bed Recall: 0.904854
+eval table Recall: 0.798126
+eval sofa Recall: 0.845295
+eval chair Recall: 0.851138
+eval toilet Recall: 0.958621
+eval desk Recall: 0.764081
+eval dresser Recall: 0.678899
+eval night_stand Recall: 0.749020
+eval bookshelf Recall: 0.514184
+eval bathtub Recall: 0.775510
+eval AR: 0.783973
+
+
+
+
+
+
+
+
+75 percent dataset 
+
+
+
+eval mean box_loss: 0.360105
+eval mean center_loss: 0.058151
+eval mean heading_cls_loss: 1.171181
+eval mean heading_reg_loss: 0.088375
+eval mean loss: 8.766612
+eval mean neg_ratio: 0.712531
+eval mean obj_acc: 0.910139
+eval mean objectness_loss: 0.087774
+eval mean pos_ratio: 0.121110
+eval mean sem_cls_loss: 0.631636
+eval mean size_cls_loss: 0.631844
+eval mean size_reg_loss: 0.033277
+eval mean vote_loss: 0.409505
+eval bed Average Precision: 0.751964
+eval table Average Precision: 0.411242
+eval sofa Average Precision: 0.489491
+eval chair Average Precision: 0.681251
+eval toilet Average Precision: 0.784826
+eval desk Average Precision: 0.147438
+eval dresser Average Precision: 0.089638
+eval night_stand Average Precision: 0.336824
+eval bookshelf Average Precision: 0.053436
+eval bathtub Average Precision: 0.545603
+eval mAP: 0.429171
+eval bed Recall: 0.920388
+eval table Recall: 0.813884
+eval sofa Recall: 0.853270
+eval chair Recall: 0.859724
+eval toilet Recall: 0.965517
+eval desk Recall: 0.770988
+eval dresser Recall: 0.706422
+eval night_stand Recall: 0.835294
+eval bookshelf Recall: 0.546099
+eval bathtub Recall: 0.795918
+eval AR: 0.806751
+
+
+
+
+
+
+
+
+
+100 percent dataset 
+
+
+
+eval mean box_loss: 0.363996
+eval mean center_loss: 0.063603
+eval mean heading_cls_loss: 1.188907
+eval mean heading_reg_loss: 0.085899
+eval mean loss: 8.859695
+eval mean neg_ratio: 0.702401
+eval mean obj_acc: 0.908886
+eval mean objectness_loss: 0.096900
+eval mean pos_ratio: 0.129095
+eval mean sem_cls_loss: 0.614300
+eval mean size_cls_loss: 0.614130
+eval mean size_reg_loss: 0.034190
+eval mean vote_loss: 0.412094
+eval bed Average Precision: 0.710618
+eval table Average Precision: 0.416771
+eval sofa Average Precision: 0.470332
+eval chair Average Precision: 0.650862
+eval toilet Average Precision: 0.822332
+eval desk Average Precision: 0.156302
+eval dresser Average Precision: 0.078069
+eval night_stand Average Precision: 0.204791
+eval bookshelf Average Precision: 0.043945
+eval bathtub Average Precision: 0.547906
+eval mAP: 0.410193
+eval bed Recall: 0.918447
+eval table Recall: 0.823680
+eval sofa Recall: 0.874003
+eval chair Recall: 0.817891
+eval toilet Recall: 0.958621
+eval desk Recall: 0.760893
+eval dresser Recall: 0.642202
+eval night_stand Recall: 0.717647
+eval bookshelf Recall: 0.500000
+eval bathtub Recall: 0.816327
+eval AR: 0.782971
+
+
+
+

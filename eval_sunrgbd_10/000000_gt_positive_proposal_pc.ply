@@ -1,0 +1,10 @@
+ply
+format ascii 1.0
+element vertex 2
+comment vertices
+property float x
+property float y
+property float z
+end_header
+2.4264683723449707 4.57793712615966797 -0.68640822172164917
+-0.969432950019836426 2.07832551002502441 -0.341101378202438354

@@ -1,0 +1,60 @@
+
+
+
+python3 -m venv votenet
+source votenet/bin/activate
+
+
+
+// to train the model 
+
+python3 train.py --dataset sunrgbd --log_dir log_sunrgbd --batch_size 4
+
+
+
+// to run the test 
+
+python3 eval.py --dataset sunrgbd --checkpoint_path log_sunrgbd_100/checkpoint.tar --dump_dir eval_sunrgbd_100 --cluster_sampling seed_fps --use_3d_nms --use_cls_nms --per_class_proposal
+
+
+
+
+// to view the outputs 
+
+meshlab eval_sunrgbd/000000_pc.ply eval_sunrgbd/000000_pred_confident_bbox.ply eval_sunrgbd/000000_gt_bbox.ply
+
+
+
+
+# 10% subset
+
+TRAIN_LIST_FILE=$(pwd)/sunrgbd/subsets/train_10.txt python3 train.py --dataset sunrgbd --log_dir log_sunrgbd_10 --batch_size 4
+
+
+python3 eval.py --dataset sunrgbd --checkpoint_path log_sunrgbd_10/checkpoint.tar --dump_dir eval_sunrgbd_10 --cluster_sampling seed_fps --use_3d_nms --use_cls_nms --per_class_proposal
+
+
+meshlab eval_sunrgbd_10/000000_pc.ply eval_sunrgbd_10/000000_pred_confident_bbox.ply eval_sunrgbd_10/000000_gt_bbox.ply
+
+
+
+
+
+# 25% subset
+
+TRAIN_LIST_FILE=$(pwd)/sunrgbd/subsets/train_25.txt python3 train.py --dataset sunrgbd --log_dir log_sunrgbd_25 --batch_size 4
+
+
+# 50% subset
+
+TRAIN_LIST_FILE=$(pwd)/sunrgbd/subsets/train_50.txt python3 train.py --dataset sunrgbd --log_dir log_sunrgbd_50 --batch_size 4
+
+
+# 75% subset
+
+TRAIN_LIST_FILE=$(pwd)/sunrgbd/subsets/train_75.txt python3 train.py --dataset sunrgbd --log_dir log_sunrgbd_75 --batch_size 4
+
+
+# 100% (full dataset)
+
+TRAIN_LIST_FILE=$(pwd)/sunrgbd/subsets/train_100.txt python3 train.py --dataset sunrgbd --log_dir log_sunrgbd_100 --batch_size 4

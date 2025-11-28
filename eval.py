@@ -5,10 +5,17 @@
 
 """ Evaluation routine for 3D object detection with SUN RGB-D and ScanNet.
 """
+import numpy as np
+if not hasattr(np, 'bool'):
+    np.bool = bool
+if not hasattr(np, 'int'):
+    np.int = int
+if not hasattr(np, 'float'):
+    np.float = float
 
 import os
 import sys
-import numpy as np
+
 from datetime import datetime
 import argparse
 import importlib

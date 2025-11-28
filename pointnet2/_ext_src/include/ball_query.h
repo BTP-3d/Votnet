@@ -5,6 +5,12 @@
 
 #pragma once
 #include <torch/extension.h>
+#include "utils.h"  // Include this so macros like CHECK_CUDA work
 
-at::Tensor ball_query(at::Tensor new_xyz, at::Tensor xyz, const float radius,
-                      const int nsample);
+// Function declaration for ball query in PointNet++
+at::Tensor ball_query(
+    at::Tensor new_xyz, 
+    at::Tensor xyz, 
+    const float radius,
+    const int nsample
+);
